@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-27 04:25+0000\n"
+"PO-Revision-Date: 2026-11-28 16:51+0000\n"
 "Last-Translator: Oliver <puccec@cudovu.com>\n"
 "Language-Team: Russian <https://weblate.frankerfacez.com/projects/"
 "frankerfacez/client/ru/>\n"
@@ -499,7 +499,6 @@ msgstr "Подписка истечёт {seconds,humantime}."
 msgid "emote-menu.sub-gift-ends"
 msgstr "Подаренная подписка истечёт {seconds,humantime}."
 
-#, fuzzy
 msgid "emote-menu.sub-prime"
 msgstr ""
 "Это ваша бесплатная подписка Prime.\n"
@@ -567,9 +566,8 @@ msgstr "Временный смайлик"
 msgid "emote.owner"
 msgstr "Автор: {owner}"
 
-#, fuzzy
 msgid "emote.prime"
-msgstr "Prime Gaming"
+msgstr "Prime"
 
 msgid "error.try-again"
 msgstr "Попробуйте ещё раз"
@@ -1690,3 +1688,392 @@ msgstr "Другое"
 #, icu-message-format
 msgid "emote-card.report.placeholder"
 msgstr "Введите текст жалобы здесь."
+
+#: /src/modules/emote_card/components/report-form.vue:31
+#, icu-message-format
+msgid "emote-card.report.success"
+msgstr "Ваша жалоба успешно отправлена."
+
+#: /src/modules/emote_card/index.jsx:215
+#, icu-message-format
+msgid "emote-card.sub"
+msgstr "Смайл подписчика {tier}-го уровня ({source})"
+
+#: /src/modules/emote_card/components/twitch-body.vue:99
+#, icu-message-format
+msgid "emote-card.sub-button"
+msgstr "Подписаться"
+
+#: /src/modules/emote_card/components/twitch-body.vue:22
+#, icu-message-format
+msgid "emote-card.sub.unlocked"
+msgstr ""
+"Вы разблокировали этот смайл, подписавшись на канал {user} на {tier}-м "
+"уровне."
+
+#: /src/modules/emote_card/components/twitch-body.vue:28
+#, icu-message-format
+msgid "emote-card.sub.upsell"
+msgstr ""
+"Подпишитесь на канал {user}, чтобы использовать {emote}, а также ещё "
+"{emotes, plural, one {# смайл} few {# смайла} many {# смайлов} other {# "
+"смайлов}} канала, включая:"
+
+#: /src/modules/emote_card/components/twitch-body.vue:35
+#, icu-message-format
+msgid "emote-card.sub.upsell-tier"
+msgstr ""
+"Подпишитесь на канал {user} на {tier}-м уровне, чтобы использовать {emote}, "
+"а также ещё {emotes, plural, one {# смайл} few {# смайла} many {# смайлов} "
+"other {# смайлов}} канала, включая:"
+
+#: /src/modules/emote_card/index.jsx:451
+#, icu-message-format
+msgid "emote-card.view-external"
+msgstr "Открыть на {source}"
+
+#: /src/modules/emote_card/index.jsx:436
+#, icu-message-format
+msgid "emote-card.view-on-ffz"
+msgstr "Открыть на FrankerFaceZ"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3265
+#, icu-message-format
+msgid "emote-menu.effects"
+msgstr "Эффекты смайлов"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1177
+#, icu-message-format
+msgid "emote-menu.emote-subwoofer"
+msgstr "Станьте FFZ Subwoofer, чтобы разблокировать этот смайл."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1278
+#, icu-message-format
+msgid "emote-menu.ffz-unlock"
+msgstr "Эта функция доступна подписчикам FFZ Subwoofer."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1300
+#, icu-message-format
+msgid "emote-menu.free-sub"
+msgstr "Использовать мой бесплатный месяц"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1285
+#, icu-message-format
+msgid "emote-menu.free-sub.about"
+msgstr ""
+"В благодарность за вашу прошлую поддержку вы можете получить один месяц "
+"подписки FFZ Subwoofer бесплатно."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1662
+#, icu-message-format
+msgid "emote-menu.gif-cooldown"
+msgstr "Вы сможете отправить следующую GIF через {seconds} сек."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:904
+#, icu-message-format
+msgid "emote-menu.gif-empty"
+msgstr "GIF не найдены."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1664
+#, icu-message-format
+msgid "emote-menu.gif-failed"
+msgstr "Не удалось отправить эту GIF. Попробуйте другую."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:899
+#, icu-message-format
+msgid "emote-menu.gif-loading"
+msgstr "Загрузка..."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:919
+#, icu-message-format
+msgid "emote-menu.gif-send"
+msgstr "Отправить"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1666
+#, icu-message-format
+msgid "emote-menu.gif-unavailable"
+msgstr "GIF временно недоступны."
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3308
+#, icu-message-format
+msgid "emote-menu.gifs"
+msgstr "GIF"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3192
+#, icu-message-format
+msgid "emote-menu.search-gifs"
+msgstr "Поиск в GIPHY"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2833
+#, icu-message-format
+msgid "emote-menu.source-set"
+msgstr "Смайлы канала {channel}"
+
+#: /src/modules/main_menu/components/emote-priorities.vue:62
+#, icu-message-format
+msgid "emote-source.unknown"
+msgstr "Неизвестный источник ({id})"
+
+#: /src/modules/chat/emotes.js:1218
+#, icu-message-format
+msgid "emote-updates.added"
+msgstr ""
+"{count, plural, one {Смайл {emotes} был добавлен} few {Смайлы {emotes} были "
+"добавлены} many {Смайлы {emotes} были добавлены} other {Смайлы {emotes} были "
+"добавлены}} в набор {set}."
+
+#: /src/modules/chat/emotes.js:1225
+#, icu-message-format
+msgid "emote-updates.modified"
+msgstr ""
+"{count, plural, one {Смайл {emotes} был обновлён} few {Смайлы {emotes} были "
+"обновлены} many {Смайлы {emotes} были обновлены} other {Смайлы {emotes} были "
+"обновлены}} в наборе {set}."
+
+#: /src/modules/chat/emotes.js:1232
+#, icu-message-format
+msgid "emote-updates.removed"
+msgstr ""
+"{count, plural, one {Смайл {emotes} был удалён} few {Смайлы {emotes} были "
+"удалены} many {Смайлы {emotes} были удалены} other {Смайлы {emotes} были "
+"удалены}} из набора {set}."
+
+#: /src/modules/chat/tokenizers.jsx:1795
+#, icu-message-format
+msgid "emote.artist"
+msgstr "Автор: {artist}"
+
+#: /src/modules/chat/tokenizers.jsx:1593
+#: /src/modules/chat/tokenizers.jsx:1599
+#: /src/modules/emote_card/components/card.vue:46
+#, icu-message-format
+msgid "emote.original-name"
+msgstr "Название: {name}"
+
+#: /src/modules/chat/tokenizers.jsx:1562
+#: /src/modules/emote_card/index.jsx:245
+#, icu-message-format
+msgid "emote.points"
+msgstr "Смайл за баллы канала"
+
+#: /src/sites/twitch-twilight/modules/featured-follow.vue:72
+#, icu-message-format
+msgid "featured-follow.button.follow"
+msgstr "Отслеживать"
+
+#: /src/sites/twitch-twilight/modules/featured-follow.vue:32
+#, icu-message-format
+msgid "featured-follow.error"
+msgstr "Произошла ошибка."
+
+#: /src/sites/twitch-twilight/modules/featured-follow.vue:105
+#, icu-message-format
+msgid "featured-follow.notify.off"
+msgstr "Уведомления сейчас отключены. Нажмите, чтобы включить."
+
+#: /src/std-components/follow-button.vue:8
+#, icu-message-format
+msgid "follow-btn.error"
+msgstr "Ошибка"
+
+#: /src/std-components/follow-button.vue:36
+#, icu-message-format
+msgid "follow-btn.follow"
+msgstr "Отслеживать"
+
+#: /src/std-components/follow-button.vue:17
+#, icu-message-format
+msgid "follow-btn.unfollow"
+msgstr "Отписаться"
+
+#: /src/modules/chat/index.js:117
+#, icu-message-format
+msgid "hl-reason.badge.label"
+msgstr "Значок"
+
+#: /src/modules/chat/index.js:115
+#, icu-message-format
+msgid "hl-reason.mention.label"
+msgstr "Упоминание"
+
+#: /src/modules/chat/index.js:118
+#, icu-message-format
+msgid "hl-reason.term.label"
+msgstr "Ключевое слово"
+
+#: /src/modules/chat/index.js:116
+#, icu-message-format
+msgid "hl-reason.user.label"
+msgstr "Пользователь"
+
+#: /src/modules/translation_ui/components/i18n-entry.vue:33
+#, icu-message-format
+msgid "i18n.ui.error"
+msgstr "Ошибка"
+
+#: /src/modules/link_card/components/card.vue:291
+#, icu-message-format
+msgid "link-card.manage-emote"
+msgstr "Управление смайлом"
+
+#: /src/modules/link_card/components/card.vue:30
+#, icu-message-format
+msgid "link-card.open-ext"
+msgstr "Открыть ссылку"
+
+#: /src/modules/link_card/components/card.vue:284
+#, icu-message-format
+msgid "link-card.preview"
+msgstr "Предпросмотр"
+
+#: /src/modules/link_card/components/card.vue:181
+#, icu-message-format
+msgid "link-card.shortened"
+msgstr "сокращённая"
+
+#: /src/modules/metadata.tsx:493
+#, icu-message-format
+msgid "metadata.clip-download"
+msgstr "Скачать"
+
+#: /src/sites/twitch-twilight/modules/directory/index.jsx:883
+#, icu-message-format
+msgid "metadata.flags.tooltip"
+msgstr "Предназначено для определённой аудитории. Может содержать:"
+
+#: /src/modules/metadata.tsx:730
+#: /src/sites/player/metadata.jsx:321
+#, icu-message-format
+msgid "metadata.player-stats.buffered"
+msgstr "Буферизовано: {buffered} сек"
+
+#: /src/modules/metadata.tsx:681
+#: /src/sites/player/metadata.jsx:280
+#, icu-message-format
+msgid "metadata.player-stats.tampered"
+msgstr ""
+"У вашего плеера неожиданный тип ({type}), что может повлиять на качество "
+"просмотра."
+
+#: /src/modules/metadata.tsx:412
+#: /src/sites/player/metadata.jsx:101
+#, icu-message-format
+msgid "metadata.uptime-no-id"
+msgstr "К сожалению, нам не удалось найти запись трансляции для текущего эфира."
+
+#: /src/sites/shared/player.jsx:2159
+#, icu-message-format
+msgid "player.clip-button"
+msgstr "Создать клип (Alt+X)"
+
+#: /src/sites/shared/player.jsx:2155
+#, icu-message-format
+msgid "player.clip-button.disabled"
+msgstr "Клипы отключены"
+
+#: /src/sites/shared/player.jsx:2036
+#, icu-message-format
+msgid "player.pip_button.swap"
+msgstr "Переключить режим «Картинка в картинке»"
+
+#: /src/modules/main_menu/components/socket-info.vue:245
+#, icu-message-format
+msgid "socket.info.connecting"
+msgstr "подключение"
+
+#: /src/modules/main_menu/components/tooltip-tos.vue:63
+#, icu-message-format
+msgid "tooltip.accept-tos"
+msgstr "Да, я принимаю Условия использования."
+
+#: /src/modules/main_menu/components/tooltip-tos.vue:22
+#, icu-message-format
+msgid "tooltip.decline-tos"
+msgstr "Я не принимаю."
+
+#: /src/modules/main_menu/components/tooltip-tos.vue:5
+#, icu-message-format
+msgid "tooltip.has-accepted"
+msgstr "Вы приняли Условия использования."
+
+#: /src/modules/main_menu/components/tooltip-tos.vue:26
+#, icu-message-format
+msgid "tooltip.has-declined-tos"
+msgstr ""
+"Мы больше не будем просить вас принять условия, но вы всё ещё можете "
+"изменить своё решение на этой странице."
+
+#: /src/modules/chat/link_providers.js:400
+#, icu-message-format
+msgctxt "/lib/resolvers/twitch.js:220"
+msgid "video.desc.1"
+msgstr "Видео пользователя {user}"
+
+#: /src/modules/chat/link_providers.js:387
+#, icu-message-format
+msgctxt "/lib/resolvers/twitch.js:217"
+msgid "video.desc.1.playing"
+msgstr "Видео пользователя {user} по игре {game}"
+
+#: /src/modules/chat/link_providers.js:421
+#, icu-message-format, lp-defaults:"{\"length\":58,\"views\":121,\"date\":\"2016-02-10T02:30:02.436Z\"}"
+msgctxt "/lib/resolvers/twitch.js:226"
+msgid "video.desc.2"
+msgstr "{length,duration} — Просмотров: {views,number} — {date,datetime}"
+
+#: /src/modules/chat/link_providers.js:466
+#, icu-message-format
+msgctxt "/lib/resolvers/twitch.js:261"
+msgid "video.views"
+msgstr "просмотров: {views,number}"
+
+#: /src/modules/viewer_cards/card.vue:55
+#, icu-message-format
+msgid "viewer-card.age"
+msgstr "{created,humantime}"
+
+#: /src/modules/viewer_cards/card.vue:52
+#, icu-message-format
+msgid "viewer-card.age-tip"
+msgstr "Аккаунт создан: {created,datetime}"
+
+#: /src/modules/viewer_cards/card.vue:75
+#: /src/modules/viewer_cards/card.vue:76
+#, icu-message-format
+msgid "viewer-card.close"
+msgstr "Закрыть"
+
+#: /src/modules/viewer_cards/components/error-tab.vue:8
+#, icu-message-format
+msgid "viewer-card.error"
+msgstr "При загрузке данных этого пользователя произошла ошибка."
+
+#: /src/modules/viewer_cards/card.vue:62
+#, icu-message-format
+msgid "viewer-card.follow"
+msgstr "{followed,humantime}"
+
+#: /src/modules/viewer_cards/card.vue:59
+#, icu-message-format
+msgid "viewer-card.follow-tip"
+msgstr "Отслеживает с: {followed,datetime}"
+
+#: /src/modules/viewer_cards/card.vue:69
+#, icu-message-format
+msgid "viewer-card.months"
+msgstr ""
+"{months, plural, one {# месяц} few {# месяца} many {# месяцев} other {# "
+"месяцев}}"
+
+#: /src/modules/viewer_cards/card.vue:66
+#, icu-message-format
+msgid "viewer-card.months-tip"
+msgstr ""
+"Подписан {months, plural, one {# месяц} few {# месяца} many {# месяцев} "
+"other {# месяцев}}"
+
+#: /src/modules/viewer_cards/card.vue:86
+#: /src/modules/viewer_cards/card.vue:87
+#, icu-message-format
+msgid "viewer-card.pin"
+msgstr "Закрепить"
