@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-27 16:53+0000\n"
+"PO-Revision-Date: 2026-11-28 16:51+0000\n"
 "Last-Translator: Oliver <puccec@cudovu.com>\n"
 "Language-Team: Russian <https://weblate.frankerfacez.com/projects/"
 "frankerfacez/addondeck/ru/>\n"
@@ -113,8 +113,9 @@ msgstr "{name} Клипы"
 #, icu-message-format, lp-defaults:"{\"removed\":1,\"total\":11}"
 msgid "addon.deck.end-filtered"
 msgstr ""
-"({удалено, количество} из {всего, во множественном числе, один {# элемент} "
-"другой {# элемент} } были скрыты фильтрацией на стороне клиента.)"
+"{removed, number} из {total, plural, one {# элемента} few {# элементов} many "
+"{# элементов} other {# элементов}} было скрыто фильтрацией на стороне "
+"клиента."
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
