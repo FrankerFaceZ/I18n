@@ -7321,7 +7321,7 @@
 			"id": "setting.add_ons.trubbel_s_utilities.overall",
 			"doc": "addon.trubbel",
 			"default": "Overall",
-			"source": "/src/trubbel/settings/twilight/ai-consent.js:48\n/src/trubbel/settings/twilight/clips.js:18\n/src/trubbel/settings/twilight/custom-style.js:48\n/src/trubbel/settings/twilight/experiments.js:16\n/src/trubbel/settings/twilight/icon-finder.js:89\n/src/trubbel/settings/twilight/moderator.js:18\n/src/trubbel/settings/twilight/prime.js:14\n/src/trubbel/settings/twilight/sidebar.js:100\n/src/trubbel/settings/twilight/sidebar.js:121\n/src/trubbel/settings/twilight/sidebar.js:143\n/src/trubbel/settings/twilight/sidebar.js:155",
+			"source": "/src/trubbel/settings/twilight/ai-consent.js:48\n/src/trubbel/settings/twilight/clips.js:18\n/src/trubbel/settings/twilight/custom-sidebar.js:107\n/src/trubbel/settings/twilight/custom-sidebar.js:119\n/src/trubbel/settings/twilight/custom-sidebar.js:135\n/src/trubbel/settings/twilight/custom-sidebar.js:152\n/src/trubbel/settings/twilight/custom-sidebar.js:164\n/src/trubbel/settings/twilight/custom-sidebar.js:176\n/src/trubbel/settings/twilight/custom-sidebar.js:196\n/src/trubbel/settings/twilight/custom-sidebar.js:2",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.overall.ai": {
@@ -7364,6 +7364,97 @@
 			"doc": "addon.trubbel",
 			"default": "Custom",
 			"source": "/src/trubbel/settings/twilight/custom-style.js:48",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar",
+			"doc": "addon.trubbel",
+			"default": "Custom Sidebar",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:107\n/src/trubbel/settings/twilight/custom-sidebar.js:119\n/src/trubbel/settings/twilight/custom-sidebar.js:135\n/src/trubbel/settings/twilight/custom-sidebar.js:152\n/src/trubbel/settings/twilight/custom-sidebar.js:164\n/src/trubbel/settings/twilight/custom-sidebar.js:176\n/src/trubbel/settings/twilight/custom-sidebar.js:196\n/src/trubbel/settings/twilight/custom-sidebar.js:211\n/src/trubbel/settings/twilight/custom-sidebar.js:223\n/src/trubbel/settings/twilight/cust",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders",
+			"doc": "addon.trubbel",
+			"default": "Folders",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:211\n/src/trubbel/settings/twilight/custom-sidebar.js:223\n/src/trubbel/settings/twilight/custom-sidebar.js:234\n/src/trubbel/settings/twilight/custom-sidebar.js:245",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.folders": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.folders",
+			"doc": "addon.trubbel",
+			"default": "Folders",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:245",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.general": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.general",
+			"doc": "addon.trubbel",
+			"default": "General",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:211\n/src/trubbel/settings/twilight/custom-sidebar.js:223\n/src/trubbel/settings/twilight/custom-sidebar.js:234",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general",
+			"doc": "addon.trubbel",
+			"default": "General",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:107\n/src/trubbel/settings/twilight/custom-sidebar.js:119\n/src/trubbel/settings/twilight/custom-sidebar.js:135\n/src/trubbel/settings/twilight/custom-sidebar.js:152\n/src/trubbel/settings/twilight/custom-sidebar.js:164\n/src/trubbel/settings/twilight/custom-sidebar.js:176\n/src/trubbel/settings/twilight/custom-sidebar.js:196\n/src/trubbel/settings/twilight/custom-sidebar.js:27\n/src/trubbel/settings/twilight/custom-sidebar.js:42\n/src/trubbel/settings/twilight/custom",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.appearance": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.appearance",
+			"doc": "addon.trubbel",
+			"default": "Appearance",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:107\n/src/trubbel/settings/twilight/custom-sidebar.js:119\n/src/trubbel/settings/twilight/custom-sidebar.js:135\n/src/trubbel/settings/twilight/custom-sidebar.js:152\n/src/trubbel/settings/twilight/custom-sidebar.js:164\n/src/trubbel/settings/twilight/custom-sidebar.js:84\n/src/trubbel/settings/twilight/custom-sidebar.js:95",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.events": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.events",
+			"doc": "addon.trubbel",
+			"default": "Events",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:176\n/src/trubbel/settings/twilight/custom-sidebar.js:196",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.general": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.general",
+			"doc": "addon.trubbel",
+			"default": "General",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:27\n/src/trubbel/settings/twilight/custom-sidebar.js:42\n/src/trubbel/settings/twilight/custom-sidebar.js:56\n/src/trubbel/settings/twilight/custom-sidebar.js:68",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels",
+			"doc": "addon.trubbel",
+			"default": "Pinned Channels",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:259",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels.pinned_channels": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels.pinned_channels",
+			"doc": "addon.trubbel",
+			"default": "Pinned Channels",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:259",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips",
+			"doc": "addon.trubbel",
+			"default": "Tooltips",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273\n/src/trubbel/settings/twilight/custom-sidebar.js:289\n/src/trubbel/settings/twilight/custom-sidebar.js:306\n/src/trubbel/settings/twilight/custom-sidebar.js:317\n/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview",
+			"doc": "addon.trubbel",
+			"default": "Preview",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273\n/src/trubbel/settings/twilight/custom-sidebar.js:289\n/src/trubbel/settings/twilight/custom-sidebar.js:306",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip": {
+			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip",
+			"doc": "addon.trubbel",
+			"default": "Tooltip",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:317\n/src/trubbel/settings/twilight/custom-sidebar.js:334",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.overall.experiments": {
@@ -10158,6 +10249,378 @@
 			"source": "/src/trubbel/settings/twilight/custom-style.js:48",
 			"context": null,
 			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline",
+			"doc": "addon.trubbel",
+			"default": "Show Avatar Border",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:107",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline.description",
+			"doc": "addon.trubbel",
+			"default": "Show the coloured border around avatars in the sidebar.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:107",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories",
+			"doc": "addon.trubbel",
+			"default": "Clickable Categories",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:152",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories.description",
+			"doc": "addon.trubbel",
+			"default": "Clicking a stream's category opens that category's directory instead of the channel.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:152",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events",
+			"doc": "addon.trubbel",
+			"default": "Compact Events",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:176",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events.description",
+			"doc": "addon.trubbel",
+			"default": "When a channel has more than one event, show them all on the stream as a single row of icons (with the Hype Train level and Watch Streak count), instead of only the most important one. The tooltip always shows every event in full.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:176",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.enabled": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.enabled",
+			"doc": "addon.trubbel",
+			"default": "Enable Custom Sidebar",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:27",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.enabled.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.enabled.description",
+			"doc": "addon.trubbel",
+			"default": "Replace Twitch's sidebar with a custom sidebar, in both the expanded and collapsed state.\n\n**Note:** You can use scroll-click on the **Show More** and **Show Less** buttons to fully expand or collapse the list.\n\n**Note:** Twitch only loads up to 100 followed channels, with live channels first. If you follow more than that, some offline channels may not be loaded, so they might not show up in your pinned channels or folders until they go live.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:27",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage",
+			"doc": "addon.trubbel",
+			"default": "Events",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:196",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage.description",
+			"doc": "addon.trubbel",
+			"default": "Choose which events are shown on streams and in tooltips.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:196",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled",
+			"doc": "addon.trubbel",
+			"default": "Enable Folders",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:211",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled.description",
+			"doc": "addon.trubbel",
+			"default": "Group channels into folders, shown as collapsible sections in the sidebar. Pinned channels stay at the top and aren't shown in folders.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:211",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_empty": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_empty",
+			"doc": "addon.trubbel",
+			"default": "Hide a folder when every channel in it is offline",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:223",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_offline": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_offline",
+			"doc": "addon.trubbel",
+			"default": "Only show live channels inside folders",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:234",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage",
+			"doc": "addon.trubbel",
+			"default": "Folders",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:245",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage.description",
+			"doc": "addon.trubbel",
+			"default": "Create folders and choose which channels go in them. A channel can only be in one folder, so adding it to another one moves it.\n\nFolders are shown in this order:",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:245",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.name_format": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format",
+			"doc": "addon.trubbel",
+			"default": "International Names",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:135",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.description",
+			"doc": "addon.trubbel",
+			"default": "Show international display names.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:135",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.0": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.0",
+			"doc": "addon.trubbel",
+			"default": "International Name (Username)",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:144",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.1": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.1",
+			"doc": "addon.trubbel",
+			"default": "International Name",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:145",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.2": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.2",
+			"doc": "addon.trubbel",
+			"default": "Username",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:146",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage",
+			"doc": "addon.trubbel",
+			"default": "Pinned Channels",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:259",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage.description",
+			"doc": "addon.trubbel",
+			"default": "These are always listed at the top of the sidebar. (live channels before offline ones)\n\nDrag the handle or use the arrows to reorder them. You can also pin and unpin channels with the pin button on each stream.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:259",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview",
+			"doc": "addon.trubbel",
+			"default": "Preview Type",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.audio": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.audio",
+			"doc": "addon.trubbel",
+			"default": "Preview Audio",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:306",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay",
+			"doc": "addon.trubbel",
+			"default": "Tooltip Delay",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay.description",
+			"doc": "addon.trubbel",
+			"default": "How long to hover before the tooltip is shown, in milliseconds. Use `0` for no delay.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality",
+			"doc": "addon.trubbel",
+			"default": "Preview Quality",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:289",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.160p30": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.160p30",
+			"doc": "addon.trubbel",
+			"default": "160p",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:297",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.360p30": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.360p30",
+			"doc": "addon.trubbel",
+			"default": "360p",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:298",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.480p30": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.480p30",
+			"doc": "addon.trubbel",
+			"default": "480p",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:299",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.chunked": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.chunked",
+			"doc": "addon.trubbel",
+			"default": "Source",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:300",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size",
+			"doc": "addon.trubbel",
+			"default": "Tooltip Size",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:317",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description",
+			"doc": "addon.trubbel",
+			"default": "Adjust the size of the tooltip and it's preview.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:317",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.0": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.0",
+			"doc": "addon.trubbel",
+			"default": "No Preview",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:281",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1",
+			"doc": "addon.trubbel",
+			"default": "Thumbnail",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:282",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2",
+			"doc": "addon.trubbel",
+			"default": "Video",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:283",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.show_all": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.show_all",
+			"doc": "addon.trubbel",
+			"default": "Always Show All Channels",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:56",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.show_all.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.show_all.description",
+			"doc": "addon.trubbel",
+			"default": "List every channel at once, without the **Show More** / **Show Less**-buttons.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:56",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars",
+			"doc": "addon.trubbel",
+			"default": "Show Avatars",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:95",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars.description",
+			"doc": "addon.trubbel",
+			"default": "Avatars are always shown when the sidebar is collapsed.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:95",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.show_offline": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.show_offline",
+			"doc": "addon.trubbel",
+			"default": "Show Offline Channels",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:42",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.sort": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.sort",
+			"doc": "addon.trubbel",
+			"default": "Sort Order",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:68",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.sort.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.sort.description",
+			"doc": "addon.trubbel",
+			"default": "How the followed channels are sorted. This can also be changed by clicking \"Followed Channels\" at the top of the sidebar. Live channels are always listed before offline ones.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:68",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback",
+			"doc": "addon.trubbel",
+			"default": "Show Title Without Category",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:164",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback.description",
+			"doc": "addon.trubbel",
+			"default": "When a stream has no category, show the stream title in it's place.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:164",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.uptime": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.uptime",
+			"doc": "addon.trubbel",
+			"default": "Stream Uptime",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:84",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count",
+			"doc": "addon.trubbel",
+			"default": "Viewer Count",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:119",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.0": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.0",
+			"doc": "addon.trubbel",
+			"default": "Hidden",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:127",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.1": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.1",
+			"doc": "addon.trubbel",
+			"default": "Full",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:128",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.2": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.2",
+			"doc": "addon.trubbel",
+			"default": "Shortened",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:129",
+			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.moderator.channels": {
 			"id": "setting.entry.addon.trubbel.twilight.moderator.channels",

@@ -1073,15 +1073,14 @@ msgstr "Progress"
 
 #: /src/trubbel/settings/twilight/ai-consent.js:48
 #: /src/trubbel/settings/twilight/clips.js:18
-#: /src/trubbel/settings/twilight/custom-style.js:48
-#: /src/trubbel/settings/twilight/experiments.js:16
-#: /src/trubbel/settings/twilight/icon-finder.js:89
-#: /src/trubbel/settings/twilight/moderator.js:18
-#: /src/trubbel/settings/twilight/prime.js:14
-#: /src/trubbel/settings/twilight/sidebar.js:100
-#: /src/trubbel/settings/twilight/sidebar.js:121
-#: /src/trubbel/settings/twilight/sidebar.js:143
-#: /src/trubbel/settings/twilight/sidebar.js:155
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#: /src/trubbel/settings/twilight/custom-sidebar.js:2
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.overall"
 msgstr "Overall"
@@ -1115,6 +1114,115 @@ msgstr "CSS"
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.overall.css.custom"
 msgstr "Custom"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#: /src/trubbel/settings/twilight/cust
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar"
+msgstr "Custom Sidebar"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#: /src/trubbel/settings/twilight/custom-sidebar.js:234
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders"
+msgstr "Folders"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.folders"
+msgstr "Folders"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#: /src/trubbel/settings/twilight/custom-sidebar.js:234
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.general"
+msgstr "General"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#: /src/trubbel/settings/twilight/custom-sidebar.js:42
+#: /src/trubbel/settings/twilight/custom
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general"
+msgstr "General"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:84
+#: /src/trubbel/settings/twilight/custom-sidebar.js:95
+#, icu-message-format
+msgid ""
+"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general."
+"appearance"
+msgstr "Appearance"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.events"
+msgstr "Events"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#: /src/trubbel/settings/twilight/custom-sidebar.js:42
+#: /src/trubbel/settings/twilight/custom-sidebar.js:56
+#: /src/trubbel/settings/twilight/custom-sidebar.js:68
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.general"
+msgstr "General"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels"
+msgstr "Pinned Channels"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format
+msgid ""
+"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels."
+"pinned_channels"
+msgstr "Pinned Channels"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#: /src/trubbel/settings/twilight/custom-sidebar.js:289
+#: /src/trubbel/settings/twilight/custom-sidebar.js:306
+#: /src/trubbel/settings/twilight/custom-sidebar.js:317
+#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips"
+msgstr "Tooltips"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#: /src/trubbel/settings/twilight/custom-sidebar.js:289
+#: /src/trubbel/settings/twilight/custom-sidebar.js:306
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview"
+msgstr "Preview"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:317
+#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip"
+msgstr "Tooltip"
 
 #: /src/trubbel/settings/twilight/experiments.js:16
 #, icu-message-format
@@ -3460,6 +3568,321 @@ msgstr "Custom CSS"
 #, icu-message-format, md-text
 msgid "setting.entry.addon.trubbel.twilight.css.custom.description"
 msgstr "Plain CSS, applied to Twitch as you type."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline"
+msgstr "Show Avatar Border"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline."
+"description"
+msgstr "Show the coloured border around avatars in the sidebar."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories"
+msgstr "Clickable Categories"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories."
+"description"
+msgstr ""
+"Clicking a stream's category opens that category's directory instead of the "
+"channel."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events"
+msgstr "Compact Events"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events."
+"description"
+msgstr ""
+"When a channel has more than one event, show them all on the stream as a "
+"single row of icons (with the Hype Train level and Watch Streak count), "
+"instead of only the most important one. The tooltip always shows every "
+"event in full."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.enabled"
+msgstr "Enable Custom Sidebar"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.enabled.description"
+msgstr ""
+"Replace Twitch's sidebar with a custom sidebar, in both the expanded and "
+"collapsed state.\n"
+"\n"
+"**Note:** You can use scroll-click on the **Show More** and **Show Less** "
+"buttons to fully expand or collapse the list.\n"
+"\n"
+"**Note:** Twitch only loads up to 100 followed channels, with live channels "
+"first. If you follow more than that, some offline channels may not be "
+"loaded, so they might not show up in your pinned channels or folders until "
+"they go live."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage"
+msgstr "Events"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage."
+"description"
+msgstr "Choose which events are shown on streams and in tooltips."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled"
+msgstr "Enable Folders"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled."
+"description"
+msgstr ""
+"Group channels into folders, shown as collapsible sections in the sidebar. "
+"Pinned channels stay at the top and aren't shown in folders."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_empty"
+msgstr "Hide a folder when every channel in it is offline"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:234
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_offline"
+msgstr "Only show live channels inside folders"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage"
+msgstr "Folders"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage."
+"description"
+msgstr ""
+"Create folders and choose which channels go in them. A channel can only be "
+"in one folder, so adding it to another one moves it.\n"
+"\n"
+"Folders are shown in this order:"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format"
+msgstr "International Names"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.description"
+msgstr "Show international display names."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:144
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.0"
+msgstr "International Name (Username)"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:145
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.1"
+msgstr "International Name"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:146
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.2"
+msgstr "Username"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage"
+msgstr "Pinned Channels"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage."
+"description"
+msgstr ""
+"These are always listed at the top of the sidebar. (live channels before "
+"offline ones)\n"
+"\n"
+"Drag the handle or use the arrows to reorder them. You can also pin and "
+"unpin channels with the pin button on each stream."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview"
+msgstr "Preview Type"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:306
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.audio"
+msgstr "Preview Audio"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay"
+msgstr "Tooltip Delay"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay."
+"description"
+msgstr ""
+"How long to hover before the tooltip is shown, in milliseconds. Use `0` for "
+"no delay."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:289
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality"
+msgstr "Preview Quality"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:297
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.1"
+"60p30"
+msgstr "160p"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:298
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.3"
+"60p30"
+msgstr "360p"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:299
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.4"
+"80p30"
+msgstr "480p"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:300
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values."
+"chunked"
+msgstr "Source"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:317
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size"
+msgstr "Tooltip Size"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:317
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description"
+msgstr "Adjust the size of the tooltip and it's preview."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:281
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.0"
+msgstr "No Preview"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:282
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1"
+msgstr "Thumbnail"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:283
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2"
+msgstr "Video"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:56
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_all"
+msgstr "Always Show All Channels"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:56
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_all.description"
+msgstr ""
+"List every channel at once, without the **Show More** / **Show "
+"Less**-buttons."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:95
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars"
+msgstr "Show Avatars"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:95
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars.description"
+msgstr "Avatars are always shown when the sidebar is collapsed."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:42
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_offline"
+msgstr "Show Offline Channels"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:68
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.sort"
+msgstr "Sort Order"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:68
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.sort.description"
+msgstr ""
+"How the followed channels are sorted. This can also be changed by clicking "
+"\"Followed Channels\" at the top of the sidebar. Live channels are always "
+"listed before offline ones."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback"
+msgstr "Show Title Without Category"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback."
+"description"
+msgstr "When a stream has no category, show the stream title in it's place."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:84
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.uptime"
+msgstr "Stream Uptime"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count"
+msgstr "Viewer Count"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:127
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.0"
+msgstr "Hidden"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:128
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.1"
+msgstr "Full"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:129
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.2"
+msgstr "Shortened"
 
 #: /src/trubbel/settings/twilight/moderator.js:18
 #, icu-message-format
