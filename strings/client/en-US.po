@@ -132,7 +132,7 @@ msgstr "Schedule"
 msgid "channel.links.videos"
 msgstr "Videos"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:663
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:674
 #, icu-message-format
 msgid "chat.acting"
 msgstr "Taking Action"
@@ -492,7 +492,7 @@ msgstr "An attempt by a moderator to clear chat was ignored."
 msgid "chat.message-deleted"
 msgstr "<message deleted>"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:660
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:671
 #, icu-message-format
 msgid "chat.messages-below"
 msgstr "Chat Paused Due to Scroll"
@@ -532,10 +532,15 @@ msgstr "Editing {user.login}..."
 msgid "chat.overrides.name"
 msgstr "Name"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:674
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:685
 #, icu-message-format, lp-defaults:"{\"reason\":\"Ctrl or Mouse\"}"
 msgid "chat.paused"
 msgstr "Chat Paused Due to {reason}"
+
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:711
+#, icu-message-format
+msgid "chat.paused.unread"
+msgstr "{count, plural, one {# new message} other {# new messages}}"
 
 #: /src/sites/twitch-twilight/modules/chat/points.js:51
 #, icu-message-format
@@ -1936,22 +1941,22 @@ msgstr "Translation Tester"
 msgid "i18n.ui.upload"
 msgstr "Upload Changes"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:666
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:677
 #, icu-message-format
 msgid "key.alt"
 msgstr "Alt Key"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:670
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:681
 #, icu-message-format
 msgid "key.alt_mouse"
 msgstr "Alt or Mouse"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:664
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:675
 #, icu-message-format
 msgid "key.ctrl"
 msgstr "Ctrl Key"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:668
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:679
 #, icu-message-format
 msgid "key.ctrl_mouse"
 msgstr "Ctrl or Mouse"
@@ -1961,27 +1966,27 @@ msgstr "Ctrl or Mouse"
 msgid "key.hover"
 msgstr "Hover"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:665
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:676
 #, icu-message-format
 msgid "key.meta"
 msgstr "Meta Key"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:669
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:680
 #, icu-message-format
 msgid "key.meta_mouse"
 msgstr "Meta or Mouse"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:672
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:683
 #, icu-message-format
 msgid "key.mouse"
 msgstr "Mouse Movement"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:667
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:678
 #, icu-message-format
 msgid "key.shift"
 msgstr "Shift Key"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:671
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:682
 #, icu-message-format
 msgid "key.shift_mouse"
 msgstr "Shift or Mouse"

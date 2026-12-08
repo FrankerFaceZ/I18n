@@ -1206,6 +1206,7 @@ msgctxt ""
 "/\n"
 "/\n"
 "/\n"
+"/\n"
 "FFZ Control Center"
 msgid "setting.appearance"
 msgstr "Appearance"
@@ -1857,6 +1858,7 @@ msgctxt ""
 "/sr\n"
 "/sr\n"
 "/sr\n"
+"/sr\n"
 "/src\n"
 "/src\n"
 "/src\n"
@@ -2095,6 +2097,7 @@ msgstr "General"
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:59
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:68
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:86
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:95
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.chat.behavior.scrolling"
@@ -5522,11 +5525,16 @@ msgstr "0.75 Seconds"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:86
 #, icu-message-format
+msgid "setting.entry.chat.scroller.show-unread"
+msgstr "Show the number of new messages while chat is paused."
+
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:95
+#, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.scroller.smooth-scroll"
 msgstr "Smooth Scrolling"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:86
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:95
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.scroller.smooth-scroll.description"
@@ -5537,27 +5545,27 @@ msgstr ""
 "Smoothly slide new chat messages into view. Speed will increase as "
 "necessary to keep up with chat."
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:94
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:103
 #, icu-message-format
 msgid "setting.entry.chat.scroller.smooth-scroll.values.0"
 msgstr "Disabled"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:95
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:104
 #, icu-message-format
 msgid "setting.entry.chat.scroller.smooth-scroll.values.1"
 msgstr "Slow"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:96
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:105
 #, icu-message-format
 msgid "setting.entry.chat.scroller.smooth-scroll.values.2"
 msgstr "Medium"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:97
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:106
 #, icu-message-format
 msgid "setting.entry.chat.scroller.smooth-scroll.values.3"
 msgstr "Fast"
 
-#: /src/sites/twitch-twilight/modules/chat/scroller.js:98
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:107
 #, icu-message-format
 msgid "setting.entry.chat.scroller.smooth-scroll.values.4"
 msgstr "Very Fast"

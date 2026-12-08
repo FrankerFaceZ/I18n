@@ -12320,7 +12320,7 @@
 			"id": "chat.acting",
 			"doc": "client",
 			"default": "Taking Action",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:663",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:674",
 			"context": null
 		},
 		"chat.actions.ban": {
@@ -12910,7 +12910,7 @@
 			"id": "chat.messages-below",
 			"doc": "client",
 			"default": "Chat Paused Due to Scroll",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:660",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:671",
 			"context": null,
 			"revision": 3
 		},
@@ -12984,11 +12984,21 @@
 			"id": "chat.paused",
 			"doc": "client",
 			"default": "Chat Paused Due to {reason}",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:674",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:685",
 			"context": "{\"reason\":\"Ctrl or Mouse\"}",
 			"revision": 3,
 			"placeholders": [
 				"reason"
+			]
+		},
+		"chat.paused.unread": {
+			"id": "chat.paused.unread",
+			"doc": "client",
+			"default": "{count, plural, one {# new message} other {# new messages}}",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:711",
+			"context": null,
+			"placeholders": [
+				"count"
 			]
 		},
 		"chat.points.animated": {
@@ -15161,7 +15171,7 @@
 			"id": "key.alt",
 			"doc": "client",
 			"default": "Alt Key",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:666",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:677",
 			"context": null,
 			"revision": 1
 		},
@@ -15169,7 +15179,7 @@
 			"id": "key.alt_mouse",
 			"doc": "client",
 			"default": "Alt or Mouse",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:670",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:681",
 			"context": null,
 			"revision": 1
 		},
@@ -15177,7 +15187,7 @@
 			"id": "key.ctrl",
 			"doc": "client",
 			"default": "Ctrl Key",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:664",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:675",
 			"context": null,
 			"revision": 1
 		},
@@ -15185,7 +15195,7 @@
 			"id": "key.ctrl_mouse",
 			"doc": "client",
 			"default": "Ctrl or Mouse",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:668",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:679",
 			"context": null,
 			"revision": 2
 		},
@@ -15201,7 +15211,7 @@
 			"id": "key.meta",
 			"doc": "client",
 			"default": "Meta Key",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:665",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:676",
 			"context": null,
 			"revision": 1
 		},
@@ -15209,7 +15219,7 @@
 			"id": "key.meta_mouse",
 			"doc": "client",
 			"default": "Meta or Mouse",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:669",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:680",
 			"context": null,
 			"revision": 1
 		},
@@ -15217,7 +15227,7 @@
 			"id": "key.mouse",
 			"doc": "client",
 			"default": "Mouse Movement",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:672",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:683",
 			"context": null,
 			"revision": 1
 		},
@@ -15225,7 +15235,7 @@
 			"id": "key.shift",
 			"doc": "client",
 			"default": "Shift Key",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:667",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:678",
 			"context": null,
 			"revision": 1
 		},
@@ -15233,7 +15243,7 @@
 			"id": "key.shift_mouse",
 			"doc": "client",
 			"default": "Shift or Mouse",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:671",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:682",
 			"context": null,
 			"revision": 1
 		},
@@ -19743,7 +19753,7 @@
 			"id": "setting.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
+			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -20416,7 +20426,7 @@
 			"id": "setting.chat.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
+			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -20605,7 +20615,7 @@
 			"id": "setting.chat.behavior.scrolling",
 			"doc": "settings",
 			"default": "Scrolling",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:37\n/src/sites/twitch-twilight/modules/chat/scroller.js:59\n/src/sites/twitch-twilight/modules/chat/scroller.js:68\n/src/sites/twitch-twilight/modules/chat/scroller.js:86\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:37\n/src/sites/twitch-twilight/modules/chat/scroller.js:59\n/src/sites/twitch-twilight/modules/chat/scroller.js:68\n/src/sites/twitch-twilight/modules/chat/scroller.js:86\n/src/sites/twitch-twilight/modules/chat/scroller.js:95\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -24953,11 +24963,18 @@
 			"context": null,
 			"revision": 1
 		},
+		"setting.entry.chat.scroller.show-unread": {
+			"id": "setting.entry.chat.scroller.show-unread",
+			"doc": "settings",
+			"default": "Show the number of new messages while chat is paused.",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:86",
+			"context": null
+		},
 		"setting.entry.chat.scroller.smooth-scroll": {
 			"id": "setting.entry.chat.scroller.smooth-scroll",
 			"doc": "settings",
 			"default": "Smooth Scrolling",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:86\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:95\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -24965,7 +24982,7 @@
 			"id": "setting.entry.chat.scroller.smooth-scroll.description",
 			"doc": "settings",
 			"default": "**Note:** This may not behave well depending on your browser. Disable this if you encounter issues.\n\nSmoothly slide new chat messages into view. Speed will increase as necessary to keep up with chat.",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:86\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:95\nFFZ Control Center",
 			"context": null,
 			"revision": 2,
 			"markdown": true
@@ -24974,7 +24991,7 @@
 			"id": "setting.entry.chat.scroller.smooth-scroll.values.0",
 			"doc": "settings",
 			"default": "Disabled",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:94",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:103",
 			"context": null,
 			"revision": 1
 		},
@@ -24982,7 +24999,7 @@
 			"id": "setting.entry.chat.scroller.smooth-scroll.values.1",
 			"doc": "settings",
 			"default": "Slow",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:95",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:104",
 			"context": null,
 			"revision": 1
 		},
@@ -24990,7 +25007,7 @@
 			"id": "setting.entry.chat.scroller.smooth-scroll.values.2",
 			"doc": "settings",
 			"default": "Medium",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:96",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:105",
 			"context": null,
 			"revision": 1
 		},
@@ -24998,7 +25015,7 @@
 			"id": "setting.entry.chat.scroller.smooth-scroll.values.3",
 			"doc": "settings",
 			"default": "Fast",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:97",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:106",
 			"context": null,
 			"revision": 1
 		},
@@ -25006,7 +25023,7 @@
 			"id": "setting.entry.chat.scroller.smooth-scroll.values.4",
 			"doc": "settings",
 			"default": "Very Fast",
-			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:98",
+			"source": "/src/sites/twitch-twilight/modules/chat/scroller.js:107",
 			"context": null,
 			"revision": 1
 		},
