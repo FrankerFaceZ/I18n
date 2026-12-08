@@ -7181,7 +7181,7 @@
 			"id": "setting.add_ons.trubbel_s_utilities.channel.vods",
 			"doc": "addon.trubbel",
 			"default": "VODs",
-			"source": "/src/trubbel/settings/channel/vods.js:105\n/src/trubbel/settings/channel/vods.js:120\n/src/trubbel/settings/channel/vods.js:133\n/src/trubbel/settings/channel/vods.js:24\n/src/trubbel/settings/channel/vods.js:38\n/src/trubbel/settings/channel/vods.js:51\n/src/trubbel/settings/channel/vods.js:76\n/src/trubbel/settings/channel/vods.js:89",
+			"source": "/src/trubbel/settings/channel/vods.js:105\n/src/trubbel/settings/channel/vods.js:120\n/src/trubbel/settings/channel/vods.js:133\n/src/trubbel/settings/channel/vods.js:145\n/src/trubbel/settings/channel/vods.js:159\n/src/trubbel/settings/channel/vods.js:170\n/src/trubbel/settings/channel/vods.js:184\n/src/trubbel/settings/channel/vods.js:203\n/src/trubbel/settings/channel/vods.js:24\n/src/trubbel/settings/channel/vods.js:38\n/src/trubbel/settings/channel/vods.js:51\n/src/trubbel/settings/channel/vods.js:76\n/src/trubbel",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.channel.vods.playback": {
@@ -7209,7 +7209,7 @@
 			"id": "setting.add_ons.trubbel_s_utilities.channel.vods.segments",
 			"doc": "addon.trubbel",
 			"default": "Segments",
-			"source": "/src/trubbel/settings/channel/vods.js:120\n/src/trubbel/settings/channel/vods.js:133",
+			"source": "/src/trubbel/settings/channel/vods.js:120\n/src/trubbel/settings/channel/vods.js:133\n/src/trubbel/settings/channel/vods.js:145\n/src/trubbel/settings/channel/vods.js:159\n/src/trubbel/settings/channel/vods.js:170\n/src/trubbel/settings/channel/vods.js:184\n/src/trubbel/settings/channel/vods.js:203",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.dashboard": {
@@ -7440,21 +7440,21 @@
 			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips",
 			"doc": "addon.trubbel",
 			"default": "Tooltips",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273\n/src/trubbel/settings/twilight/custom-sidebar.js:289\n/src/trubbel/settings/twilight/custom-sidebar.js:306\n/src/trubbel/settings/twilight/custom-sidebar.js:317\n/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273\n/src/trubbel/settings/twilight/custom-sidebar.js:290\n/src/trubbel/settings/twilight/custom-sidebar.js:307\n/src/trubbel/settings/twilight/custom-sidebar.js:318\n/src/trubbel/settings/twilight/custom-sidebar.js:335",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview": {
 			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview",
 			"doc": "addon.trubbel",
 			"default": "Preview",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273\n/src/trubbel/settings/twilight/custom-sidebar.js:289\n/src/trubbel/settings/twilight/custom-sidebar.js:306",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273\n/src/trubbel/settings/twilight/custom-sidebar.js:290\n/src/trubbel/settings/twilight/custom-sidebar.js:307",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip": {
 			"id": "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip",
 			"doc": "addon.trubbel",
 			"default": "Tooltip",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:317\n/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:318\n/src/trubbel/settings/twilight/custom-sidebar.js:335",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.overall.experiments": {
@@ -9986,12 +9986,115 @@
 			"context": null,
 			"markdown": true
 		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek",
+			"doc": "addon.trubbel",
+			"default": "Don't skip muted segments you seek into",
+			"source": "/src/trubbel/settings/channel/vods.js:203",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek.description": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek.description",
+			"doc": "addon.trubbel",
+			"default": "Only skip a muted segment when normal playback reaches it. Seeking directly into a muted segment will let it play.",
+			"source": "/src/trubbel/settings/channel/vods.js:203",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position",
+			"doc": "addon.trubbel",
+			"default": "Notice position",
+			"source": "/src/trubbel/settings/channel/vods.js:184",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.description": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.description",
+			"doc": "addon.trubbel",
+			"default": "Choose where within the player the muted segment notices appear.",
+			"source": "/src/trubbel/settings/channel/vods.js:184",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.bottom-left": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.bottom-left",
+			"doc": "addon.trubbel",
+			"default": "Bottom Left",
+			"source": "/src/trubbel/settings/channel/vods.js:195",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.bottom-right": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.bottom-right",
+			"doc": "addon.trubbel",
+			"default": "Bottom Right",
+			"source": "/src/trubbel/settings/channel/vods.js:196",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.top-left": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.top-left",
+			"doc": "addon.trubbel",
+			"default": "Top Left",
+			"source": "/src/trubbel/settings/channel/vods.js:193",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.top-right": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position.values.top-right",
+			"doc": "addon.trubbel",
+			"default": "Top Right",
+			"source": "/src/trubbel/settings/channel/vods.js:194",
+			"context": null
+		},
 		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification": {
 			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification",
 			"doc": "addon.trubbel",
-			"default": "Display a notification whenever a muted segment is skipped",
+			"default": "Show a notice when a muted segment is skipped",
+			"source": "/src/trubbel/settings/channel/vods.js:159",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification.duration": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification.duration",
+			"doc": "addon.trubbel",
+			"default": "Skipped notice duration",
+			"source": "/src/trubbel/settings/channel/vods.js:170",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification.duration.description": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification.duration.description",
+			"doc": "addon.trubbel",
+			"default": "How many seconds the notice stays visible after a muted segment is skipped. Valid range: 1 - 60.",
+			"source": "/src/trubbel/settings/channel/vods.js:170",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming",
+			"doc": "addon.trubbel",
+			"default": "Show a notice before a muted segment starts",
 			"source": "/src/trubbel/settings/channel/vods.js:133",
 			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming.description": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming.description",
+			"doc": "addon.trubbel",
+			"default": "Displays a notice in the player before a muted segment is skipped, including how long the muted segment is.",
+			"source": "/src/trubbel/settings/channel/vods.js:133",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming.duration": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming.duration",
+			"doc": "addon.trubbel",
+			"default": "Upcoming notice time",
+			"source": "/src/trubbel/settings/channel/vods.js:145",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming.duration.description": {
+			"id": "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming.duration.description",
+			"doc": "addon.trubbel",
+			"default": "How many seconds before a muted segment the notice appears. Valid range: 1 - 60.",
+			"source": "/src/trubbel/settings/channel/vods.js:145",
+			"context": null,
+			"markdown": true
 		},
 		"setting.entry.addon.trubbel.dashboard.video_producer.deletion_date": {
 			"id": "setting.entry.addon.trubbel.dashboard.video_producer.deletion_date",
@@ -10431,21 +10534,29 @@
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.audio",
 			"doc": "addon.trubbel",
 			"default": "Preview Audio",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:306",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:307",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay",
 			"doc": "addon.trubbel",
 			"default": "Tooltip Delay",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:335",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay.description": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay.description",
 			"doc": "addon.trubbel",
 			"default": "How long to hover before the tooltip is shown, in milliseconds. Use `0` for no delay.",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:334",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:335",
+			"context": null,
+			"markdown": true
+		},
+		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.description": {
+			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.description",
+			"doc": "addon.trubbel",
+			"default": "**Note:** Video previews of streams with content warnings (such as mature-rated games) may show \"intended for certain audiences\" overlays. Press and hold down **Shift** while a tooltip is open to keep it in place, then click on **Start Watching** in the preview.",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:273",
 			"context": null,
 			"markdown": true
 		},
@@ -10453,49 +10564,49 @@
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality",
 			"doc": "addon.trubbel",
 			"default": "Preview Quality",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:289",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:290",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.160p30": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.160p30",
 			"doc": "addon.trubbel",
 			"default": "160p",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:297",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:298",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.360p30": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.360p30",
 			"doc": "addon.trubbel",
 			"default": "360p",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:298",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:299",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.480p30": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.480p30",
 			"doc": "addon.trubbel",
 			"default": "480p",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:299",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:300",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.chunked": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.chunked",
 			"doc": "addon.trubbel",
 			"default": "Source",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:300",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:301",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size",
 			"doc": "addon.trubbel",
 			"default": "Tooltip Size",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:317",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:318",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description",
 			"doc": "addon.trubbel",
 			"default": "Adjust the size of the tooltip and it's preview.",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:317",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:318",
 			"context": null,
 			"markdown": true
 		},
@@ -10503,21 +10614,21 @@
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.0",
 			"doc": "addon.trubbel",
 			"default": "No Preview",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:281",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:282",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1",
 			"doc": "addon.trubbel",
 			"default": "Thumbnail",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:282",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:283",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2": {
 			"id": "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2",
 			"doc": "addon.trubbel",
 			"default": "Video",
-			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:283",
+			"source": "/src/trubbel/settings/twilight/custom-sidebar.js:284",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.twilight.custom_sidebar.show_all": {

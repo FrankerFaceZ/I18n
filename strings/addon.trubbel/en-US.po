@@ -942,11 +942,16 @@ msgstr "Reset"
 #: /src/trubbel/settings/channel/vods.js:105
 #: /src/trubbel/settings/channel/vods.js:120
 #: /src/trubbel/settings/channel/vods.js:133
+#: /src/trubbel/settings/channel/vods.js:145
+#: /src/trubbel/settings/channel/vods.js:159
+#: /src/trubbel/settings/channel/vods.js:170
+#: /src/trubbel/settings/channel/vods.js:184
+#: /src/trubbel/settings/channel/vods.js:203
 #: /src/trubbel/settings/channel/vods.js:24
 #: /src/trubbel/settings/channel/vods.js:38
 #: /src/trubbel/settings/channel/vods.js:51
 #: /src/trubbel/settings/channel/vods.js:76
-#: /src/trubbel/settings/channel/vods.js:89
+#: /src/trubbel
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.channel.vods"
 msgstr "VODs"
@@ -971,6 +976,11 @@ msgstr "Seeking"
 
 #: /src/trubbel/settings/channel/vods.js:120
 #: /src/trubbel/settings/channel/vods.js:133
+#: /src/trubbel/settings/channel/vods.js:145
+#: /src/trubbel/settings/channel/vods.js:159
+#: /src/trubbel/settings/channel/vods.js:170
+#: /src/trubbel/settings/channel/vods.js:184
+#: /src/trubbel/settings/channel/vods.js:203
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.channel.vods.segments"
 msgstr "Segments"
@@ -1203,23 +1213,23 @@ msgid ""
 msgstr "Pinned Channels"
 
 #: /src/trubbel/settings/twilight/custom-sidebar.js:273
-#: /src/trubbel/settings/twilight/custom-sidebar.js:289
-#: /src/trubbel/settings/twilight/custom-sidebar.js:306
-#: /src/trubbel/settings/twilight/custom-sidebar.js:317
-#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#: /src/trubbel/settings/twilight/custom-sidebar.js:290
+#: /src/trubbel/settings/twilight/custom-sidebar.js:307
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips"
 msgstr "Tooltips"
 
 #: /src/trubbel/settings/twilight/custom-sidebar.js:273
-#: /src/trubbel/settings/twilight/custom-sidebar.js:289
-#: /src/trubbel/settings/twilight/custom-sidebar.js:306
+#: /src/trubbel/settings/twilight/custom-sidebar.js:290
+#: /src/trubbel/settings/twilight/custom-sidebar.js:307
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview"
 msgstr "Preview"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:317
-#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip"
 msgstr "Tooltip"
@@ -3352,10 +3362,110 @@ msgstr ""
 "Once you reach the start of a muted segment, this will automatically skip "
 "to the end of said muted segment."
 
-#: /src/trubbel/settings/channel/vods.js:133
+#: /src/trubbel/settings/channel/vods.js:203
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek"
+msgstr "Don't skip muted segments you seek into"
+
+#: /src/trubbel/settings/channel/vods.js:203
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek."
+"description"
+msgstr ""
+"Only skip a muted segment when normal playback reaches it. Seeking directly "
+"into a muted segment will let it play."
+
+#: /src/trubbel/settings/channel/vods.js:184
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position"
+msgstr "Notice position"
+
+#: /src/trubbel/settings/channel/vods.js:184
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.description"
+msgstr "Choose where within the player the muted segment notices appear."
+
+#: /src/trubbel/settings/channel/vods.js:195
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.bottom-left"
+msgstr "Bottom Left"
+
+#: /src/trubbel/settings/channel/vods.js:196
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.bottom-right"
+msgstr "Bottom Right"
+
+#: /src/trubbel/settings/channel/vods.js:193
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.top-left"
+msgstr "Top Left"
+
+#: /src/trubbel/settings/channel/vods.js:194
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.top-right"
+msgstr "Top Right"
+
+#: /src/trubbel/settings/channel/vods.js:159
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification"
-msgstr "Display a notification whenever a muted segment is skipped"
+msgstr "Show a notice when a muted segment is skipped"
+
+#: /src/trubbel/settings/channel/vods.js:170
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification."
+"duration"
+msgstr "Skipped notice duration"
+
+#: /src/trubbel/settings/channel/vods.js:170
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification."
+"duration.description"
+msgstr ""
+"How many seconds the notice stays visible after a muted segment is skipped. "
+"Valid range: 1 - 60."
+
+#: /src/trubbel/settings/channel/vods.js:133
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming"
+msgstr "Show a notice before a muted segment starts"
+
+#: /src/trubbel/settings/channel/vods.js:133
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming."
+"description"
+msgstr ""
+"Displays a notice in the player before a muted segment is skipped, "
+"including how long the muted segment is."
+
+#: /src/trubbel/settings/channel/vods.js:145
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming."
+"duration"
+msgstr "Upcoming notice time"
+
+#: /src/trubbel/settings/channel/vods.js:145
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming."
+"duration.description"
+msgstr ""
+"How many seconds before a muted segment the notice appears. Valid range: 1 "
+"- 60."
 
 #: /src/trubbel/settings/dashboard/dashboard.js:16
 #, icu-message-format
@@ -3730,17 +3840,17 @@ msgstr ""
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview"
 msgstr "Preview Type"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:306
+#: /src/trubbel/settings/twilight/custom-sidebar.js:307
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.audio"
 msgstr "Preview Audio"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay"
 msgstr "Tooltip Delay"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:334
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
 #, icu-message-format, md-text
 msgid ""
 "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay."
@@ -3749,60 +3859,69 @@ msgstr ""
 "How long to hover before the tooltip is shown, in milliseconds. Use `0` for "
 "no delay."
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:289
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.description"
+msgstr ""
+"**Note:** Video previews of streams with content warnings (such as "
+"mature-rated games) may show \"intended for certain audiences\" overlays. "
+"Press and hold down **Shift** while a tooltip is open to keep it in place, "
+"then click on **Start Watching** in the preview."
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:290
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality"
 msgstr "Preview Quality"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:297
+#: /src/trubbel/settings/twilight/custom-sidebar.js:298
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.1"
 "60p30"
 msgstr "160p"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:298
+#: /src/trubbel/settings/twilight/custom-sidebar.js:299
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.3"
 "60p30"
 msgstr "360p"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:299
+#: /src/trubbel/settings/twilight/custom-sidebar.js:300
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.4"
 "80p30"
 msgstr "480p"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:300
+#: /src/trubbel/settings/twilight/custom-sidebar.js:301
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values."
 "chunked"
 msgstr "Source"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:317
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size"
 msgstr "Tooltip Size"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:317
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
 #, icu-message-format, md-text
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description"
 msgstr "Adjust the size of the tooltip and it's preview."
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:281
+#: /src/trubbel/settings/twilight/custom-sidebar.js:282
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.0"
 msgstr "No Preview"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:282
+#: /src/trubbel/settings/twilight/custom-sidebar.js:283
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1"
 msgstr "Thumbnail"
 
-#: /src/trubbel/settings/twilight/custom-sidebar.js:283
+#: /src/trubbel/settings/twilight/custom-sidebar.js:284
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2"
 msgstr "Video"
