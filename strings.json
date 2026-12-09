@@ -14023,7 +14023,7 @@
 			"id": "emote_menu.prime",
 			"doc": "client",
 			"default": "Prime",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2311",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2339",
 			"context": null,
 			"revision": 1
 		},
@@ -14343,7 +14343,7 @@
 			"id": "emote-menu.channel",
 			"doc": "client",
 			"default": "Channel",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3251",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3281",
 			"context": null,
 			"revision": 2
 		},
@@ -14351,7 +14351,7 @@
 			"id": "emote-menu.disable",
 			"doc": "client",
 			"default": "As a temporary workaround, try disabling the FFZ Emote Menu in the FFZ Control Center.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1411",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1439",
 			"context": null,
 			"revision": 1
 		},
@@ -14359,14 +14359,14 @@
 			"id": "emote-menu.effects",
 			"doc": "client",
 			"default": "Emote Effects",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3265",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3295",
 			"context": null
 		},
 		"emote-menu.emoji": {
 			"id": "emote-menu.emoji",
 			"doc": "client",
 			"default": "Emoji",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2051\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3294",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2079\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3324",
 			"context": null,
 			"revision": 2
 		},
@@ -14374,7 +14374,7 @@
 			"id": "emote-menu.emote-cheer",
 			"doc": "client",
 			"default": "Cheer an additional {bits_remaining, plural, one {# bit} other {# bits}} to unlock this emote.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1179",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1207",
 			"context": "{\"bits_remaining\":1000}",
 			"revision": 1,
 			"placeholders": [
@@ -14385,7 +14385,7 @@
 			"id": "emote-menu.emote-follower",
 			"doc": "client",
 			"default": "Follow {user} to unlock this emote in their channel.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1181",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1209",
 			"context": "{\"user\":\"itmeJP\"}",
 			"revision": 1,
 			"placeholders": [
@@ -14396,7 +14396,7 @@
 			"id": "emote-menu.emote-sub",
 			"doc": "client",
 			"default": "Subscribe for {price} to unlock this emote.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1183",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1211",
 			"context": null,
 			"revision": 1,
 			"placeholders": [
@@ -14407,14 +14407,14 @@
 			"id": "emote-menu.emote-subwoofer",
 			"doc": "client",
 			"default": "Become an FFZ Subwoofer to unlock this emote.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1177",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1205",
 			"context": null
 		},
 		"emote-menu.emote-up": {
 			"id": "emote-menu.emote-up",
 			"doc": "client",
 			"default": "Upgrade your sub to {price} to unlock this emote.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1185",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1213",
 			"context": null,
 			"revision": 1,
 			"placeholders": [
@@ -14425,7 +14425,7 @@
 			"id": "emote-menu.empty",
 			"doc": "client",
 			"default": "There's nothing here.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3020",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3048",
 			"context": null,
 			"revision": 1
 		},
@@ -14433,7 +14433,7 @@
 			"id": "emote-menu.empty-favs",
 			"doc": "client",
 			"default": "You don't have any favorite emotes. To favorite an emote, find it and {hotkey}-Click it.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3019",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3047",
 			"context": "{\n    \"hotkey\": \"Ctrl\"\n}",
 			"revision": 2,
 			"placeholders": [
@@ -14444,7 +14444,7 @@
 			"id": "emote-menu.empty-search",
 			"doc": "client",
 			"default": "There are no matching emotes.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3017",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3045",
 			"context": null,
 			"revision": 1
 		},
@@ -14452,7 +14452,7 @@
 			"id": "emote-menu.error",
 			"doc": "client",
 			"default": "There was an error rendering this menu.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1404\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2998",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1432\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3026",
 			"context": null,
 			"revision": 1
 		},
@@ -14460,7 +14460,7 @@
 			"id": "emote-menu.error-report",
 			"doc": "client",
 			"default": "An error report has been automatically submitted.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1407",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1435",
 			"context": null,
 			"revision": 1
 		},
@@ -14468,7 +14468,7 @@
 			"id": "emote-menu.favorites",
 			"doc": "client",
 			"default": "Favorites",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2098\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3237",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2126\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3267",
 			"context": null,
 			"revision": 2
 		},
@@ -14484,28 +14484,28 @@
 			"id": "emote-menu.ffz-unlock",
 			"doc": "client",
 			"default": "This feature is available to FFZ Subwoofers.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1278",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1306",
 			"context": null
 		},
 		"emote-menu.free-sub": {
 			"id": "emote-menu.free-sub",
 			"doc": "client",
 			"default": "Use My Free Month",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1300",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1328",
 			"context": null
 		},
 		"emote-menu.free-sub.about": {
 			"id": "emote-menu.free-sub.about",
 			"doc": "client",
 			"default": "As thanks for supporting us in the past, you can get one month of FFZ Subwoofer for free.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1285",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1313",
 			"context": null
 		},
 		"emote-menu.gif-cooldown": {
 			"id": "emote-menu.gif-cooldown",
 			"doc": "client",
 			"default": "You can send another GIF in {seconds}s.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1662",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1690",
 			"context": null,
 			"placeholders": [
 				"seconds"
@@ -14515,49 +14515,70 @@
 			"id": "emote-menu.gif-empty",
 			"doc": "client",
 			"default": "No GIFs found.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:904",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:910",
 			"context": null
 		},
 		"emote-menu.gif-failed": {
 			"id": "emote-menu.gif-failed",
 			"doc": "client",
 			"default": "That GIF couldn't be sent. Try a different one.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1664",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1692",
 			"context": null
 		},
 		"emote-menu.gif-loading": {
 			"id": "emote-menu.gif-loading",
 			"doc": "client",
 			"default": "Loading...",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:899",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:905",
 			"context": null
 		},
 		"emote-menu.gif-send": {
 			"id": "emote-menu.gif-send",
 			"doc": "client",
 			"default": "Send",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:919",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:925",
 			"context": null
 		},
 		"emote-menu.gif-unavailable": {
 			"id": "emote-menu.gif-unavailable",
 			"doc": "client",
 			"default": "GIFs are temporarily unavailable.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1666",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1694",
+			"context": null
+		},
+		"emote-menu.gif-upsell": {
+			"id": "emote-menu.gif-upsell",
+			"doc": "client",
+			"default": "Tier 2+ Subscribers now get access to post GIFs in this chat!",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:937",
+			"context": null
+		},
+		"emote-menu.gif-upsell.about": {
+			"id": "emote-menu.gif-upsell.about",
+			"doc": "client",
+			"default": "Streamer-enabled and may change or be canceled at any time.",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:940",
+			"context": null
+		},
+		"emote-menu.gif-upsell.button": {
+			"id": "emote-menu.gif-upsell.button",
+			"doc": "client",
+			"default": "Subscribe at Tier 2 to Unlock",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:950",
 			"context": null
 		},
 		"emote-menu.gifs": {
 			"id": "emote-menu.gifs",
 			"doc": "client",
 			"default": "GIFs",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3308",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3338",
 			"context": null
 		},
 		"emote-menu.global": {
 			"id": "emote-menu.global",
 			"doc": "client",
 			"default": "Global Emotes",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2300",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2328",
 			"context": null,
 			"revision": 2
 		},
@@ -14573,7 +14594,7 @@
 			"id": "emote-menu.loading",
 			"doc": "client",
 			"default": "Loading...",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3027",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3055",
 			"context": null,
 			"revision": 2
 		},
@@ -14581,7 +14602,7 @@
 			"id": "emote-menu.main-set",
 			"doc": "client",
 			"default": "Channel Emotes",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2467\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2834",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2495\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2862",
 			"context": null,
 			"revision": 2
 		},
@@ -14589,7 +14610,7 @@
 			"id": "emote-menu.misc",
 			"doc": "client",
 			"default": "Miscellaneous",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2323",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2351",
 			"context": null,
 			"revision": 1
 		},
@@ -14597,7 +14618,7 @@
 			"id": "emote-menu.my-emotes",
 			"doc": "client",
 			"default": "My Emotes",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3280",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3310",
 			"context": null,
 			"revision": 2
 		},
@@ -14605,7 +14626,7 @@
 			"id": "emote-menu.points",
 			"doc": "client",
 			"default": "Unlocked with Points",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2288",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2316",
 			"context": null,
 			"revision": 1
 		},
@@ -14629,7 +14650,7 @@
 			"id": "emote-menu.search",
 			"doc": "client",
 			"default": "Search for Emotes",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3195",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3225",
 			"context": null,
 			"revision": 2
 		},
@@ -14637,7 +14658,7 @@
 			"id": "emote-menu.search-emoji",
 			"doc": "client",
 			"default": "Search for Emoji",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3194",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3224",
 			"context": null,
 			"revision": 2
 		},
@@ -14645,14 +14666,14 @@
 			"id": "emote-menu.search-gifs",
 			"doc": "client",
 			"default": "Search GIPHY",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3192",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3222",
 			"context": null
 		},
 		"emote-menu.settings": {
 			"id": "emote-menu.settings",
 			"doc": "client",
 			"default": "Open Settings",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3172\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3326",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3202\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3356",
 			"context": null,
 			"revision": 1
 		},
@@ -14660,7 +14681,7 @@
 			"id": "emote-menu.source-set",
 			"doc": "client",
 			"default": "{channel}'s Emotes",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2833",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2861",
 			"context": null,
 			"placeholders": [
 				"channel"
@@ -14670,7 +14691,7 @@
 			"id": "emote-menu.sub-basic",
 			"doc": "client",
 			"default": "Subscribe to unlock some emotes",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1281",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1309",
 			"context": null,
 			"revision": 1
 		},
@@ -14678,7 +14699,7 @@
 			"id": "emote-menu.sub-ends",
 			"doc": "client",
 			"default": "This sub ends {seconds,humantime}.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1129",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1157",
 			"context": "{\n    \"seconds\": 2402847.089\n}",
 			"revision": 2,
 			"placeholders": [
@@ -14689,7 +14710,7 @@
 			"id": "emote-menu.sub-gift-ends",
 			"doc": "client",
 			"default": "This gifted sub ends {seconds,humantime}.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1124",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1152",
 			"context": null,
 			"revision": 1,
 			"placeholders": [
@@ -14700,7 +14721,7 @@
 			"id": "emote-menu.sub-prime",
 			"doc": "client",
 			"default": "This is your free sub with Prime.\nIt ends {seconds,humantime}.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1119",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1147",
 			"context": null,
 			"revision": 1,
 			"placeholders": [
@@ -14711,7 +14732,7 @@
 			"id": "emote-menu.sub-renews",
 			"doc": "client",
 			"default": "This sub renews {seconds,humantime}.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1112",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1140",
 			"context": "{\n    \"seconds\": 388800.09\n}",
 			"revision": 2,
 			"placeholders": [
@@ -14730,7 +14751,7 @@
 			"id": "emote-menu.sub-unlock",
 			"doc": "client",
 			"default": "Subscribe for {price} to unlock {count, plural, one {# emote} other {# emotes}}",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1280",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1308",
 			"context": null,
 			"revision": 1,
 			"placeholders": [
@@ -14742,7 +14763,7 @@
 			"id": "emote-menu.toggle-hide.info",
 			"doc": "client",
 			"default": "Emote Visibility Control allows you to hide emotes from your emote menu, either individually or by set. With Emote Visibility Control enabled, just click an emote to hide or unhide it. Please note that you will still see the emotes in chat if someone uses them, but they won't appear in your emote menu.",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3224",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3254",
 			"context": null,
 			"revision": 1
 		},
@@ -14750,7 +14771,7 @@
 			"id": "emote-menu.toggle-hide.off",
 			"doc": "client",
 			"default": "Emote Visibility Control",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3221",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3251",
 			"context": null,
 			"revision": 1
 		},
@@ -14758,7 +14779,7 @@
 			"id": "emote-menu.toggle-hide.on",
 			"doc": "client",
 			"default": "Exit Emote Visibility Control",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3220",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3250",
 			"context": null,
 			"revision": 1
 		},
@@ -14766,7 +14787,7 @@
 			"id": "emote-menu.twitch",
 			"doc": "client",
 			"default": "Twitch",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2359\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2468",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2387\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2496",
 			"context": null,
 			"revision": 2
 		},
@@ -14774,7 +14795,7 @@
 			"id": "emote-menu.unknown",
 			"doc": "client",
 			"default": "Unknown Source",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1141",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1169",
 			"context": null,
 			"revision": 1
 		},
@@ -14782,7 +14803,7 @@
 			"id": "emote-menu.unknown-set",
 			"doc": "client",
 			"default": "Set #{set_id}",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2330\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2835",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2358\n/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2863",
 			"context": "{\n    \"set_id\": 300206295\n}",
 			"revision": 2,
 			"placeholders": [
@@ -14793,7 +14814,7 @@
 			"id": "emote-menu.visibility.hidden",
 			"doc": "client",
 			"default": "Hidden",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1152",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1180",
 			"context": null,
 			"revision": 1
 		},
@@ -14801,7 +14822,7 @@
 			"id": "emote-menu.visibility.visible",
 			"doc": "client",
 			"default": "Visible",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1153",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1181",
 			"context": null,
 			"revision": 1
 		},
@@ -14963,7 +14984,7 @@
 			"id": "error.try-again",
 			"doc": "client",
 			"default": "Try Again",
-			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3002",
+			"source": "/src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3030",
 			"context": null,
 			"revision": 1
 		},
@@ -19864,7 +19885,7 @@
 			"id": "setting.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
+			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -20537,7 +20558,7 @@
 			"id": "setting.chat.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
+			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
