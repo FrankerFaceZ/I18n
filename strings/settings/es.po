@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 18:19+0000\n"
+"PO-Revision-Date: 2026-12-09 21:41+0000\n"
 "Last-Translator: Forero-0 <forero_0@users.noreply.weblate.frankerfacez.com>\n"
 "Language-Team: Spanish <https://weblate.frankerfacez.com/projects/"
 "frankerfacez/settings/es/>\n"
@@ -9349,3 +9349,41 @@ msgid "setting.filter.monitor.about"
 msgstr ""
 "Esta configuración requiere que este sitio tenga el permiso de Gestión de "
 "ventanas. Asegúrate de que esté permitido."
+
+#: /src/modules/main_menu/components/action-editor.vue:636
+#, icu-message-format
+msgid "setting.inheritance.skip.desc"
+msgstr ""
+"Este perfil no hereda valores de perfiles de menor prioridad ni de los "
+"valores predeterminados, a pesar de no tener valores propios."
+
+#: /src/modules/main_menu/components/action-editor.vue:594
+#, icu-message-format
+msgid "setting.inheritance.skip"
+msgstr "No hereda"
+
+#: /src/modules/main_menu/components/provider.vue:58
+#, icu-message-format
+msgid "setting.provider.cross-origin.about"
+msgstr ""
+"Esto significa que tu configuración funcionará en diferentes dominios, "
+"subdominios e incrustaciones."
+
+#: /src/settings/providers.ts:1597
+#, icu-message-format
+msgid "setting.provider.ext.desc"
+msgstr ""
+"Este proveedor utiliza un service worker de la extensión del navegador para "
+"almacenar la configuración en una ubicación que no debería verse afectada "
+"por problemas de partición de almacenamiento o borrado de caché."
+
+#: /src/modules/chat/override-editor.vue:34
+#: /src/modules/chat/override-editor.vue:71
+#, icu-message-format
+msgid "setting.set-to-current"
+msgstr "Establecer como actual"
+
+#: /src/settings/filters.ts:484
+#, icu-message-format
+msgid "settings.filter.monitor"
+msgstr "Monitor actual"
