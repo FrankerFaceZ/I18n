@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 03:15+0000\n"
+"PO-Revision-Date: 2026-12-09 03:37+0000\n"
 "Last-Translator: Forero-0 <forero_0@users.noreply.weblate.frankerfacez.com>\n"
 "Language-Team: Spanish <https://weblate.frankerfacez.com/projects/"
 "frankerfacez/settings/es/>\n"
@@ -6119,10 +6119,10 @@ msgstr ""
 "Esta es la relación anchura/altura a partir de la cual se activará el modo "
 "vertical."
 
-#, fuzzy, icu-message-format
+#, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.layout.prime-offers"
-msgstr "Mostrar Prime Gaming Loot."
+msgstr "Mostrar Prime Loot."
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
@@ -9217,3 +9217,24 @@ msgstr "Apariencia"
 #, icu-message-format
 msgid "setting.entry.chat.emoji.style.values.google3d"
 msgstr "Google (Noto 3D)"
+
+#: /src/sites/twitch-twilight/modules/chat/input.jsx:85
+#, icu-message-format
+msgid "setting.entry.chat.inline-preview.enabled"
+msgstr ""
+"Mostrar previsualizaciones en línea de los emoticonos de FrankerFaceZ al "
+"escribir un mensaje en el chat."
+
+#: /src/sites/twitch-twilight/modules/chat/input.jsx:85
+#, icu-message-format, md-text
+msgid "setting.entry.chat.inline-preview.enabled.description"
+msgstr ""
+"**Nota:** Esta función es inestable. Puede que no muestre todos los "
+"emoticonos, y los efectos de emoticonos y los emoticonos superpuestos no se "
+"muestren correctamente. Una vez activada esta opción, no podrás desactivarla "
+"fácilmente y seguirá activa hasta que recargues la página."
+
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:86
+#, icu-message-format
+msgid "setting.entry.chat.scroller.show-unread"
+msgstr "Mostrar el número de mensajes nuevos mientras el chat está en pausa."
