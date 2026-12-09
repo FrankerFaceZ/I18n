@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-20 01:23+0000\n"
+"PO-Revision-Date: 2026-12-09 03:07+0000\n"
 "Last-Translator: Forero-0 <forero_0@users.noreply.weblate.frankerfacez.com>\n"
 "Language-Team: Spanish <https://weblate.frankerfacez.com/projects/"
 "frankerfacez/client/es/>\n"
@@ -305,9 +305,8 @@ msgstr "{user} le ha regalado una suscripción de {plan} a {recipient}! "
 msgid "chat.sub.plan"
 msgstr "de nivel {tier}"
 
-#, fuzzy
 msgid "chat.sub.twitch-prime"
-msgstr "con Prime Gaming"
+msgstr "con Prime"
 
 msgid "clip.desc.1.creative"
 msgstr "{user} siendo creativo"
@@ -474,10 +473,9 @@ msgstr "Esta suscripción termina en {seconds,humantime}."
 msgid "emote-menu.sub-gift-ends"
 msgstr "Ésta suscripción regalada termina en {seconds,humantime}."
 
-#, fuzzy
 msgid "emote-menu.sub-prime"
 msgstr ""
-"Esta es tu suscripción gratuita con Prime Gaming.\n"
+"Esta es tu suscripción gratuita con Prime.\n"
 "Termina en {seconds,humantime}."
 
 msgid "emote-menu.sub-renews"
@@ -540,9 +538,8 @@ msgstr "Emoticonos de tiempo limitado"
 msgid "emote.owner"
 msgstr "Por: {owner}"
 
-#, fuzzy
 msgid "emote.prime"
-msgstr "Prime Gaming"
+msgstr "Prime"
 
 msgid "error.try-again"
 msgstr "Intentar de nuevo"
@@ -2064,3 +2061,23 @@ msgstr "Siguiendo desde: {followed,datetime}"
 #, icu-message-format
 msgid "viewer-card.pin"
 msgstr "Fijar"
+
+#: /src/sites/twitch-twilight/modules/chat/scroller.js:711
+#, icu-message-format
+msgid "chat.paused.unread"
+msgstr "{count, plural, one {# nuevo mensaje} other {# nuevos mensajes}}"
+
+#: /src/sites/twitch-twilight/modules/chat/line.js:603
+#, icu-message-format
+msgid "chat.shoutout"
+msgstr "¡Mención!"
+
+#: /src/modules/emote_card/components/card.vue:89
+#, icu-message-format
+msgid "emote-card.aliases"
+msgstr "Alias: {aliases}"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1664
+#, icu-message-format
+msgid "emote-menu.gif-failed"
+msgstr "No se pudo enviar ese GIF. Prueba con otro."
