@@ -1210,6 +1210,7 @@ msgctxt ""
 "/\n"
 "/\n"
 "/\n"
+"/\n"
 "FFZ Control Center"
 msgid "setting.appearance"
 msgstr "Appearance"
@@ -1865,6 +1866,7 @@ msgctxt ""
 "/sr\n"
 "/sr\n"
 "/sr\n"
+"/sr\n"
 "/src\n"
 "/src\n"
 "/src\n"
@@ -2237,7 +2239,7 @@ msgstr "Emote Menu"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:267
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:281
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:290
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:325
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:326
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.chat.emote_menu.appearance"
@@ -2248,17 +2250,17 @@ msgstr "Appearance"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:211
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:220
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:300
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:316
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:335
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:345
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:317
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:336
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:346
 #: /src/sites/twitch-twilight/modules/chat/
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.chat.emote_menu.general"
 msgstr "General"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:370
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:387
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:371
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:388
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.chat.emote_menu.sorting"
@@ -4208,7 +4210,7 @@ msgstr "Open emote information cards for Twitch emotes by clicking them."
 msgid "setting.entry.chat.emote-menu.clear-search"
 msgstr "Reset search when closing the Emote Menu."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:345
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:346
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.combine-tabs"
@@ -4245,7 +4247,12 @@ msgstr "Emoji"
 msgid "setting.entry.chat.emote-menu.default-tab.values.fav"
 msgstr "Favorites"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:316
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:312
+#, icu-message-format
+msgid "setting.entry.chat.emote-menu.default-tab.values.gif"
+msgstr "GIFs"
+
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:317
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.effect-tab"
 msgstr "Display Emote Effects in their own tab."
@@ -4313,7 +4320,7 @@ msgstr ""
 "When enabled and you press Ctrl+E with the chat input focused, the emote "
 "menu will open."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:335
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:336
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.show-emoji"
@@ -4352,55 +4359,55 @@ msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.show-search"
 msgstr "Show the search box."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:370
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:371
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.sort-emotes"
 msgstr "Sort Emotes By"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:379
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:380
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.sort-emotes.values.0"
 msgstr "Order Added (ID), Ascending"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:380
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:381
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.sort-emotes.values.1"
 msgstr "Order Added (ID), Descending"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:381
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:382
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.sort-emotes.values.2"
 msgstr "Name, Ascending"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:382
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:383
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.sort-emotes.values.3"
 msgstr "Name, Descending"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:377
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:378
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.sort-emotes.values.4"
 msgstr "Native Order, Ascending"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:378
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:379
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.sort-emotes.values.5"
 msgstr "Native Order, Descending"
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:387
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:388
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.sort-tiers-last"
 msgstr "List emotes from higher sub tiers last."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:354
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:355
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.stay-loaded"
 msgstr "Stay loaded after opening."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:354
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:355
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.stay-loaded.description"
@@ -4416,12 +4423,12 @@ msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.emote-menu.tall"
 msgstr "Use extra height for the emote menu."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:325
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:326
 #, icu-message-format
 msgid "setting.entry.chat.emote-menu.tooltips"
 msgstr "Display emote preview tool-tips in the FFZ Emote Menu."
 
-#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:325
+#: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:326
 #, icu-message-format, md-text
 msgid "setting.entry.chat.emote-menu.tooltips.description"
 msgstr "You may wish to disable this for performance reasons."
