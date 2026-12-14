@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-14 12:46+0000\n"
+"PO-Revision-Date: 2026-12-14 13:15+0000\n"
 "Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
 "Language-Team: Cantonese (Traditional Han script) <https://"
 "weblate.frankerfacez.com/projects/frankerfacez/client/yue_Hant/>\n"
@@ -13,12 +13,12 @@ msgstr ""
 #: /src/modules/main_menu/components/async-text.vue:52
 #, icu-message-format
 msgid "async-text.upload"
-msgstr "дёҠијү"
+msgstr "дёҠеӮі"
 
 #: /src/std-components/autocomplete.vue:182
 #, icu-message-format
 msgid "autocomplete.empty"
-msgstr "з„Ўд»»дҪ•зөҗжһңгҖӮ"
+msgstr "еҶҮзөҗжһңгҖӮ"
 
 #: /src/modules/chat/badges.jsx:292
 #, icu-message-format, lp-defaults:"{\"title\":\"Founder\",\"count\":\"18\"}"
@@ -44,7 +44,7 @@ msgstr ""
 #: /src/modules/chat/rich_providers.js:53:14
 #, icu-message-format
 msgid "card.empty"
-msgstr "з„ЎеӮіеӣһд»»дҪ•иіҮж–ҷгҖӮ"
+msgstr "еҶҮеӮіеӣһж•ёж“ҡгҖӮ"
 
 #: /src/modules/chat/rich_providers.js:44:13
 #, icu-message-format
@@ -78,17 +78,17 @@ msgstr "еҪұзүҮ"
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"ban\",\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-block\",\"appearance.color\":\"#D62929\",\"appearance.tooltip\":\"\",\"display.mod\":true,\"display.mod_icons\":true,\"display.deleted\":false}"
 msgid "chat.actions.ban"
-msgstr "е°ҒйҺ–з”ЁжҲ¶"
+msgstr "зҰҒжӯўз”ЁжҲ¶"
 
 #: /src/modules/chat/actions/types.jsx:154:9
 #, icu-message-format
 msgid "chat.actions.ban-reason"
-msgstr "е°ҒйҺ– {user.login} еҳ…еҺҹеӣ пјҡ"
+msgstr "зҰҒжӯў {user.login} еҺҹеӣ пјҡ"
 
 #: /src/modules/chat/actions/types.jsx:158:9
 #, icu-message-format
 msgid "chat.actions.ban.tooltip"
-msgstr "е°ҒйҺ– {user.login}"
+msgstr "зҰҒжӯў {user.login}"
 
 #: /src/modules/chat/actions/types.jsx:80:4
 #, icu-message-format, lp-defaults:"{\"action\":\"chat\",\"appearance.type\":\"text\",\"appearance.text\":\"Test\",\"options.command\":\"@{{user.login}} HeyGuys\",\"options.paste\":false,\"display.deleted\":true}"
@@ -103,7 +103,7 @@ msgstr "{options.command}"
 #: /src/modules/chat/actions/types.jsx:121:9
 #, icu-message-format
 msgid "chat.actions.delete.tooltip"
-msgstr "еҲӘйҷӨ {user.login} еҳ…иЁҠжҒҜ"
+msgstr "еҲӘйҷӨ {user.login} еҳ…иҒҠеӨ©иЁҠжҒҜ"
 
 #: /src/modules/chat/actions/types.jsx:21
 #, icu-message-format
@@ -114,7 +114,7 @@ msgstr "жӣҙж”№еҗҚзЁұеҗҢйЎҸиүІ"
 #, icu-message-format
 msgid "chat.actions.edit_overrides.desc"
 msgstr ""
-"е®№иЁұдҪ зӮәиҒҠеӨ©е®Өе…Ҙйқўеҳ…з”ЁжҲ¶еҗҚзЁұеҗҢйЎҸиүІиЁӯе®ҡжң¬ең°иҰҶеҜ«гҖӮ"
+"е…ҒиЁұдҪ е–әиҒҠеӨ©е®ӨиҮӘиЁӮз”ЁжҲ¶еҗҚзЁұеҗҢйЎҸиүІеҳ…жң¬ж©ҹиҰҶи“ӢиЁӯе®ҡгҖӮ"
 
 #: /src/modules/main_menu/components/action-editor.vue:514
 #: /src/modules/main_menu/components/chat-actions.vue:434
@@ -135,7 +135,7 @@ msgstr "еӣһиҰҶиЁҠжҒҜ"
 #: /src/modules/main_menu/components/action-editor.vue:595
 #, icu-message-format
 msgid "chat.actions.reply.desc"
-msgstr "е®№иЁұдҪ зӣҙжҺҘеӣһиҰҶе…¶д»–з”ЁжҲ¶еҳ…иЁҠжҒҜгҖӮ"
+msgstr "з•ҖдҪ зӣҙжҺҘеӣһиҰҶе…¶д»–з”ЁжҲ¶еҳ…иЁҠжҒҜгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:559
 #, icu-message-format
@@ -151,14 +151,13 @@ msgstr "и«Ӣеҫһд»ҘдёӢеҲ—иЎЁжҸҖдёҖеҖӢеҺҹеӣ пј�
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"timeout\",\"title\":\"Timeout User\",\"title_i18n\":\"chat.actions.timeout\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-clock\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.timeout"
-msgstr "жҡ«жҷӮзҰҒиЁҖз”ЁжҲ¶"
+msgstr "жҡ«зҰҒз”ЁжҲ¶"
 
 #: /src/modules/chat/actions/types.jsx:197:9
 #, icu-message-format
 msgid "chat.actions.timeout-reason"
 msgstr ""
-"жҡ«жҷӮзҰҒиЁҖ {user.login} {duration, plural, one {# з§’} other {# з§’}}"
-"пјҢеҺҹеӣ пјҡ"
+"жҡ«зҰҒ {user.login} {duration, plural, one {# з§’} other {# з§’}}пјҢеҺҹеӣ пјҡ"
 
 #: /src/modules/main_menu/components/action-editor.vue:545
 #, icu-message-format, lp-defaults:"{\"action\":\"timeout\",\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-clock\",\"display.mod\":true,\"display.mod_icons\":true,\"options.duration\":600}"
@@ -168,43 +167,43 @@ msgstr "{options.duration, plural, one {# з§’} other {# з§’}}"
 #: /src/modules/chat/actions/types.jsx:207:9
 #, icu-message-format, lp-defaults:"{\"user.login\":\"quoteconut\",\"duration\":600}"
 msgid "chat.actions.timeout.tooltip"
-msgstr "жҡ«жҷӮзҰҒиЁҖ {user.login} {duration, plural, one {# з§’} other {# з§’}}"
+msgstr "жҡ«зҰҒ {user.login} {duration, plural, one {# з§’} other {# з§’}}"
 
 #: /src/modules/chat/actions/types.jsx:245:9
 #: /src/modules/main_menu/components/action-editor.vue:514
 #, icu-message-format, lp-defaults:"{\"action\":\"unban\",\"title\":\"Unban User\",\"title_i18n\":\"chat.actions.unban\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-ok\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.unban"
-msgstr "и§ЈйҷӨе°ҒйҺ–з”ЁжҲ¶"
+msgstr "и§ЈйҷӨзҰҒжӯўз”ЁжҲ¶"
 
 #: /src/modules/chat/actions/types.jsx:245
 #, icu-message-format, lp-defaults:"{\"user.login\":\"sirstendec\"}"
 msgid "chat.actions.unban.tooltip"
-msgstr "и§ЈйҷӨе°ҒйҺ– {user.login}"
+msgstr "и§ЈйҷӨзҰҒжӯў {user.login}"
 
 #: /src/modules/chat/actions/index.jsx:216:11
 #, icu-message-format
 msgid "chat.actions.unknown"
-msgstr "жңӘзҹҘж“ҚдҪңйЎһеһӢ"
+msgstr "жңӘзҹҘеӢ•дҪңйЎһеһӢ"
 
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"untimeout\",\"title\":\"Untimeout User\",\"title_i18n\":\"chat.actions.untimeout\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-ok\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.untimeout"
-msgstr "и§ЈйҷӨзҰҒиЁҖз”ЁжҲ¶"
+msgstr "и§ЈйҷӨжҡ«зҰҒз”ЁжҲ¶"
 
 #: /src/modules/chat/actions/types.jsx:272:9
 #, icu-message-format
 msgid "chat.actions.untimeout.tooltip"
-msgstr "и§ЈйҷӨе°Қ {user.login} еҳ…зҰҒиЁҖ"
+msgstr "и§ЈйҷӨжҡ«зҰҒ {user.login}"
 
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"whisper\",\"title\":\"Whisper User\",\"title_i18n\":\"chat.actions.whisper\",\"value.v\":null,\"appearance.type\":\"text\",\"appearance.text\":\"W\"}"
 msgid "chat.actions.whisper"
-msgstr "еҜҶиӘһз”ЁжҲ¶"
+msgstr "жӮ„жӮ„и©ұз”ЁжҲ¶"
 
 #: /src/modules/chat/actions/types.jsx:298:9
 #, icu-message-format
 msgid "chat.actions.whisper.tooltip"
-msgstr "еҜҶиӘһ {user.login}"
+msgstr "жӮ„жӮ„и©ұ {user.login}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:855
 #, icu-message-format, lp-defaults:"{\"count\":100}"
@@ -216,7 +215,7 @@ msgstr "жӯЎе‘је’— {count, plural, one {# еҖӢе°ҸеҘҮй»һ} o
 msgid "chat.deleted-messages"
 msgstr ""
 "{count,plural,\n"
-"one {жңү 1 жўқиЁҠжҒҜе·Іиў«з®ЎзҗҶе“ЎеҲӘйҷӨгҖӮ}\n"
+"one {жңүдёҖжўқиЁҠжҒҜе·Іиў«з®ЎзҗҶе“ЎеҲӘйҷӨгҖӮ}\n"
 "other {жңү # жўқиЁҠжҒҜе·Іиў«з®ЎзҗҶе“ЎеҲӘйҷӨгҖӮ}\n"
 "}"
 
@@ -250,7 +249,7 @@ msgstr "AutoMod е°ҒйҺ–еӯ—и©һ"
 #: /src/modules/chat/tokenizers.jsx:618:3
 #, icu-message-format
 msgid "chat.filtering.automod-why"
-msgstr "е‘ўеҖӢиў«жЁҷиЁҳзӮәпјҡ "
+msgstr "е‘ўж®өе…§е®№иў«жЁҷиЁҳзӮәпјҡ "
 
 #, icu-message-format
 msgid "chat.filtering.automod.A"
@@ -282,7 +281,7 @@ msgstr "иҒҠеӨ©е®Өиә«еҲҶ"
 #: /src/sites/twitch-twilight/modules/chat/index.js:1157:18
 #, icu-message-format
 msgid "chat.ignore-clear"
-msgstr "з®ЎзҗҶе“Ўеҳ—и©Ұжё…йҷӨиҒҠеӨ©е®Өеҳ…ж“ҚдҪңе·Іиў«еҝҪз•ҘгҖӮ"
+msgstr "е·ІеҝҪз•Ҙз®ЎзҗҶе“Ўжё…йҷӨиҒҠеӨ©е®Өеҳ…ж“ҚдҪңгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:184:10
 #, icu-message-format
@@ -292,12 +291,12 @@ msgstr "<иЁҠжҒҜе·Іиў«еҲӘйҷӨ>"
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:587:11
 #, icu-message-format
 msgid "chat.messages-below"
-msgstr "еӣ жҚІеӢ•иҖҢжҡ«еҒңиҒҠеӨ©е®Ө"
+msgstr "иҒҠеӨ©е®Өеӣ жҚІеӢ•иҖҢжҡ«еҒң"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:342:20
 #, icu-message-format
 msgid "chat.mod-action.ban"
-msgstr "е·Іе°ҒйҺ–"
+msgstr "е·ІзҰҒжӯў"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:347:20
 #, icu-message-format
@@ -312,7 +311,7 @@ msgstr "е·ІеҲӘйҷӨ"
 #: /src/sites/twitch-twilight/modules/chat/line.js:336:20
 #, icu-message-format
 msgid "chat.mod-action.timeout"
-msgstr "зҰҒиЁҖ {duration}"
+msgstr "жҡ«зҰҒ {duration}"
 
 #: /src/modules/chat/overrides.js:94
 #: /src/modules/chat/override-editor.vue:97
@@ -323,7 +322,7 @@ msgstr "йЎҸиүІ"
 #: /src/modules/chat/override-editor.vue:23
 #, icu-message-format, lp-defaults:"{\"user.login\":\"SirStendec\"}"
 msgid "chat.overrides.editing"
-msgstr "з·ЁијҜ {user.login} дёӯ..."
+msgstr "жӯЈеңЁз·ЁијҜ {user.login}..."
 
 #: /src/modules/chat/overrides.js:94
 #: /src/modules/chat/override-editor.vue:45
@@ -338,16 +337,16 @@ msgstr "иҒҠеӨ©е®Өеӣ  {reason} иҖҢжҡ«еҒң"
 
 #, icu-message-format
 msgid "chat.points.bypass-sub"
-msgstr "е–әеғ…йҷҗиЁӮй–ұиҖ…жЁЎејҸдёӢзҷјйҖҒиЁҠжҒҜ"
+msgstr "е–әеғ…йҷҗиЁӮй–ұиҖ…жЁЎејҸзҷјйҖҒиЁҠжҒҜ"
 
 #, icu-message-format
 msgid "chat.points.choose-emote"
-msgstr "жҸҖйҒёиҰҒи§ЈйҺ–еҳ…иЎЁжғ…з¬Ұиҷҹ"
+msgstr "жҸҖдёҖеҖӢиҰҒи§ЈйҺ–еҳ…иЎЁжғ…з¬Ұиҷҹ"
 
 #: /src/sites/twitch-twilight/modules/chat/points.js:33
 #, icu-message-format
 msgid "chat.points.highlighted"
-msgstr "еҮёйЎҜжҲ‘еҳ…иЁҠжҒҜ"
+msgstr "еҸҚзҷҪйЎҜзӨәжҲ‘еҳ…иЁҠжҒҜ"
 
 #, icu-message-format
 msgid "chat.points.modify-emote"
@@ -355,7 +354,7 @@ msgstr "дҝ®ж”№е–®дёҖиЎЁжғ…з¬Ұиҷҹ"
 
 #, icu-message-format
 msgid "chat.points.random-emote"
-msgstr "йҡЁж©ҹи§ЈйҺ–иЁӮй–ұиЎЁжғ…з¬Ұиҷҹ"
+msgstr "йҡЁж©ҹи§ЈйҺ–дёҖеҖӢиЁӮй–ұиҖ…иЎЁжғ…з¬Ұиҷҹ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:718
 #, icu-message-format, lp-defaults:"{\"reward\":\"Highlight My Message\",\"cost\":\"500\"}"
@@ -378,7 +377,7 @@ msgstr "з„ЎиҰ–еҜҰжіҒдё»пјҸз®ЎзҗҶе“Ў"
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reasons.evasion"
-msgstr "иҰҸйҒҝе°ҒйҺ–"
+msgstr "иҰҸйҒҝзҰҒжӯў"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
@@ -403,7 +402,7 @@ msgstr "еҖӢдәәжҙ—зүҲ"
 #: /src/modules/chat/tokenizers.jsx:274
 #, icu-message-format
 msgid "chat.reply-to"
-msgstr "еӣһиҰҶз·Ҡпјҡ"
+msgstr "жӯЈеңЁеӣһиҰҶпјҡ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:673:7
 #, icu-message-format, lp-defaults:"{\"user\":\"FrankerFaceZ\"}"
@@ -429,8 +428,8 @@ msgstr "жҡ«еҒңиҒҠеӨ©е®Ө"
 #, icu-message-format
 msgid "chat.settings.pause-explain"
 msgstr ""
-"FrankerFaceZ е®Ңе…ЁиҰҶеҜ«е’—жҡ«еҒңиҒҠеӨ©е®Өеҳ…йҒӢдҪңж–№ејҸгҖӮи«Ӣе–ә FFZ жҺ§еҲ"
-"¶дёӯеҝғеҳ…гҖҢиҒҠеӨ©е®Ө > иЎҢзӮәгҖҚе…ҘйқўдҪҝз”Ё FFZ еҳ…жҚІеӢ•иЁӯе®ҡгҖӮ"
+"FrankerFaceZ е·Із¶“е®Ңе…ЁиҰҶи“Ӣжҡ«еҒңиҒҠеӨ©е®Өеҳ…иЎҢзӮәгҖӮи«Ӣе–ә FFZ жҺ§еҲ¶"
+"дёӯеҝғе…Ҙйқўеҳ…гҖҢиҒҠеӨ©е®Ө > иЎҢзӮәгҖҚдҪҝз”Ё FFZ еҳ…жҚІеӢ•иЁӯе®ҡгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:470:7
 #, icu-message-format
@@ -440,9 +439,7 @@ msgstr "еҢҝеҗҚйҖҒзҰ®иҖ…"
 #: /src/sites/twitch-twilight/modules/chat/line.js:628:20
 #, icu-message-format
 msgid "chat.sub.cumulative-months"
-msgstr ""
-"дҪўе·Із¶“иЁӮй–ұе’— {cumulative,number} еҖӢжңҲпјҢзӣ®еүҚйҖЈзәҢиЁӮй–ұ "
-"{streak,number} еҖӢжңҲпјҒ"
+msgstr "дҪўе“Ӣе·Із¶“зҙҜз©ҚиЁӮй–ұе’— {cumulative"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:468:21
 #, icu-message-format, lp-defaults:"{\"count\":10,\"channel\":\"pyromancer\"}"
@@ -454,13 +451,13 @@ msgstr ""
 #: /src/sites/twitch-twilight/modules/chat/line.js:484:19
 #, icu-message-format
 msgid "chat.sub.gift-first"
-msgstr "е‘ўеҖӢдҝӮдҪўз¬¬дёҖж¬Ўе–әй »йҒ“иҙҲйҖҒиЁӮй–ұпјҒ"
+msgstr "е‘ўж¬ЎдҝӮдҪўе“Ӣз¬¬дёҖж¬Ўе–әе‘ўеҖӢй »йҒ“иҙҲйҖҒиЁӮй–ұпјҒ"
 
 #, icu-message-format, lp-defaults:"{\"user\":\"GrandPOObear\",\"months\":3,\"plan\":\"Tier 1\",\"recipient\":\"360Chrism\"}"
 msgid "chat.sub.gift-months"
 msgstr ""
-"{user} иҙҲйҖҒе’— {months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}} {plan} "
-"иЁӮй–ұз•Җ {recipient}пјҒ"
+"{user} е°Ү {months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}} еҳ… {plan} иЁӮй–"
+"ұйҖҒз•Җ {recipient}пјҒ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:567:7
 #, icu-message-format
@@ -470,22 +467,22 @@ msgstr "еұӨзҙҡ {tier}"
 #: /src/sites/twitch-twilight/modules/chat/line.js:486:19
 #, icu-message-format, lp-defaults:"{\"count\":36}"
 msgid "chat.sub.gift-total"
-msgstr "дҪўе·Із¶“е–әе‘ўеҖӢй »йҒ“иҙҲйҖҒе’— {count,number} д»ҪиЁӮй–ұпјҒ"
+msgstr "дҪўе“Ӣе·Із¶“е–әе‘ўеҖӢй »йҒ“иҙҲйҖҒе’— {count,number} д»ҪиЁӮй–ұпјҒ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:614
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\",\"plan\":\"Tier 1\"}"
 msgid "chat.sub.main"
-msgstr "{user} иЁӮй–ұе’— {plan}гҖӮ "
+msgstr "{user} е·ІиЁӮй–ұ {plan}гҖӮ "
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:638:20
 #, icu-message-format
 msgid "chat.sub.months"
-msgstr "дҪўе·Із¶“иЁӮй–ұе’— {count,number} еҖӢжңҲпјҒ"
+msgstr "дҪўе“Ӣе·Із¶“иЁӮй–ұе’— {count,number} еҖӢжңҲпјҒ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:556:21
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\",\"plan\":\"Tier 1\",\"recipient\":\"Quoteconut\"}"
 msgid "chat.sub.mystery"
-msgstr "{user} иҙҲйҖҒе’— {plan} иЁӮй–ұз•Җ {recipient}пјҒ "
+msgstr "{user} е°Ү {plan} иЁӮй–ұиҙҲйҖҒз•Җ {recipient}пјҒ "
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:624:8
 #, icu-message-format
@@ -495,30 +492,30 @@ msgstr "еұӨзҙҡ {tier}"
 #: /src/sites/twitch-twilight/modules/chat/line.js:623:8
 #, icu-message-format
 msgid "chat.sub.twitch-prime"
-msgstr "дҪҝз”Ё Prime"
+msgstr "дҪҝз”Ё Prime Gaming"
 
 #: /src/modules/chat/rich_providers.js:115:14
 #, icu-message-format
 msgid "clip.desc.1.creative"
-msgstr "{user} зҷјжҸ®еүөж„Ҹдёӯ"
+msgstr "{user} жӯЈеңЁйҖІиЎҢеүөдҪң"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:428
 #, icu-message-format
 msgid "compat.bttv.emotes-on"
 msgstr ""
-"дҪ е–ә BetterTTV еҳ…иЁӯе®ҡе…Ҙйқўй–Ӣе’—гҖҢFrankerFaceZ EmotesгҖҚпјҢдҪҶдҪ "
-"еҗҢжҷӮдәҰе®үиЈқе’— FrankerFaceZгҖӮи«Ӣе–ә BetterTTV еҳ…иЁӯе®ҡе…ҘйқўеҒңз”"
-"ЁгҖҢFrankerFaceZ EmotesгҖҚпјҢе‘ўеҖӢдҝӮе””йңҖиҰҒй–Ӣеҳ…гҖӮ"
+"дҪ е–ә BetterTTV еҳ…иЁӯе®ҡе…Ҙйқўй–Ӣе•ҹе’—гҖҢFrankerFaceZ EmotesгҖҚпјҢдҪҶдҪ "
+"еҗҢжҷӮдәҰе®үиЈқе’— FrankerFaceZгҖӮи«Ӣе–ә BetterTTV иЁӯе®ҡе…ҘйқўеҒңз”"
+"ЁгҖҢFrankerFaceZ EmotesгҖҚпјҢе””йңҖиҰҒйҮҚиӨҮй–Ӣе•ҹгҖӮ"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.allow.media"
-msgstr "е®№иЁұеӘ’й«”"
+msgstr "е…ҒиЁұеӘ’й«”"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.allow.unsafe"
-msgstr "е®№иЁұ NSFW"
+msgstr "е…ҒиЁұ NSFW"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
@@ -528,7 +525,7 @@ msgstr "иұҗеҜҢеөҢе…Ҙ"
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.force-tooltip"
-msgstr "еј·еҲ¶е·Ҙе…·жҸҗзӨә"
+msgstr "еј·еҲ¶жҸҗзӨәжЎҶ"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
@@ -538,12 +535,12 @@ msgstr "е®Ңж•ҙеөҢе…Ҙ"
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.link"
-msgstr "иҒҠеӨ©йҖЈзөҗ"
+msgstr "иҒҠеӨ©е®ӨйҖЈзөҗ"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.raw"
-msgstr "еҺҹе§ӢиіҮж–ҷ"
+msgstr "еҺҹе§Ӣж•ёж“ҡ"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #: /src/modules/main_menu/components/link-tester.vue:1
@@ -569,22 +566,22 @@ msgstr "йҡұи—Ҹзё®ең–"
 #: /src/sites/twitch-twilight/modules/directory/following.jsx:242:4
 #, icu-message-format
 msgid "directory.hosted"
-msgstr "иЁ—ж’ӯдёӯеҳ…й »йҒ“"
+msgstr "е·ІиҪүж’ӯеҳ…й »йҒ“"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:299:9
 #, icu-message-format, lp-defaults:"{\"count\":2}"
 msgid "directory.hosted.by-many"
-msgstr "з”ұ {count, plural, one {# еҖӢй »йҒ“} other {# еҖӢй »йҒ“}} иЁ—ж’ӯ"
+msgstr "з”ұ {count, plural, one {# еҖӢй »йҒ“} other {# еҖӢй »йҒ“}} иҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:300:9
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\"}"
 msgid "directory.hosted.by-one"
-msgstr "з”ұ {user} иЁ—ж’ӯ"
+msgstr "з”ұ {user} иҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/directory/following.jsx:263:4
 #, icu-message-format
 msgid "directory.hosting"
-msgstr "иЁ—ж’ӯй »йҒ“"
+msgstr "иҪүж’ӯдёӯй »йҒ“"
 
 #: /src/sites/twitch-twilight/modules/directory/game.jsx:105:5
 #, icu-message-format
@@ -660,7 +657,7 @@ msgstr "з¬‘иҮүиҲҮдәәзү©"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:700
 #, icu-message-format
 msgid "emoji.category.smileys_emotion"
-msgstr "з¬‘иҮүиҲҮиЎЁжғ…"
+msgstr "з¬‘иҮүиҲҮжғ…з·’"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
@@ -693,8 +690,8 @@ msgstr "й »йҒ“"
 #, icu-message-format
 msgid "emote-menu.disable"
 msgstr ""
-"дҪңзӮәжҡ«жҷӮи§Јжұәж–№жі•пјҢи«Ӣи©ҰдёӢеҒңз”Ё FFZ жҺ§еҲ¶дёӯеҝғе…Ҙйқўеҳ… FFZ "
-"иЎЁжғ…з¬ҰиҷҹйҒёе–®гҖӮ"
+"дҪңзӮәжҡ«жҷӮи§Јжұәж–№жі•пјҢи«Ӣи©ҰдёӢе–ә FFZ жҺ§еҲ¶дёӯеҝғеҒңз”Ё FFZ иЎЁжғ…з¬"
+"ҰиҷҹйҒёе–®гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1112:15
 #, icu-message-format
@@ -705,13 +702,13 @@ msgstr "Emoji"
 #, icu-message-format, lp-defaults:"{\"bits_remaining\":1000}"
 msgid "emote-menu.emote-cheer"
 msgstr ""
-"жӯЎе‘јеӨҡ {bits_remaining, plural, one {# еҖӢе°ҸеҘҮй»һ} other {# еҖӢе°ҸеҘҮй»"
-"һ}} еҡҹи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+"еҶҚжӯЎе‘јеӨҡ {bits_remaining, plural, one {# еҖӢе°ҸеҘҮй»һ} other {# еҖӢе°"
+"ҸеҘҮй»һ}}еҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:820
 #, icu-message-format, lp-defaults:"{\"user\":\"itmeJP\"}"
 msgid "emote-menu.emote-follower"
-msgstr "иҝҪйҡЁ {user} еҡҹи§ЈйҺ–дҪўе“Ӣй »йҒ“еҳ…е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "иҝҪйҡЁ {user} еҚіеҸҜи§ЈйҺ–дҪўе“Ӣй »йҒ“еҳ…е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:609:8
 #, icu-message-format
@@ -721,24 +718,24 @@ msgstr "д»Ҙ {price} иЁӮй–ұеҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁ
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:610:8
 #, icu-message-format
 msgid "emote-menu.emote-up"
-msgstr "е°ҮдҪ еҳ…иЁӮй–ұеҚҮзҙҡеҲ° {price} еҡҹи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "е°ҮдҪ еҳ…иЁӮй–ұеҚҮзҙҡеҲ° {price} еҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1620:7
 #, icu-message-format
 msgid "emote-menu.empty"
-msgstr "е‘ўеәҰд№ңйғҪз„ЎгҖӮ"
+msgstr "е‘ўеәҰд№ңйғҪеҶҮгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1619:7
 #, icu-message-format, lp-defaults:"{\"hotkey\":\"Ctrl\"}"
 msgid "emote-menu.empty-favs"
 msgstr ""
-"дҪ жңӘжңүд»»дҪ•ж”¶и—Ҹеҳ…иЎЁжғ…з¬ҰиҷҹгҖӮиҰҒж”¶и—ҸиЎЁжғ…з¬ҰиҷҹпјҢи«ӢжҗөеҲ°"
-"дҪўдёҰжҢүдҪҸ {hotkey} еҶҚж’ідёҖдёӢгҖӮ"
+"дҪ д»ІжңӘжңүд»»дҪ•жңҖж„ӣиЎЁжғ…з¬ҰиҷҹгҖӮиҰҒж”¶и—ҸиЎЁжғ…з¬ҰиҷҹпјҢжҗөеҲ°"
+"дҪўеҶҚжҢүдҪҸ {hotkey} ж’ідёҖдёӢе°ұеҫ—гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1617:6
 #, icu-message-format
 msgid "emote-menu.empty-search"
-msgstr "з„Ўз¬ҰеҗҲеҳ…иЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "жҗөе””еҲ°з¬ҰеҗҲжўқд»¶еҳ…иЎЁжғ…з¬ҰиҷҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:786:11
 #, icu-message-format
@@ -753,12 +750,12 @@ msgstr "е·ІиҮӘеӢ•жҸҗдәӨйҢҜиӘӨе ұе‘ҠгҖӮ"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1720:22
 #, icu-message-format
 msgid "emote-menu.favorites"
-msgstr "ж”¶и—Ҹ"
+msgstr "жңҖж„ӣ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1513
 #, icu-message-format, lp-defaults:"{\"name\":\"Featured\",\"i18n_key\":\"emote-menu.featured\",\"sort_key\":75}"
 msgid "emote-menu.featured"
-msgstr "зІҫйҒёжҺЁи–Ұ"
+msgstr "зІҫйҒё"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1263:17
 #, icu-message-format
@@ -803,7 +800,7 @@ msgstr "Prime"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1775:22
 #, icu-message-format
 msgid "emote-menu.refresh"
-msgstr "йҮҚж–°ж•ҙзҗҶиіҮж–ҷ"
+msgstr "йҮҚж–°ж•ҙзҗҶж•ёж“ҡ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1697:12
 #, icu-message-format
@@ -823,29 +820,29 @@ msgstr "й–Ӣе•ҹиЁӯе®ҡ"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:673:6
 #, icu-message-format
 msgid "emote-menu.sub-basic"
-msgstr "иЁӮй–ұеҡҹи§ЈйҺ–йғЁеҲҶиЎЁжғ…з¬Ұиҷҹ"
+msgstr "иЁӮй–ұд»Ҙи§ЈйҺ–йғЁеҲҶиЎЁжғ…з¬Ұиҷҹ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:574:16
 #, icu-message-format, lp-defaults:"{\"seconds\":2402847.089}"
 msgid "emote-menu.sub-ends"
-msgstr "е‘ўеҖӢиЁӮй–ұжңғе–ә {seconds"
+msgstr "е‘ўеҖӢиЁӮй–ұжңғе–ә {seconds,humantime} зөҗжқҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:569:16
 #, icu-message-format
 msgid "emote-menu.sub-gift-ends"
-msgstr "е‘ўеҖӢзҚІиҙҲеҳ…иЁӮй–ұжңғе–ә {seconds"
+msgstr "е‘ўеҖӢзҚІиҙҲеҳ…иЁӮй–ұжңғе–ә {seconds,humantime} зөҗжқҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:564:16
 #, icu-message-format
 msgid "emote-menu.sub-prime"
 msgstr ""
-"е‘ўеҖӢдҝӮдҪ еҡҹиҮӘ Prime еҳ…е…ҚиІ»иЁӮй–ұгҖӮ\n"
+"е‘ўеҖӢдҝӮдҪ йҖҸйҒҺ Twitch Prime зҚІеҫ—еҳ…е…ҚиІ»иЁӮй–ұгҖӮ\n"
 "дҪўжңғе–ә {seconds,humantime} зөҗжқҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:556:15
 #, icu-message-format, lp-defaults:"{\"seconds\":388800.09}"
 msgid "emote-menu.sub-renews"
-msgstr "е‘ўеҖӢиЁӮй–ұжңғе–ә {seconds"
+msgstr "е‘ўеҖӢиЁӮй–ұжңғе–ә {seconds,humantime} зәҢиЁӮгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1375:14
 #, icu-message-format
@@ -856,18 +853,18 @@ msgstr "иЁӮй–ұиҖ…иЎЁжғ…з¬Ұиҷҹ"
 #, icu-message-format
 msgid "emote-menu.sub-unlock"
 msgstr ""
-"д»Ҙ {price} иЁӮй–ұеҡҹи§ЈйҺ– {count, plural, one {# еҖӢиЎЁжғ…з¬Ұиҷҹ} other {# "
-"еҖӢиЎЁжғ…з¬Ұиҷҹ}}"
+"д»Ҙ {price} иЁӮй–ұеҚіеҸҜи§ЈйҺ– {count, plural, one {# еҖӢиЎЁжғ…з¬Ұиҷҹ} other "
+"{# еҖӢиЎЁжғ…з¬Ұиҷҹ}}"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2075
 #, icu-message-format
 msgid "emote-menu.toggle-hide.info"
 msgstr ""
-"иЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶е®№иЁұдҪ е–әиЎЁжғ…з¬ҰиҷҹйҒёе–®е…Ҙйқўе–®зҚЁжҲ–жҢүзө"
+"иЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶е…ҒиЁұдҪ еҫһиЎЁжғ…з¬ҰиҷҹйҒёе–®е…Ҙйқўе–®зҚЁжҲ–жҢүзө"
 "„еҗҲйҡұи—ҸиЎЁжғ…з¬ҰиҷҹгҖӮе•ҹз”ЁиЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶"
-"еҫҢпјҢеҸӘйңҖиҰҒж’ідёҖдёӢиЎЁжғ…з¬Ұиҷҹе°ұеҸҜд»Ҙйҡұи—ҸжҲ–еҸ–ж¶Ҳйҡұи—ҸдҪўгҖӮи«"
-"ӢжіЁж„ҸпјҢеҰӮжһңжңүдәәе–әиҒҠеӨ©е®ӨдҪҝз”Ёе‘ўе•ІиЎЁжғ…з¬ҰиҷҹпјҢдҪ дҫқз„¶"
-"жңғиҰӢеҲ°пјҢдҪҶдҪўе“Ӣе””жңғеҮәзҸҫе–әдҪ еҳ…иЎЁжғ…з¬ҰиҷҹйҒёе–®е…ҘйқўгҖӮ"
+"еҫҢпјҢеҸӘйңҖж’ідёҖдёӢиЎЁжғ…з¬ҰиҷҹеҚіеҸҜйҡұи—ҸжҲ–еҸ–ж¶Ҳйҡұи—ҸгҖӮи«ӢжіЁж„"
+"ҸпјҢеҰӮжһңжңүдәәе–әиҒҠеӨ©е®ӨдҪҝз”Ёе‘ўе•ІиЎЁжғ…з¬ҰиҷҹпјҢдҪ дҫқз„¶жңғиҰӢеҲ°"
+"пјҢдҪҶдҪўе“Ӣе””жңғеҶҚеҮәзҸҫе–әдҪ еҳ…иЎЁжғ…з¬ҰиҷҹйҒёе–®е…ҘйқўгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2072
 #, icu-message-format
@@ -892,7 +889,7 @@ msgstr "жңӘзҹҘдҫҶжәҗ"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1272:16
 #, icu-message-format, lp-defaults:"{\"set_id\":300206295}"
 msgid "emote-menu.unknown-set"
-msgstr "зө„еҗҲ #{set_id}"
+msgstr "иЎЁжғ…йӣҶ #{set_id}"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:677
 #, icu-message-format
@@ -924,7 +921,7 @@ msgstr ""
 #: /src/utilities/rich_tokens.js:814
 #, icu-message-format
 msgid "emote.ffz.status.1"
-msgstr "е·Іж ёеҮҶ"
+msgstr "е·Іжү№еҮҶ"
 
 #: /src/modules/chat/tokenizers.jsx:1365
 #, icu-message-format, lp-defaults:"{\"source\":\"itmeJP\"}"
@@ -939,7 +936,7 @@ msgstr "Twitch е…Ёеҹҹ"
 #: /src/modules/chat/tokenizers.jsx:1054
 #, icu-message-format
 msgid "emote.limited"
-msgstr "йҷҗжҷӮиЎЁжғ…з¬Ұиҷҹ"
+msgstr "йҷҗжҷӮйҷҗе®ҡиЎЁжғ…з¬Ұиҷҹ"
 
 #: /src/modules/chat/tokenizers.jsx:1060:13
 #, icu-message-format, lp-defaults:"{\"owner\":\"Dubhzo\"}"
@@ -964,33 +961,33 @@ msgstr "еҸ–ж¶ҲиҝҪйҡЁ {user}"
 #: /src/sites/twitch-twilight/modules/featured_follow.js:131
 #, icu-message-format
 msgid "featured-follow.notify.on"
-msgstr "йҖҡзҹҘзӣ®еүҚе·Іе•ҹз”ЁгҖӮж’ідёҖдёӢеҡҹеҒңз”ЁгҖӮ"
+msgstr "йҖҡзҹҘзӣ®еүҚе·Іе•ҹз”ЁгҖӮж’ідёҖдёӢеҚіеҸҜеҒңз”ЁгҖӮ"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.badge"
-msgstr "еҮёйЎҜеҫҪз«"
+msgstr "зӘҒйЎҜеҫҪз«"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.mention"
-msgstr "иў«жҸҗеҸҠ"
+msgstr "жҸҗеҸҠ"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.term"
-msgstr "еҮёйЎҜеӯ—и©һ"
+msgstr "зӘҒйЎҜеӯ—и©һ"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.user"
-msgstr "еҮёйЎҜз”ЁжҲ¶"
+msgstr "зӘҒйЎҜз”ЁжҲ¶"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:257
 #, icu-message-format, lp-defaults:"{\"text\":\"U\"}"
 msgid "i18n.diff.added"
 msgstr ""
-"е·Іж–°еўһпјҡ\n"
+"ж–°еўһпјҡ\n"
 "{text}"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:254
@@ -1004,16 +1001,16 @@ msgstr ""
 #, icu-message-format
 msgid "i18n.interest"
 msgstr ""
-"жңүиҲҲи¶Је№«жүӢеҒҡжң¬ең°еҢ–е·ҘдҪңпјҹи«Ӣ [еҠ е…ҘжҲ‘е“Ӣеҳ… Discord](https://"
-"discord.gg/UrAkGhT) дёҰйҖІе…Ҙжң¬ең°еҢ–й »йҒ“е…Ҙйқўеҳ…иҒҠеӨ©е®ӨгҖӮ\n"
+"жңүиҲҲи¶Је№«жүӢеҒҡжң¬ең°еҢ–зҝ»иӯҜе·ҘдҪңпјҹи«Ӣ[еҠ е…ҘжҲ‘е“Ӣеҳ… Discord]"
+"(https://discord.gg/UrAkGhT) дёҰеүҚеҫҖжң¬ең°еҢ–й »йҒ“еҳ…иҒҠеӨ©е®ӨгҖӮ\n"
 "\n"
-"е‘ўеҖӢе·Ҙе…·е®№иЁұзҝ»иӯҜдәәе“Ўе–әжҮүз”ЁзЁӢејҸе…ҘйқўеҚіжҷӮжё¬и©ҰдҪўе“Ӣеҳ…еӯ—"
-"дёІгҖӮе’ҒдҪ е°ұеҸҜд»Ҙе–әжҸҗдәӨзҝ»иӯҜд№ӢеүҚзўәдҝқдёҖеҲҮжӯЈеёёгҖӮ"
+"е‘ўеҖӢе·Ҙе…·еҸҜд»Ҙз•Җзҝ»иӯҜдәәе“Ўе–әжҮүз”ЁзЁӢејҸе…ҘйқўеҚіжҷӮжё¬и©ҰдҪўе“Ӣеҳ…еӯ"
+"—дёІпјҢзўәдҝқжҸҗдәӨзҝ»иӯҜд№ӢеүҚжүҖжңүеҳўйғҪйЎҜзӨәжӯЈеёёгҖӮ"
 
 #: /src/modules/main_menu/setting-mixin.js:67
 #, icu-message-format, lp-defaults:"{\"name\":\"suomi\",\"coverage\":0.98}"
 msgid "i18n.locale-coverage"
-msgstr "{name}пјҲе·Іе®ҢжҲҗ {coverage,number,percent}пјү"
+msgstr "{name} (е·Іе®ҢжҲҗ {coverage,number,percent})"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:484
 #, icu-message-format
@@ -1028,13 +1025,13 @@ msgstr "жүҖжңүеӯ—дёІ"
 #: /src/modules/translation_ui/components/translation-ui.vue:540
 #, icu-message-format
 msgid "i18n.ui.changed"
-msgstr "е·Іи®Ҡжӣҙеҳ…еӯ—дёІ"
+msgstr "е·Іжӣҙж”№еӯ—дёІ"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:129
 #: /src/modules/translation_ui/components/i18n-entry.vue:186
 #, icu-message-format
 msgid "i18n.ui.context"
-msgstr "иӘһеўғпјҲContextпјү"
+msgstr "иӘһеўғ"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:428
 #, icu-message-format
@@ -1043,7 +1040,7 @@ msgstr "зҸҫжңүеӯ—дёІ"
 
 #, icu-message-format
 msgid "i18n.ui.invalid"
-msgstr "з„Ўж•Ҳеҳ…еӯ—дёІ"
+msgstr "з„Ўж•Ҳеӯ—дёІ"
 
 #: /src/modules/main_menu/components/i18n-open.vue:19
 #, icu-message-format
@@ -1058,13 +1055,13 @@ msgstr "з¬¬ {current,number} й ҒпјҢе…ұ {total,number} й Ғ"
 #: /src/modules/translation_ui/components/translation-ui.vue:597
 #, icu-message-format
 msgid "i18n.ui.pending"
-msgstr "еҫ…иҷ•зҗҶеҳ…еӯ—дёІ"
+msgstr "еҫ…иҷ•зҗҶеӯ—дёІ"
 
 #: /src/modules/translation_ui/index.js:77
 #: /src/modules/translation_ui/components/translation-ui.vue:202
 #, icu-message-format
 msgid "i18n.ui.popout"
-msgstr "е–әж–°иҰ–зӘ—дёӯй–Ӣе•ҹзҝ»иӯҜз·ЁијҜеҷЁ"
+msgstr "е–әж–°иҰ–зӘ—й–Ӣе•ҹзҝ»иӯҜз·ЁијҜеҷЁ"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:161
 #, icu-message-format
@@ -1100,7 +1097,7 @@ msgstr "зҝ»иӯҜжё¬и©ҰеҷЁ"
 #: /src/modules/translation_ui/components/translation-ui.vue:124
 #, icu-message-format
 msgid "i18n.ui.upload"
-msgstr "дёҠијүи®Ҡжӣҙ"
+msgstr "дёҠеӮіи®Ҡжӣҙ"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:573:18
 #, icu-message-format
@@ -1130,12 +1127,12 @@ msgstr "ж»‘йј жҮёеҒң"
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:572:17
 #, icu-message-format
 msgid "key.meta"
-msgstr "MetaпјҲWinпјүйҚө"
+msgstr "Meta (Win) йҚө"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:576:21
 #, icu-message-format
 msgid "key.meta_mouse"
-msgstr "MetaпјҲWinпјүйҚөжҲ–ж»‘йј"
+msgstr "Meta (Win) йҚөжҲ–ж»‘йј"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:579:14
 #, icu-message-format
@@ -1162,7 +1159,7 @@ msgstr "жЁҷиЁҳе…ЁйғЁзӮәе·Іи®Җ"
 #: /src/modules/main_menu/components/main-menu.vue:124
 #, icu-message-format
 msgid "main-menu.popout"
-msgstr "е–әж–°иҰ–зӘ—дёӯй–Ӣе•ҹиЁӯе®ҡ"
+msgstr "е–әж–°иҰ–зӘ—й–Ӣе•ҹиЁӯе®ҡ"
 
 #: /src/modules/main_menu/index.js:202
 #: /src/modules/main_menu/components/main-menu.vue:42
@@ -1180,22 +1177,22 @@ msgstr "зүҲжң¬ {version}"
 #: /src/sites/twitch-twilight/modules/featured_follow.js:78:11
 #, icu-message-format
 msgid "metadata.featured-follow.button.featured"
-msgstr "зІҫйҒёжҺЁи–Ұ"
+msgstr "зІҫйҒё"
 
 #: /src/sites/twitch-twilight/modules/featured-follow.vue:19
 #, icu-message-format
 msgid "metadata.featured-follow.title"
-msgstr "зІҫйҒёжҺЁи–Ұй »йҒ“"
+msgstr "зІҫйҒёй »йҒ“"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:94:7
 #, icu-message-format
 msgid "metadata.host-button.host"
-msgstr "иЁ—ж’ӯ"
+msgstr "иҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:103:12
 #, icu-message-format, lp-defaults:"{\"channel\":\"None\"}"
 msgid "metadata.host-button.tooltip"
-msgstr "зӣ®еүҚиЁ—ж’ӯпјҡ{channel}"
+msgstr "зӣ®еүҚиҪүж’ӯпјҡ{channel}"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:106:45
 #, icu-message-format
@@ -1205,7 +1202,7 @@ msgstr "з„Ў"
 #: /src/sites/twitch-twilight/modules/host_button.js:93:7
 #, icu-message-format
 msgid "metadata.host-button.unhost"
-msgstr "еҸ–ж¶ҲиЁ—ж’ӯ"
+msgstr "еҸ–ж¶ҲиҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:90:12
 #, icu-message-format
@@ -1215,52 +1212,52 @@ msgstr "жӣҙж–°дёӯ..."
 #: /src/sites/twitch-twilight/modules/host_button.js:209
 #, icu-message-format
 msgid "metadata.host.add-channel"
-msgstr "ж–°еўһеҲ°иҮӘеӢ•иЁ—ж’ӯ"
+msgstr "еҠ еҲ°иҮӘеӢ•иҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:282
 #, icu-message-format
 msgid "metadata.host.setting.auto-hosting.description"
-msgstr "з•¶дҪ йӣўз·ҡжҷӮпјҢиҮӘеӢ•еҫһдҪ еҳ…иЁ—ж’ӯеҲ—иЎЁдёӯиЁ—ж’ӯй »йҒ“гҖӮ"
+msgstr "з•¶дҪ йӣўз·ҡжҷӮпјҢиҮӘеӢ•еҫһдҪ еҳ…иҪүж’ӯеҲ—иЎЁе…ҘйқўиҪүж’ӯй »йҒ“гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:258
 #, icu-message-format
 msgid "metadata.host.setting.auto-hosting.title"
-msgstr "иҮӘеӢ•иЁ—ж’ӯ"
+msgstr "иҮӘеӢ•иҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:516
 #, icu-message-format
 msgid "metadata.host.setting.strategy.description"
-msgstr "е•ҹз”ЁеҫҢпјҢиЁ—ж’ӯй »йҒ“жңғеҫһеҲ—иЎЁдёӯйҡЁж©ҹжҸҖйҒёгҖӮ"
+msgstr "е•ҹз”ЁеҫҢпјҢжңғеҫһеҲ—иЎЁе…ҘйқўйҡЁж©ҹжҸҖйҒёиҪүж’ӯй »йҒ“гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:492
 #, icu-message-format
 msgid "metadata.host.setting.strategy.title"
-msgstr "йҡЁж©ҹеҢ–иЁ—ж’ӯй ҶеәҸ"
+msgstr "йҡЁж©ҹжҺ’еәҸиҪүж’ӯй »йҒ“"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:358
 #, icu-message-format
 msgid "metadata.host.setting.team-hosting.description"
-msgstr "е–әдҪ еҳ…иЁ—ж’ӯеҲ—иЎЁдёӯеҢ…еҗ«еңҳйҡҠй »йҒ“гҖӮ"
+msgstr "е–әдҪ еҳ…иҪүж’ӯеҲ—иЎЁеҢ…еҗ«еңҳйҡҠй »йҒ“гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:334
 #, icu-message-format
 msgid "metadata.host.setting.team-hosting.title"
-msgstr "еңҳйҡҠиЁ—ж’ӯ"
+msgstr "еңҳйҡҠиҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:438
 #, icu-message-format
 msgid "metadata.host.setting.vodcast-hosting.description"
-msgstr "еҢ…еҗ«зӣҙж’ӯй җе…ҲйҢ„иЈҪеҪұзүҮеҳ…й »йҒ“пјҢдҫӢеҰӮйҰ–ж’ӯжҲ–йҮҚж’ӯ"
+msgstr "еҢ…еҗ«жӯЈеңЁзӣҙж’ӯй җйҢ„еҪұзүҮпјҲдҫӢеҰӮйҰ–ж’ӯжҲ–йҮҚж’ӯпјүеҳ…й »йҒ“"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:414
 #, icu-message-format
 msgid "metadata.host.setting.vodcast-hosting.title"
-msgstr "иЁ—ж’ӯй җе…ҲйҢ„иЈҪеҳ…еҪұзүҮ"
+msgstr "иҪүж’ӯй җйҢ„еҪұзүҮ"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:209
 #, icu-message-format
 msgid "metadata.host.tab.auto-host"
-msgstr "иҮӘеӢ•иЁ—ж’ӯ"
+msgstr "иҮӘеӢ•иҪүж’ӯ"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:209
 #, icu-message-format
@@ -1270,19 +1267,19 @@ msgstr "иЁӯе®ҡ"
 #: /src/sites/twitch-twilight/modules/host-options.vue:17
 #, icu-message-format
 msgid "metadata.host.title"
-msgstr "иҮӘеӢ•иЁ—ж’ӯз®ЎзҗҶ"
+msgstr "иҮӘеӢ•иҪүж’ӯз®ЎзҗҶ"
 
 #: /src/modules/metadata.jsx:245:30
 #, icu-message-format
 msgid "metadata.player-stats.broadcast-ago"
-msgstr "е–ә {count,number} з§’еүҚй–Ӣж’ӯ"
+msgstr "ж–ј {count,number} з§’еүҚзӣҙж’ӯ"
 
 #: /src/modules/metadata.jsx:224:8
 #, icu-message-format
 msgid "metadata.player-stats.delay-warning"
 msgstr ""
-"дҪ еҳ…жң¬ең°жҷӮйҗҳдјјд№ҺеҒҸйӣўе’—еӨ§зҙ„ {count,number} з§’пјҢе‘ўй»"
-"һеҸҜиғҪжңғйҖ жҲҗе””жә–зўәгҖӮ"
+"дҪ еҳ…жң¬ж©ҹжҷӮйҗҳдјјд№ҺеҒҸе·®е’—еӨ§зҙ„ {count,number} з§’пјҢеҸҜиғҪжңғд»"
+"Өе‘ўеҖӢж•ёеҖје””жә–зўәгҖӮ"
 
 #: /src/modules/metadata.jsx:232:22
 #, icu-message-format
@@ -1292,7 +1289,7 @@ msgstr "зӣҙж’ӯе»¶йҒІ"
 #: /src/modules/metadata.jsx:319
 #, icu-message-format, lp-defaults:"{\"rate\":\"1.03\"}"
 msgid "metadata.player-stats.rate-warning"
-msgstr "д»Ҙ {rate,number}x йҖҹеәҰж’ӯж”ҫеҡҹжёӣе°‘е»¶йҒІгҖӮ"
+msgstr "жӯЈд»Ҙ {rate,number}x йҖҹеәҰж’ӯж”ҫд»Ҙжёӣе°‘е»¶йҒІгҖӮ"
 
 #: /src/modules/metadata.jsx:179:19
 #, icu-message-format
@@ -1305,7 +1302,7 @@ msgid "metadata.player-stats.video-info"
 msgstr ""
 "еҪұзүҮпјҡ{videoResolution}p{fps}\n"
 "дҪҚе…ғзҺҮпјҡ{playbackRate, number} Kbps\n"
-"жҺүе№Җж•ёпјҡ{skippedFrames, number}"
+"жҺүж јж•ёпјҡ{skippedFrames, number}"
 
 #: /src/modules/metadata.jsx:242:25
 #, icu-message-format
@@ -1331,7 +1328,7 @@ msgstr "пјҲз”ұ {since,datetime} иө·пјү"
 #: /src/modules/metadata.jsx:107:19
 #, icu-message-format
 msgid "metadata.uptime.subtitle"
-msgstr "й–Ӣж’ӯжҷӮй•·"
+msgstr "зӣҙж’ӯжҷӮй•·"
 
 #: /src/modules/metadata.jsx:113:14
 #, icu-message-format
@@ -1356,18 +1353,18 @@ msgstr "дёҠдёҖй Ғ"
 #: /src/sites/twitch-twilight/modules/player.jsx:1014
 #, icu-message-format
 msgid "player.comp_button.disabled"
-msgstr "зқҮз·ҠеүӘијҜжҷӮз„Ўжі•е•ҹз”ЁйҹіиЁҠеЈ“зё®еҷЁгҖӮ"
+msgstr "зқҮеүӘијҜжҷӮз„Ўжі•е•ҹз”ЁйҹіиЁҠеЈ“зё®еҷЁгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1115
 #, icu-message-format
 msgid "player.comp_button.firefox"
-msgstr "е•ҹз”ЁеЈ“зё®еҷЁеҫҢпјҢFirefox з”ЁжҲ¶е°Үз„Ўжі•жҺ§еҲ¶ж’ӯж”ҫйҖҹеәҰгҖӮ"
+msgstr "е•ҹз”ЁеЈ“зё®еҷЁеҫҢпјҢFirefox з”ЁжҲ¶е°Үз„Ўжі•дҪҝз”Ёж’ӯж”ҫйҖҹеәҰжҺ§еҲ¶гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1016
 #, icu-message-format
 msgid "player.comp_button.help"
 msgstr ""
-"и©іжғ…и«ӢеҸғй–ұ FFZ жҺ§еҲ¶дёӯеҝғгҖӮеҰӮжһңйҹіиЁҠдёӯж–·пјҢи«ӢйҮҚиЁӯж’ӯж”ҫеҷЁгҖӮ"
+"и©іжғ…и«ӢеҸғй–ұ FFZ жҺ§еҲ¶дёӯеҝғгҖӮеҰӮжһңиҒІйҹіз•°еёёпјҢи«ӢйҮҚиЁӯж’ӯж”ҫеҷЁгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1002
 #, icu-message-format
@@ -1403,18 +1400,18 @@ msgstr "йҖҖеҮәз•«дёӯз•«"
 #: /src/sites/twitch-twilight/modules/player.jsx:881:20
 #, icu-message-format
 msgid "player.reset_button"
-msgstr "йҮҚиЁӯж’ӯж”ҫеҷЁпјҲжҢүе…©дёӢпјү"
+msgstr "йҮҚиЁӯж’ӯж”ҫеҷЁпјҲйӣҷж“Ҡпјү"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:406
 #, icu-message-format
 msgid "player.reset_button.all"
-msgstr "йҮҚиЁӯжүҖжңүж’ӯж”ҫеҷЁпјҲжҢүе…©дёӢпјү"
+msgstr "йҮҚиЁӯжүҖжңүж’ӯж”ҫеҷЁпјҲйӣҷж“Ҡпјү"
 
 #: /src/modules/main_menu/index.js:793:11
 #, icu-message-format
 msgid "popup.error"
 msgstr ""
-"жҲ‘е“Ӣи©ҰйҒҺй–Ӣе•ҹеҪҲеҮәиҰ–зӘ—дҪҶеӨұж•—е’—гҖӮи«Ӣзўәдҝқе®№иЁұеҡҹиҮӘ Twitch еҳ…"
+"жҲ‘е“Ӣеҳ—и©Ұй–Ӣе•ҹеҪҲеҮәиҰ–зӘ—дҪҶеӨұж•—е’—гҖӮи«Ӣзўәдҝқе…ҒиЁұдҫҶиҮӘ Twitch еҳ…"
 "еҪҲеҮәиҰ–зӘ—гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:63:9
@@ -1430,14 +1427,14 @@ msgstr "a-й–ӢзҷјзүҲ"
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:184:7
 #, icu-message-format
 msgid "site.menu_button.addon-dev-desc"
-msgstr "дҪ е·Іеҫһжң¬ең°й–ӢзҷјдјәжңҚеҷЁијүе…Ҙйҷ„еҠ е…ғд»¶иіҮж–ҷгҖӮ"
+msgstr "дҪ е·Іеҫһжң¬ж©ҹй–ӢзҷјдјәжңҚеҷЁијүе…Ҙйҷ„еҠ зө„д»¶ж•ёж“ҡгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:321
 #, icu-message-format
 msgid "site.menu_button.changed"
 msgstr ""
-"FrankerFaceZ иЁӯе®ҡжҸҗдҫӣиҖ…е·Іи®ҠжӣҙгҖӮи«ӢйҮҚж–°ж•ҙзҗҶе‘ўеҖӢеҲҶй Ғд»ҘйҒҝе…Қз"
-"•°еёёиЎҢзӮәгҖӮ"
+"FrankerFaceZ еҳ…иЁӯе®ҡжҸҗдҫӣиҖ…е·Іи®ҠжӣҙгҖӮи«ӢйҮҚж–°ж•ҙзҗҶе‘ўеҖӢеҲҶй Ғд»ҘйҒҝе"
+"…Қз•°еёёиЎҢзӮәгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:101:10
 #, icu-message-format
@@ -1447,7 +1444,7 @@ msgstr "й–ӢзҷјзүҲ"
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:219
 #, icu-message-format
 msgid "site.menu_button.error"
-msgstr "ијүе…Ҙ FFZ жҺ§еҲ¶дёӯеҝғжҷӮеҮәйҢҜгҖӮи«ӢйҮҚж–°ж•ҙзҗҶдёҰйҮҚи©ҰгҖӮ"
+msgstr "ијүе…Ҙ FFZ жҺ§еҲ¶дёӯеҝғжҷӮеҮәйҢҜгҖӮи«ӢйҮҚж–°ж•ҙзҗҶдёҰеҶҚи©ҰдёҖж¬ЎгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:104:10
 #, icu-message-format
@@ -1457,18 +1454,17 @@ msgstr "m-й–ӢзҷјзүҲ"
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:181:7
 #, icu-message-format
 msgid "site.menu_button.main-dev-desc"
-msgstr "дҪ жӯЈеңЁеҹ·иЎҢ FrankerFaceZ еҳ…й–Ӣзҷјдәәе“ЎзүҲжң¬гҖӮ"
+msgstr "дҪ жӯЈеңЁйҒӢиЎҢ FrankerFaceZ еҳ…й–Ӣзҷјдәәе“ЎзүҲжң¬гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:178:7
 #, icu-message-format
 msgid "site.menu_button.new-desc"
-msgstr "е‘ўеәҰжңү {count,plural,one {1 еҖӢж–°иЁӯе®ҡ} other {# еҖӢж–°иЁӯе®ҡ}}гҖӮ"
+msgstr "е‘ўеәҰжңү {count,plural,one {# еҖӢж–°иЁӯе®ҡ} other {# еҖӢж–°иЁӯе®ҡ}}гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:333
 #, icu-message-format, lp-defaults:"{\"param\":\"?ffz-no-settings\"}"
 msgid "site.menu_button.no-settings"
-msgstr ""
-"з”ұж–јз¶ІеқҖдёӯеҢ…еҗ«гҖҢ{param}гҖҚпјҢе‘ўеҖӢеҲҶй Ғдёӯеҳ…иЁӯе®ҡе·Іиў«еҒңз”ЁгҖӮ"
+msgstr "з”ұж–јз¶ІеқҖеҢ…еҗ«гҖҢ{param}гҖҚпјҢе‘ўеҖӢеҲҶй Ғеҳ…иЁӯе®ҡе·Іиў«еҒңз”ЁгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:359
 #, icu-message-format
@@ -1479,18 +1475,17 @@ msgstr "иЁӯе®ҡжӘ”"
 #, icu-message-format
 msgid "site.menu_button.quota-exceeded"
 msgstr ""
-"дҪ е–әе‘ўеҖӢз¶Із«ҷеҳ…жң¬ең°е„Іеӯҳз©әй–“е·Іж»ҝпјҢз„Ўжі•е„ІеӯҳиЁӯе®ҡгҖӮи«ӢеӮҷд»"
-"ҪдҪ еҳ…иЁӯе®ҡдёҰе–ә [иіҮж–ҷз®ЎзҗҶ > е„Іеӯҳз©әй–“ >> жҸҗдҫӣиҖ…]"
-"(~data_management.storage.tabs.provider) дёӯеҲҮжҸӣиҮіијғеӨ§е®№йҮҸеҳ…жҸҗдҫӣиҖ…"
-"гҖӮ"
+"дҪ е–әе‘ўеҖӢз¶Із«ҷеҳ…жң¬ж©ҹе„Іеӯҳз©әй–“е·Іж»ҝпјҢз„Ўжі•е„ІеӯҳиЁӯе®ҡгҖӮи«ӢеӮҷд»"
+"ҪдҪ еҳ…иЁӯе®ҡпјҢдёҰе–ә [ж•ёж“ҡз®ЎзҗҶ > е„Іеӯҳз©әй–“ >> жҸҗдҫӣиҖ…]"
+"(~data_management.storage.tabs.provider) еҲҮжҸӣиҮіжӣҙеӨ§е®№йҮҸеҳ…е„"
+"ІеӯҳжҸҗдҫӣиҖ…гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:190
 #, icu-message-format, lp-defaults:"{\"added\":241,\"changed\":3}"
 msgid "site.menu_button.strings"
 msgstr ""
 "жңү {added,plural,one {# жўқж–°еӯ—дёІ} other {# жўқж–°еӯ—дёІ}} еҗҢ "
-"{changed,plural,one {# жўқе·Іи®Ҡжӣҙеҳ…еӯ—дёІ} other {# жўқе·Іи®Ҡжӣҙеҳ…еӯ—"
-"дёІ}}гҖӮ"
+"{changed,plural,one {# жўқе·Іи®Ҡжӣҙеӯ—дёІ} other {# жўқе·Іи®Ҡжӣҙеӯ—дёІ}}гҖӮ"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:175:7
 #, icu-message-format
@@ -1521,7 +1516,7 @@ msgstr "е·Ідёӯж–·йҖЈз·ҡ"
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.local_time"
-msgstr "жң¬ең°жҷӮй–“"
+msgstr "жң¬ж©ҹжҷӮй–“"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
@@ -1546,12 +1541,12 @@ msgstr "зӢҖж…Ӣ"
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.stats.authenticated"
-msgstr "е·Ій©—иӯү"
+msgstr "е·ІиӘҚиӯү"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.connected_clients"
-msgstr "е·ІйҖЈз·ҡеҳ…з”ЁжҲ¶з«Ҝ"
+msgstr "е·ІйҖЈз·ҡз”ЁжҲ¶з«Ҝ"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
@@ -1566,7 +1561,7 @@ msgstr "жҢҮд»Ө"
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.total_messages"
-msgstr "иЁҠжҒҜ"
+msgstr "иҒҠеӨ©иЁҠжҒҜ"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
@@ -1601,7 +1596,7 @@ msgstr "{count,number} е°ҸеҘҮй»һ"
 #: /src/modules/chat/tokenizers.jsx:790:13
 #, icu-message-format
 msgid "tooltip.bits.more"
-msgstr "пјҲд»Іжңү {count"
+msgstr "пјҲеҸҰеӨ–д»Іжңү {count, number} еҖӢпјү"
 
 #: /src/modules/chat/tokenizers.jsx:1044:14
 #, icu-message-format, lp-defaults:"{\"source\":\"sirstendec\"}"
@@ -1637,11 +1632,11 @@ msgstr "зӣ®жЁҷз¶ІеқҖпјҡ{url}"
 #, icu-message-format, lp-defaults:"{\"reasons\":\"malware\"}"
 msgid "tooltip.link-unsafe"
 msgstr ""
-"жіЁж„Ҹпјҡе‘ўеҖӢз¶ІеқҖе·Іиў«д»ҘдёӢеҺҹеӣ жЁҷиЁҳзӮәеҸҜиғҪжңүе®іпјҡ{reasons}"
+"иӯҰе‘Ҡпјҡе‘ўеҖӢз¶ІеқҖе·Іиў«д»ҘдёӢдҫҶжәҗжЁҷиЁҳзӮәеҸҜиғҪжңүе®іпјҡ{reasons}"
 
 #, icu-message-format
 msgid "tooltip.link.urls"
-msgstr "е·ІйҖ иЁӘеҳ…з¶ІеқҖ"
+msgstr "зҖҸиҰҪйҒҺеҳ…з¶ІеқҖ"
 
 #, icu-message-format, lp-defaults:"{\"err\":\"TypeError: Something bad happened in JavaScript land.\"}"
 msgid "tooltip.render-error"
@@ -1651,7 +1646,7 @@ msgstr ""
 
 #, icu-message-format
 msgid "tooltip.shift-detail"
-msgstr "(жҢүдҪҸ Shift зқҮи©іжғ…)"
+msgstr "пјҲжҢүдҪҸ Shift жҹҘзңӢи©іжғ…пјү"
 
 #: /src/sites/twitch-twilight/modules/video_chat/index.jsx:298:11
 #, icu-message-format
@@ -1671,7 +1666,7 @@ msgstr "йЎҜзӨәжӣҙеӨҡеӣһиҰҶ..."
 #: /src/sites/twitch-twilight/modules/video_chat/index.jsx:258:10
 #, icu-message-format
 msgid "video-chat.time"
-msgstr "{time,humantime}еүҚ"
+msgstr "{time,humantime} еүҚ"
 
 #: /src/sites/twitch-twilight/modules/channel_bar.jsx:105
 #, icu-message-format, lp-defaults:"{\"date\":\"2019-05-30T02:30:12.000Z\"}"
@@ -1727,19 +1722,19 @@ msgstr "{length,duration} — {views,number} 次觀看數 — {date,datetime}"
 #: /src/addons.ts:527
 #, icu-message-format
 msgid "addons.reload.toast"
-msgstr "е·ІйҮҚж–°ијүе…Ҙйҷ„еҠ е…ғд»¶"
+msgstr "е·ІйҮҚж–°ијүе…Ҙйҷ„еҠ зө„д»¶"
 
 #: /src/addons.ts:485
 #: /src/addons.ts:512
 #, icu-message-format
 msgid "addons.reload.toast-error"
-msgstr "йҮҚж–°ијүе…Ҙйҷ„еҠ е…ғд»¶жҷӮеҮәйҢҜ"
+msgstr "йҮҚж–°ијүе…Ҙйҷ„еҠ зө„д»¶жҷӮеҮәйҢҜ"
 
 #: /src/addons.ts:512
 #, icu-message-format
 msgid "addons.reload.toast-error.reload"
 msgstr ""
-"з„Ўжі•зӮәйҷ„еҠ е…ғд»¶ \"{addon_id}\" ијүе…Ҙж–°жЁЎзө„пјҡ\n"
+"з„Ўжі•зӮәйҷ„еҠ зө„д»¶ \"{addon_id}\" ијүе…Ҙж–°жЁЎзө„пјҡ\n"
 "\n"
 "{error}"
 
@@ -1747,19 +1742,19 @@ msgstr ""
 #, icu-message-format
 msgid "addons.reload.toast-error.unload"
 msgstr ""
-"з„Ўжі•зӮәйҷ„еҠ е…ғд»¶ \"{addon_id}\" еҚёијүзҸҫжңүжЁЎзө„пјҡ\n"
+"з„Ўжі•зӮәйҷ„еҠ зө„д»¶ \"{addon_id}\" еҚёијүзҸҫжңүжЁЎзө„пјҡ\n"
 "\n"
 "{error}"
 
 #: /src/addons.ts:527
 #, icu-message-format
 msgid "addons.reload.toast.text"
-msgstr "е·ІжҲҗеҠҹе–ә {duration}ms е…§йҮҚж–°ијүе…Ҙйҷ„еҠ е…ғд»¶ \"{addon_id}\"гҖӮ"
+msgstr "е·ІжҲҗеҠҹе–ә {duration}ms е…§йҮҚж–°ијүе…Ҙйҷ„еҠ зө„д»¶ \"{addon_id}\"гҖӮ"
 
 #: /src/modules/main_menu/components/async-text.vue:12
 #, icu-message-format
 msgid "async-text.uploading"
-msgstr "дёҠијүдёӯ..."
+msgstr "дёҠеӮідёӯ..."
 
 #: /src/modules/chat/badges.jsx:1366
 #, icu-message-format
@@ -1775,7 +1770,7 @@ msgstr "({count, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}})"
 #, icu-message-format, lp-defaults:"{\"game\":\"Doom Eternal\"}"
 msgctxt "/lib/resolvers/twitch.js:347"
 msgid "cards.user.streaming"
-msgstr "е–әеәҰзӣҙж’ӯз·Ҡ {game}"
+msgstr "е–әеәҰзӣҙж’ӯ {game}"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:674
 #, icu-message-format
@@ -1800,7 +1795,7 @@ msgstr "е–ә {target} зҷјйҖҒпјҡ{cmd}"
 #: /src/modules/chat/actions/types.jsx:322
 #, icu-message-format
 msgid "chat.actions.chat.with-target"
-msgstr "й »йҒ“дёӯеҳ…иҒҠеӨ©е®ӨжҢҮд»Өпјҡ{target}"
+msgstr "е–әй »йҒ“ {target} еҳ…иҒҠеӨ©е®ӨжҢҮд»Ө"
 
 #: /src/modules/chat/actions/types.jsx:182
 #: /src/modules/chat/actions/types.jsx:208
@@ -1811,7 +1806,7 @@ msgstr "иӨҮиЈҪиЁҠжҒҜ"
 #: /src/modules/chat/actions/types.jsx:182
 #, icu-message-format
 msgid "chat.actions.copy_message.desc"
-msgstr "е®№иЁұдҪ еҝ«йҖҹе°ҮиҒҠеӨ©иЁҠжҒҜиӨҮиЈҪеҲ°еүӘиІјз°ҝгҖӮ"
+msgstr "з•ҖдҪ еҝ«йҖҹе°ҮиҒҠеӨ©е®ӨиЁҠжҒҜиӨҮиЈҪеҲ°еүӘиІјз°ҝгҖӮ"
 
 #: /src/modules/chat/actions/types.jsx:587
 #, icu-message-format
@@ -1827,17 +1822,17 @@ msgstr "е°Ү {user.login} иЁӯзӮәз®ЎзҗҶе“Ў"
 #: /src/modules/chat/actions/types.jsx:31
 #, icu-message-format
 msgid "chat.actions.pin"
-msgstr "йҮҳйҒёе‘ўжўқиЁҠжҒҜ"
+msgstr "зҪ®й Ӯе‘ўжўқиЁҠжҒҜ"
 
 #: /src/modules/chat/actions/types.jsx:29
 #, icu-message-format
 msgid "chat.actions.pin.already"
-msgstr "е‘ўжўқиЁҠжҒҜе·Із¶“йҮҳйҒёе’—гҖӮ"
+msgstr "е‘ўжўқиЁҠжҒҜе·Із¶“зҪ®й Ӯе’—гҖӮ"
 
 #: /src/modules/chat/actions/types.jsx:11
 #, icu-message-format
 msgid "chat.actions.pin.desc"
-msgstr "еҰӮжһңдҪ дҝӮз®ЎзҗҶе“ЎпјҢе®№иЁұдҪ йҮҳйҒёиҒҠеӨ©иЁҠжҒҜгҖӮ"
+msgstr "еҰӮжһңдҪ дҝӮз®ЎзҗҶе“ЎпјҢе°ұеҸҜд»ҘзҪ®й ӮиҒҠеӨ©е®ӨиЁҠжҒҜгҖӮ"
 
 #: /src/modules/chat/actions/types.jsx:708
 #, icu-message-format
@@ -1878,32 +1873,33 @@ msgstr "е…¬е‘Ҡ"
 #, icu-message-format
 msgid "chat.command.reload"
 msgstr ""
-"йҮҚж–°ијүе…Ҙ FFZ еҗҢйҷ„еҠ е…ғд»¶еҳ…иҒҠеӨ©иіҮж–ҷпјҲиЎЁжғ…з¬ҰиҷҹгҖҒеҫҪз« зӯүпјү"
+"йҮҚж–°ијүе…Ҙ FFZ еҗҢйҷ„еҠ зө„д»¶еҳ…иҒҠеӨ©е®Өж•ёж“ҡпјҲиЎЁжғ…з¬ҰиҷҹгҖҒеҫҪз« "
+"зӯүпјү"
 
 #: /src/modules/chat/index.js:1652
 #, icu-message-format
 msgid "chat.command.reload.done"
-msgstr "FFZ е·Іе®ҢжҲҗйҮҚж–°ијүе…ҘиіҮж–ҷгҖӮпјҲдҫҶжәҗпјҡ{list}пјү"
+msgstr "FFZ е·Із¶“е®ҢжҲҗйҮҚж–°ијүе…Ҙж•ёж“ҡгҖӮпјҲдҫҶжәҗпјҡ{list}пјү"
 
 #: /src/modules/chat/index.js:1642
 #, icu-message-format
 msgid "chat.command.reload.starting"
-msgstr "FFZ жӯЈеңЁйҮҚж–°ијүе…ҘиіҮж–ҷ..."
+msgstr "FFZ жӯЈеңЁйҮҚж–°ијүе…Ҙж•ёж“ҡ..."
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:2977
 #, icu-message-format
 msgid "chat.ffz-command.invalid"
-msgstr "з„Ўе‘ўеҖӢжҢҮд»Өпјҡ/ffz:{subcmd}"
+msgstr "еҶҮе‘ўеҖӢжҢҮд»Өпјҡ/ffz:{subcmd}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:485
 #, icu-message-format
 msgid "chat.ftc-message"
-msgstr "йҰ–ж¬ЎиҒҠеӨ©и§Җзңҫ"
+msgstr "йҰ–ж¬ЎзҷјиЁҖи§Җзңҫ"
 
 #: /src/modules/chat/tokenizers.jsx:2297
 #, icu-message-format
 msgid "chat.gif.report"
-msgstr "жӘўиҲү GIF"
+msgstr "иҲүе ұ GIF"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:171
 #, icu-message-format
@@ -1928,22 +1924,22 @@ msgstr "иЁҠжҒҜзү№ж•Ҳ"
 #: /src/sites/twitch-twilight/modules/chat/line.js:567
 #, icu-message-format
 msgid "chat.raid.notice"
-msgstr "{user} её¶дҪҸ {count} дҪҚи§ҖзңҫжҸӘеңҳзӘҒиҘІпјҲRaidпјүпјҒ"
+msgstr "{user} её¶дҪҸ {count} дҪҚи§ҖзңҫеҡҹзӘҒиҘІпјҲRaidпјүпјҒ"
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:1426
 #, icu-message-format
 msgid "chat.reconnect"
-msgstr "FFZ жӯЈеңЁеј·еҲ¶иҒҠеӨ©е®ӨйҮҚж–°йҖЈз·ҡ..."
+msgstr "FFZ жӯЈеңЁеј·еҲ¶йҮҚж–°йҖЈз·ҡиҒҠеӨ©е®Ө..."
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:1421
 #, icu-message-format
 msgid "chat.reconnect.unable"
-msgstr "FFZ з„Ўжі•еј·еҲ¶иҒҠеӨ©е®ӨйҮҚж–°йҖЈз·ҡгҖӮ"
+msgstr "FFZ з„Ўжі•еј·еҲ¶йҮҚж–°йҖЈз·ҡиҒҠеӨ©е®ӨгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:813
 #, icu-message-format
 msgid "chat.reply.bad-user"
-msgstr "з„Ўж•Ҳз”ЁжҲ¶пјҢжҲ–иҖ…з„Ўе·ІзҹҘиЁҠжҒҜеҸҜд»ҘеӣһиҰҶгҖӮ"
+msgstr "з„Ўж•Ҳз”ЁжҲ¶пјҢжҲ–иҖ…еҶҮе·ІзҹҘиЁҠжҒҜеҸҜд»ҘеӣһиҰҶгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:1014
 #: /src/sites/twitch-twilight/modules/chat/line.js:1351
@@ -1958,13 +1954,13 @@ msgid "chat.shared-chat.welcome"
 msgstr ""
 "FrankerFaceZпјҡе‘ўеҖӢдҝӮе…ұдә«иҒҠеӨ©е®ӨпјҲShared ChatпјүпјҢдҝӮ Twitch е°"
 "ҮеӨҡеҖӢзӣҙж’ӯиҒҠеӨ©е®ӨеҗҲдҪөзӮәдёҖеҳ…ж–°еҠҹиғҪгҖӮFrankerFaceZ еҳ…ж”ҜжҸҙд»Іе–"
-"әж—©жңҹйҡҺж®өпјҢйғЁеҲҶиЁҠжҒҜйЎҜзӨәеҸҜиғҪе””еӨӘжә–зўәпјҢе””еҘҪж„ҸжҖқйҖ "
+"әж—©жңҹйҡҺж®өпјҢйғЁеҲҶиЁҠжҒҜеҳ…йЎҜзӨәеҸҜиғҪе””еӨӘжә–зўәпјҢе””еҘҪж„ҸжҖқйҖ "
 "жҲҗдёҚдҫҝпјҒ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:603
 #, icu-message-format
 msgid "chat.shoutout"
-msgstr "жҺЁи–ҰпјҲShoutoutпјүпјҒ"
+msgstr "еӨ§иҒІжҺЁи–ҰпјҲShoutoutпјүпјҒ"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:610
 #, icu-message-format
@@ -1975,7 +1971,7 @@ msgstr "е·ІжҺЁи–Ұз•Җ {user}"
 #, icu-message-format
 msgid "chat.sub.main-multi"
 msgstr ""
-"{user} й җе…ҲиЁӮй–ұе’— {multi, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}} "
+"{user} й җе…ҲиЁӮй–ұе’— {multi, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}} еҳ… "
 "{plan}гҖӮ "
 
 #: /src/modules/chat/warn-editor.vue:4
@@ -2041,7 +2037,7 @@ msgstr "{count,number} / {limit,number}"
 #: /src/modules/main_menu/components/chat-tester.vue:94
 #, icu-message-format
 msgid "debug.chat-tester.capture-chat"
-msgstr "ж“·еҸ–иҒҠеӨ©иЁҠжҒҜ"
+msgstr "ж“·еҸ–иҒҠеӨ©е®ӨиЁҠжҒҜ"
 
 #: /src/modules/main_menu/components/chat-tester.vue:128
 #, icu-message-format
@@ -2051,12 +2047,12 @@ msgstr "ж“·еҸ– PubSub"
 #: /src/modules/main_menu/components/chat-tester.vue:138
 #, icu-message-format
 msgid "debug.chat-tester.clear-log"
-msgstr "жё…йҷӨж—ҘиӘҢ"
+msgstr "жё…йҷӨиЁҳйҢ„"
 
 #: /src/modules/main_menu/components/chat-tester.vue:4
 #, icu-message-format
 msgid "debug.chat-tester.exclusive"
-msgstr "е–ӮпјҒе‘ўеҖӢеҠҹиғҪе–әеәҰз”Ёе””еҲ°г—ҺпјҒ"
+msgstr "е–ӮпјҒе‘ўеҖӢеҠҹиғҪе–әе‘ўеәҰз”Ёе””еҲ°г—ҺпјҒ"
 
 #: /src/modules/main_menu/components/chat-tester.vue:7
 #, icu-message-format
@@ -2098,7 +2094,7 @@ msgstr "жҹҘи©ўпјҡ"
 #: /src/modules/chat/index.js:2900
 #, icu-message-format
 msgid "embed.tos-open-settings"
-msgstr "{link} й–Ӣе•ҹдҪ еҳ…иЁӯе®ҡгҖӮ"
+msgstr "{link}й–Ӣе•ҹдҪ еҳ…иЁӯе®ҡгҖӮ"
 
 #: /src/modules/chat/index.js:2908
 #, icu-message-format
@@ -2128,7 +2124,7 @@ msgstr ""
 #: /src/modules/chat/emoji.js:31
 #, icu-message-format
 msgid "emoji.category.component"
-msgstr "е…ғд»¶"
+msgstr "зө„д»¶"
 
 #: /src/modules/emote_card/components/card.vue:89
 #, icu-message-format
@@ -2172,7 +2168,7 @@ msgstr "й—ңй–ү"
 #: /src/modules/emote_card/components/manage-ffz.vue:35
 #, icu-message-format
 msgid "emote-card.error"
-msgstr "ијүе…ҘиіҮж–ҷжҷӮеҮәйҢҜгҖӮ"
+msgstr "ијүе…Ҙж•ёж“ҡжҷӮеҮәйҢҜгҖӮ"
 
 #: /src/modules/emote_card/components/card.vue:247
 #, icu-message-format
@@ -2240,19 +2236,19 @@ msgstr "ж“ҒжңүиҖ…пјҡ{owner}"
 #: /src/modules/emote_card/index.jsx:443
 #, icu-message-format
 msgid "emote-card.report"
-msgstr "жӘўиҲүиЎЁжғ…з¬Ұиҷҹ"
+msgstr "иҲүе ұиЎЁжғ…з¬Ұиҷҹ"
 
 #: /src/modules/emote_card/components/report-form.vue:47
 #, icu-message-format
 msgid "emote-card.report-details"
 msgstr ""
-"дҪ жӯЈеңЁд»ҘгҖҢ{reason}гҖҚзӮәз”ұжӘўиҲүе‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮи«Ӣе–әдёӢйқўијёе…"
-"Ҙд»»дҪ•иЈңе……и©іжғ…пјҡ"
+"дҪ жӯЈеңЁеӣ зӮәгҖҢ{reason}гҖҚиҲүе ұе‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮи«Ӣе–әдёӢйқўијёе…Ҙд»»"
+"дҪ•иЈңе……и©іжғ…пјҡ"
 
 #: /src/modules/emote_card/components/report-form.vue:78
 #, icu-message-format
 msgid "emote-card.report-why"
-msgstr "дҪ й»һи§ЈиҰҒжҸҗдәӨе‘ўеҖӢжӘўиҲүпјҹ"
+msgstr "дҪ й»һи§ЈиҰҒжҸҗдәӨе‘ўеҖӢиҲүе ұпјҹ"
 
 #: /src/modules/emote_card/components/report-form.vue:128
 #, icu-message-format
@@ -2262,7 +2258,7 @@ msgstr "ж¬әеҮҢжҲ–йЁ·ж“ҫ"
 #: /src/modules/emote_card/components/report-form.vue:26
 #, icu-message-format
 msgid "emote-card.report.error"
-msgstr "жҸҗдәӨжӘўиҲүжҷӮеҮәйҢҜгҖӮ"
+msgstr "жҸҗдәӨиҲүе ұжҷӮеҮәйҢҜгҖӮ"
 
 #: /src/modules/emote_card/components/report-form.vue:136
 #, icu-message-format
@@ -2283,8 +2279,8 @@ msgstr "дёӢдёҖжӯҘ"
 #, icu-message-format
 msgid "emote-card.report.no-user"
 msgstr ""
-"е””еҘҪж„ҸжҖқпјҢдҪ дјјд№Һз„Ў FrankerFaceZ еёіжҲ¶жҲ–иҖ…жңӘзҷ»е…ҘгҖӮдҪ йңҖиҰҒж“"
-"Ғжңү FFZ еёіжҲ¶е…ҲеҸҜд»ҘжҸҗдәӨжӘўиҲүгҖӮ"
+"е””еҘҪж„ҸжҖқпјҢдҪ дјјд№ҺеҶҮ FrankerFaceZ еёіжҲ¶жҲ–иҖ…жңӘзҷ»е…ҘгҖӮдҪ йңҖиҰҒж“"
+"Ғжңү FFZ еёіжҲ¶е…ҲеҸҜд»ҘжҸҗдәӨиҲүе ұгҖӮ"
 
 #: /src/modules/emote_card/components/report-form.vue:140
 #, icu-message-format
@@ -2294,12 +2290,12 @@ msgstr "е…¶д»–"
 #: /src/modules/emote_card/components/report-form.vue:57
 #, icu-message-format
 msgid "emote-card.report.placeholder"
-msgstr "е–әеәҰијёе…ҘжӘўиҲүиЁҠжҒҜгҖӮ"
+msgstr "е–әе‘ўеәҰијёе…ҘиҲүе ұиЁҠжҒҜгҖӮ"
 
 #: /src/modules/emote_card/components/report-form.vue:31
 #, icu-message-format
 msgid "emote-card.report.success"
-msgstr "дҪ еҳ…жӘўиҲүе·ІжҲҗеҠҹжҸҗдәӨгҖӮ"
+msgstr "дҪ еҳ…иҲүе ұе·ІжҲҗеҠҹжҸҗдәӨгҖӮ"
 
 #: /src/modules/emote_card/index.jsx:215
 #, icu-message-format
@@ -2351,7 +2347,7 @@ msgstr "иЎЁжғ…з¬Ұиҷҹзү№ж•Ҳ"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1206
 #, icu-message-format
 msgid "emote-menu.emote-subwoofer"
-msgstr "жҲҗзӮә FFZ Subwoofer еҡҹи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "жҲҗзӮә FFZ Subwoofer еҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1307
 #, icu-message-format
@@ -2367,13 +2363,13 @@ msgstr "дҪҝз”ЁжҲ‘еҳ…е…ҚиІ»жңҲд»Ҫ"
 #, icu-message-format
 msgid "emote-menu.free-sub.about"
 msgstr ""
-"еӨҡи¬қдҪ йҒҺеҺ»е°ҚжҲ‘е“Ӣеҳ…ж”ҜжҢҒпјҢдҪ еҸҜд»Ҙе…ҚиІ»зҚІеҫ—дёҖеҖӢжңҲеҳ… FFZ "
-"Subwoofer иіҮж јгҖӮ"
+"еӨҡи¬қдҪ дёҖзӣҙд»Ҙеҡҹе°ҚжҲ‘е“Ӣеҳ…ж”ҜжҢҒпјҢдҪ еҸҜд»Ҙе…ҚиІ»зҚІеҫ—дёҖеҖӢжңҲеҳ… "
+"FFZ Subwoofer иіҮж јгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1691
 #, icu-message-format
 msgid "emote-menu.gif-cooldown"
-msgstr "дҪ еҸҜд»Ҙе–ә {seconds} з§’еҫҢеҶҚзҷјйҖҒеҸҰдёҖеҖӢ GIFгҖӮ"
+msgstr "дҪ еҸҜд»Ҙе–ә {seconds} з§’еҫҢеҶҚзҷјйҖҒдёӢдёҖеҖӢ GIFгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:911
 #, icu-message-format
@@ -2383,7 +2379,7 @@ msgstr "жҗөе””еҲ° GIFгҖӮ"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1693
 #, icu-message-format
 msgid "emote-menu.gif-failed"
-msgstr "з„Ўжі•зҷјйҖҒи©І GIFпјҢи«Ӣи©ҰдёӢеҸҰдёҖеҖӢгҖӮ"
+msgstr "з„Ўжі•зҷјйҖҒи©І GIFпјҢи«Ӣи©ҰдёӢе…¶д»– GIFгҖӮ"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:906
 #, icu-message-format
@@ -2414,7 +2410,7 @@ msgstr "з”ұеҜҰжіҒдё»е•ҹз”ЁпјҢйҡЁжҷӮеҸҜиғҪж�
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:951
 #, icu-message-format
 msgid "emote-menu.gif-upsell.button"
-msgstr "иЁӮй–ұеұӨзҙҡ 2 еҡҹи§ЈйҺ–"
+msgstr "иЁӮй–ұеұӨзҙҡ 2 д»Ҙи§ЈйҺ–"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3339
 #, icu-message-format
@@ -2488,7 +2484,7 @@ msgstr "зҷјз”ҹйҢҜиӘӨгҖӮ"
 #: /src/sites/twitch-twilight/modules/featured-follow.vue:105
 #, icu-message-format
 msgid "featured-follow.notify.off"
-msgstr "йҖҡзҹҘзӣ®еүҚе·ІеҒңз”ЁгҖӮж’ідёҖдёӢеҡҹе•ҹз”ЁгҖӮ"
+msgstr "йҖҡзҹҘзӣ®еүҚе·ІеҒңз”ЁгҖӮж’ідёҖдёӢеҚіеҸҜе•ҹз”ЁгҖӮ"
 
 #: /src/std-components/follow-button.vue:8
 #, icu-message-format
@@ -2558,7 +2554,7 @@ msgstr "дёӢијү"
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:883
 #, icu-message-format
 msgid "metadata.flags.tooltip"
-msgstr "йҒ©еҗҲзү№е®ҡи§ҖзңҫгҖӮеҸҜиғҪеҢ…еҗ«пјҡ"
+msgstr "йҒ©еҗҲзү№е®ҡи§Җзңҫи§ҖзңӢгҖӮеҸҜиғҪеҢ…еҗ«пјҡ"
 
 #: /src/modules/metadata.tsx:730
 #: /src/sites/player/metadata.jsx:321
@@ -2619,7 +2615,7 @@ msgstr "дҪ е·ІжҺҘеҸ—жңҚеӢҷжўқж¬ҫгҖӮ"
 #, icu-message-format
 msgid "tooltip.has-declined-tos"
 msgstr ""
-"жҲ‘е“Ӣе””жңғеҶҚиҰҒжұӮдҪ жҺҘеҸ—жўқж¬ҫпјҢдҪҶдҪ д»Қз„¶еҸҜд»Ҙе–әе‘ўдёҖй Ғж”№и®Ҡдё"
+"жҲ‘е“Ӣе””жңғеҶҚиҰҒжұӮдҪ жҺҘеҸ—жўқж¬ҫпјҢдҪҶдҪ дҫқз„¶еҸҜд»Ҙе–әе‘ўдёҖй Ғж”№и®Ҡдё"
 "»ж„ҸгҖӮ"
 
 #: /src/modules/chat/link_providers.js:400
@@ -2659,7 +2655,7 @@ msgstr "й—ңй–ү"
 #: /src/modules/viewer_cards/components/error-tab.vue:8
 #, icu-message-format
 msgid "viewer-card.error"
-msgstr "ијүе…ҘжӯӨз”ЁжҲ¶еҳ…иіҮж–ҷжҷӮеҮәйҢҜгҖӮ"
+msgstr "ијүе…Ҙе‘ўдҪҚз”ЁжҲ¶еҳ…ж•ёж“ҡжҷӮеҮәйҢҜгҖӮ"
 
 #: /src/modules/viewer_cards/card.vue:62
 #, icu-message-format
@@ -2674,7 +2670,7 @@ msgstr "иҝҪйҡЁжҷӮй–“пјҡ{followed,datetime}"
 #: /src/modules/viewer_cards/card.vue:69
 #, icu-message-format
 msgid "viewer-card.months"
-msgstr "{months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ"
+msgstr "{months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}}"
 
 #: /src/modules/viewer_cards/card.vue:66
 #, icu-message-format
@@ -2685,7 +2681,7 @@ msgstr "е·ІиЁӮй–ұ {months, plural, one {# еҖӢжңҲ} other {# еҖ�
 #: /src/modules/viewer_cards/card.vue:87
 #, icu-message-format
 msgid "viewer-card.pin"
-msgstr "йҮҳйҒё"
+msgstr "зҪ®й Ӯ"
 
 #: /src/modules/chat/link_providers.js:114
 #, icu-message-format, lp-defaults:"{\"curator.type\":\"link\",\"curator.url\":\"https://www.twitch.tv/dexm23\",\"curator.content.type\":\"style\",\"curator.content.color\":\"alt-2\",\"curator.content.content\":\"DexM23\",\"views\":43807}"
