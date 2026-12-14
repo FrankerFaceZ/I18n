@@ -1,2 +1,85 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-14 15:52+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonclip-confirm/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/clip-confirm/views/confirmation.vue:9
+#, icu-message-format
+msgid "addon.clip-confirm.clip"
+msgstr "剪輯"
+
+#: /src/clip-confirm/views/confirmation.vue:9
+#, icu-message-format
+msgid "addon.clip-confirm.create-new"
+msgstr "建立新嘅"
+
+#: /src/clip-confirm/views/confirmation.vue:5
+#, icu-message-format
+msgid "addon.clip-confirm.modal-title"
+msgstr "確認建立剪輯"
+
+#: /src/clip-confirm/index.js:69
+#: /src/clip-confirm/index.js:86
+#, icu-message-format
+msgid "setting.add_ons.clip_confirm"
+msgstr "剪輯確認"
+
+#: /src/clip-confirm/index.js:69
+#: /src/clip-confirm/index.js:86
+#, icu-message-format
+msgid "setting.add_ons.clip_confirm.behavior"
+msgstr "行為"
+
+#: /src/clip-confirm/index.js:69
+#, icu-message-format
+msgid "setting.entry.addon.clip-confirm.skip-hotkey"
+msgstr "「略過確認」熱鍵"
+
+#: /src/clip-confirm/index.js:69
+#, icu-message-format, md-text
+msgid "setting.entry.addon.clip-confirm.skip-hotkey.description"
+msgstr ""
+"嘗試建立剪輯時，用嚟略過剪輯確認嘅熱鍵。\n"
+"\n"
+"如果你喺點擊剪輯按鈕（或者使用 Twitch 內置嘅「Alt + X」快捷鍵）嗰陣，按下／按"
+"住你喺呢度揀選嘅任何熱鍵組合，就會完全略過確認視窗（即係基本上同未啟用呢個附"
+"加元件時嘅預設行為一樣）。當你確定要建立剪輯而唔需要再確認嘅時候，咁樣可以令"
+"製作剪輯更加方便。\n"
+"\n"
+"如果你無揀選任何熱鍵，呢項功能就會停用。"
+
+#: /src/clip-confirm/index.js:79
+#, icu-message-format
+msgid "setting.entry.addon.clip-confirm.skip-hotkey.values.alt"
+msgstr "Alt / Option"
+
+#: /src/clip-confirm/index.js:78
+#, icu-message-format
+msgid "setting.entry.addon.clip-confirm.skip-hotkey.values.ctrl"
+msgstr "Ctrl / ⌘"
+
+#: /src/clip-confirm/index.js:80
+#, icu-message-format
+msgid "setting.entry.addon.clip-confirm.skip-hotkey.values.shift"
+msgstr "Shift"
+
+#: /src/clip-confirm/index.js:86
+#, icu-message-format
+msgid "setting.entry.addon.clip-confirm.skip-on-shortcut"
+msgstr "使用快捷鍵時略過確認"
+
+#: /src/clip-confirm/index.js:86
+#, icu-message-format, md-text
+msgid "setting.entry.addon.clip-confirm.skip-on-shortcut.description"
+msgstr ""
+"預設情況下，Twitch 容許使用「Alt + X」快捷鍵嚟建立剪輯。啟用呢個設定後，當你"
+"用呢個快捷鍵製作剪輯時，就會自動略過確認視窗，唔使再用到你喺上面設定嘅「略過"
+"確認」熱鍵。"
