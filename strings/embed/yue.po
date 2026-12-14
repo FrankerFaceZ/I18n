@@ -1,14 +1,14 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2023-03-10 11:33+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue "
-"<https://weblate.frankerfacez.com/projects/frankerfacez/embed/yue/>\n"
+"PO-Revision-Date: 2026-12-14 12:04+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/embed/yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/utilities/rich_tokens.js:814
 #, icu-message-format
@@ -315,3 +315,1350 @@ msgstr "請求超時。"
 #, icu-message-format
 msgid "card.error.unhandled"
 msgstr "冇處理程序支援呢個網址。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:50"
+msgid "card.error.400"
+msgstr "伺服器傳回 400 Bad Request 回應。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:58"
+msgid "card.error.401"
+msgstr "伺服器傳回 401 Unauthorized 回應。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:66"
+msgid "card.error.403"
+msgstr "伺服器傳回 403 Forbidden 回應。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:42"
+msgid "card.error.404"
+msgstr "伺服器傳回 404 Not Found 回應。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:72"
+msgid "card.error.500"
+msgstr "伺服器傳回 5xx 伺服器錯誤回應。"
+
+#, icu-message-format
+msgctxt "/lib/index.js:609"
+msgid "card.error.empty"
+msgstr "暫無資料"
+
+#, icu-message-format
+msgctxt "/lib/errors/url.js:25"
+msgid "card.error.invalid-host"
+msgstr "提供嘅網址主機無效，無法檢查。"
+
+#, icu-message-format
+msgctxt "/lib/errors/url.js:20"
+msgid "card.error.invalid-port"
+msgstr "提供嘅網址使用非標準連接埠，唔會進行檢查。"
+
+#, icu-message-format
+msgctxt "/lib/errors/url.js:15"
+msgid "card.error.invalid-scheme"
+msgstr "提供嘅網址並冇使用 HTTP，唔會進行檢查。"
+
+#, icu-message-format
+msgctxt "/lib/errors/url.js:8"
+msgid "card.error.invalid-url"
+msgstr "提供嘅網址無效。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:28"
+msgid "card.error.network"
+msgstr "發生網絡錯誤。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:10"
+msgid "card.error.redirect-loop"
+msgstr "重新導向迴圈"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:16"
+msgid "card.error.redirects"
+msgstr "重新導向次數過多"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:34"
+msgid "card.error.timeout"
+msgstr "請求逾時。"
+
+#, icu-message-format
+msgctxt "/lib/errors/runtime.js:22"
+msgid "card.error.unhandled"
+msgstr "冇支援呢個網址嘅處理程式。"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/7tv.js:99\n"
+"/lib/resolvers/7tv.js:82"
+msgid "embed.7tv.by-line"
+msgstr "作者：{user}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/7tv.js:110\n"
+"/lib/resolvers/7tv.js:97\n"
+"/lib/resolvers/7tv.js:44"
+msgid "embed.7tv.emote"
+msgstr "表情符號"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/7tv.js:114"
+msgid "embed.7tv.flags"
+msgstr "標記："
+
+#, icu-message-format
+msgctxt "/lib/resolvers/7tv.js:44"
+msgid "embed.7tv.global_emote"
+msgstr "全域表情符號"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/7tv.js:61"
+msgid "embed.7tv.overlaying"
+msgstr "疊加"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/7tv.js:66\n"
+"/lib/resolvers/7tv.js:59"
+msgid "embed.7tv.private"
+msgstr "私人"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/7tv.js:71\n"
+"/lib/resolvers/7tv.js:63"
+msgid "embed.7tv.unlisted"
+msgstr "不公開"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/7tv.js:131\n"
+"/lib/resolvers/7tv.js:113"
+msgid "embed.7tv.uploader"
+msgstr "上傳者："
+
+#, icu-message-format
+msgctxt "/lib/resolvers/7tv.js:55"
+msgid "embed.7tv.zero_width"
+msgstr "零寬度"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:172"
+msgid "embed.ao3.by-line"
+msgstr "作者：{author}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:128"
+msgid "embed.ao3.chapters"
+msgstr "章節"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:132"
+msgid "embed.ao3.info-chapters"
+msgstr "{count,plural,one {# 章} other {# 章}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:114"
+msgid "embed.ao3.info-published"
+msgstr "發佈於 {when}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:123"
+msgid "embed.ao3.info-updated"
+msgstr "更新於 {when}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:141"
+msgid "embed.ao3.info-words"
+msgstr "{count,plural,one {# 字} other {# 字}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:109"
+msgid "embed.ao3.published"
+msgstr "發佈日期"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:158"
+msgid "embed.ao3.title-line"
+msgstr "{title}（作者：{author}）"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:119"
+msgid "embed.ao3.updated"
+msgstr "更新日期"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/archiveofourown.js:137"
+msgid "embed.ao3.words"
+msgstr "字數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:339"
+msgid "embed.bsky.followers"
+msgstr "追蹤者"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:338"
+msgid "embed.bsky.follows"
+msgstr "正在追蹤"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:414"
+msgid "embed.bsky.info-line"
+msgstr ""
+"{created,time} • {created,date} • {reposts,plural,one {# 次轉發} other {# 次"
+"轉發}} • {likes,plural,one {# 個讚好} other {# 個讚好}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:442"
+msgid "embed.bsky.likes"
+msgstr "讚好"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:337"
+msgid "embed.bsky.posts"
+msgstr "貼文"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:295"
+msgid "embed.bsky.profile-line"
+msgstr ""
+"{posts,plural,one{# 篇貼文}other{# 篇貼文}} • {follows,number} 個追蹤中 • "
+"{followers,plural,one{# 位追蹤者}other{# 位追蹤者}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:441"
+msgid "embed.bsky.replies"
+msgstr "回覆"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/bluesky.js:440"
+msgid "embed.bsky.reposts"
+msgstr "轉發"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/betterttv.js:36"
+msgid "embed.bttv.animated-emote"
+msgstr "動態表情符號"
+
+#, icu-message-format, lp-defaults:"{\"user.type\":\"link\",\"user.url\":\"https://betterttv.com/users/5f17a10cfe85fb4472d107b4\",\"user.content.type\":\"style\",\"user.content.weight\":\"semibold\",\"user.content.content\":\"MadLittleCat\"}"
+msgctxt "/lib/resolvers/betterttv.js:75"
+msgid "embed.bttv.by-line"
+msgstr "作者：{user}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/betterttv.js:37"
+msgid "embed.bttv.emote"
+msgstr "表情符號"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/betterttv.js:43"
+msgid "embed.bttv.status.approved"
+msgstr "已核准"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/betterttv.js:41"
+msgid "embed.bttv.status.auto"
+msgstr "自動核准"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/betterttv.js:107"
+msgid "embed.bttv.uploader"
+msgstr "上傳者"
+
+#, icu-message-format, lp-defaults:"{\"name.type\":\"style\",\"name.weight\":\"semibold\",\"name.content\":\"#readherefirst\"}"
+msgctxt "/lib/resolvers/discord.js:41"
+msgid "embed.discord.channel"
+msgstr "頻道：{name}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/discord.js:68"
+msgid "embed.discord.invite"
+msgstr "Discord 邀請"
+
+#, icu-message-format, lp-defaults:"{\"name.type\":\"style\",\"name.weight\":\"semibold\",\"name.content\":\"The Cohhilition\"}"
+msgctxt "/lib/resolvers/discord.js:34"
+msgid "embed.discord.server"
+msgstr "伺服器：{name}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/discord.js:46"
+msgid "embed.discord.users"
+msgstr "{count, plural, one {# 位用戶} other {# 位用戶}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:60"
+msgid "embed.etro.ilvl"
+msgstr "物品等級：{level, number}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.CNTL"
+msgstr "加工精度"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.CP"
+msgstr "CP"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.CRFT"
+msgstr "作業精度"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.CRT"
+msgstr "暴擊"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.DEF"
+msgstr "防禦力"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.DET"
+msgstr "信念"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.DEX"
+msgstr "靈巧"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.DH"
+msgstr "直擊"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.GATH"
+msgstr "獲得力"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.GCD"
+msgstr "GCD"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.GP"
+msgstr "GP"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.HP"
+msgstr "HP"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.INT"
+msgstr "智力"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.MND"
+msgstr "精神"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.PERC"
+msgstr "鑑別力"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.SKS"
+msgstr "技能速度"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.SPS"
+msgstr "詠唱速度"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.STR"
+msgstr "力量"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/etrogg.js:64"
+msgid "embed.etro.stat.VIT"
+msgstr "耐力"
+
+#, icu-message-format, lp-defaults:"{\"user.type\":\"link\",\"user.url\":\"https://www.frankerfacez.com/sirstendec/submissions\",\"user.content.type\":\"style\",\"user.content.weight\":\"semibold\",\"user.content.content\":\"SirStendec\"}"
+msgctxt "/lib/resolvers/ffz.js:83"
+msgid "embed.ffz.by-line"
+msgstr "作者：{user}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/ffz.js:81\n"
+"/lib/resolvers/ffz.js:98"
+msgid "embed.ffz.emote"
+msgstr "表情符號"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/ffz.js:123"
+msgid "embed.ffz.owner"
+msgstr "擁有者"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/ffz.js:102\n"
+"/lib/resolvers/ffz.js:91"
+msgid "embed.ffz.public"
+msgstr "公開"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/ffz.js:51"
+msgid "embed.ffz.status.-"
+msgstr "未知"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/ffz.js:45"
+msgid "embed.ffz.status.0"
+msgstr "等候審核"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/ffz.js:47"
+msgid "embed.ffz.status.1"
+msgstr "已核准"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/ffz.js:49"
+msgid "embed.ffz.status.2"
+msgstr "已拒絕"
+
+#, icu-message-format, lp-defaults:"{\"count\":1423}"
+msgctxt "/lib/resolvers/ffz.js:87"
+msgid "embed.ffz.user-line"
+msgstr "{count,plural,one {# 位用戶} other {{count,number} 位用戶}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/ffz.js:124"
+msgid "embed.ffz.users"
+msgstr "用戶"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:120"
+msgid "embed.horaro.current"
+msgstr "現正進行"
+
+#, icu-message-format, lp-defaults:"{\"when.type\":\"format\",\"when.format\":\"relative\",\"when.value\":\"2021-02-21T05:20:00.000Z\"}"
+msgctxt "/lib/resolvers/horaro.js:202"
+msgid "embed.horaro.ended"
+msgstr "已於 {when} 結束"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/horaro.js:206\n"
+"/lib/resolvers/horaro.js:98"
+msgid "embed.horaro.ends"
+msgstr "將於 {when} 結束"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:103"
+msgid "embed.horaro.event-ended"
+msgstr "活動已經結束"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:142"
+msgid "embed.horaro.last"
+msgstr "上一個"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:131"
+msgid "embed.horaro.next"
+msgstr "下一個"
+
+#, icu-message-format, lp-defaults:"{\"start.type\":\"format\",\"start.format\":\"datetime\",\"start.value\":\"2021-02-21T04:30:00.000Z\",\"end.type\":\"format\",\"end.format\":\"time\",\"end.value\":\"2021-02-21T05:20:00.000Z\"}"
+msgctxt "/lib/resolvers/horaro.js:217"
+msgid "embed.horaro.range"
+msgstr "{start} 至 {end}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:192"
+msgid "embed.horaro.starts"
+msgstr "將於 {when} 開始"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:80"
+msgid "embed.horaro.starts-in"
+msgstr "將於 {when} 開始"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:93"
+msgid "embed.horaro.sub-next"
+msgstr "即將進行（{when}）：{event}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/horaro.js:88"
+msgid "embed.horaro.sub-now"
+msgstr "現正進行：{event}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/imgur.js:158"
+msgid "embed.imgur.album"
+msgstr "Imgur 相簿"
+
+#, icu-message-format, lp-defaults:"{\"images\":28,\"views\":84647}"
+msgctxt "/lib/resolvers/imgur.js:242"
+msgid "embed.imgur.album-stats"
+msgstr ""
+"{images,plural,one{# 張圖片}other{# 張圖片}} • {views,plural,one{# 次瀏覽}"
+"other{{views,number} 次瀏覽}}"
+
+#, icu-message-format, lp-defaults:"{\"user.type\":\"link\",\"user.url\":\"https://imgur.com/user/CovertFlamingo\",\"user.content.type\":\"style\",\"user.content.weight\":\"semibold\",\"user.content.color\":\"alt-2\",\"user.content.content\":\"CovertFlamingo\"}"
+msgctxt ""
+"/lib/resolvers/imgur.js:150\n"
+"/lib/resolvers/imgur.js:279"
+msgid "embed.imgur.by"
+msgstr "作者：{user}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:189\n"
+"/lib/resolvers/imgur.js:296"
+msgid "embed.imgur.dimensions"
+msgstr "尺寸"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:206\n"
+"/lib/resolvers/imgur.js:302"
+msgid "embed.imgur.dislikes"
+msgstr "負評"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/imgur.js:157"
+msgid "embed.imgur.gallery"
+msgstr "Imgur 圖庫"
+
+#, icu-message-format, lp-defaults:"{\"posted\":\"2021-03-25T14:50:58.000Z\",\"points\":4969,\"likes\":5052,\"dislikes\":153}"
+msgctxt ""
+"/lib/resolvers/imgur.js:160\n"
+"/lib/resolvers/imgur.js:285"
+msgid "embed.imgur.gallery-extra"
+msgstr ""
+"{posted,datetime} • {points,plural,one{# 分}other{{points,number} 分}} • 👍 "
+"{likes,number}  • 👎 {dislikes,number}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:324\n"
+"/lib/resolvers/imgur.js:337"
+msgid "embed.imgur.image"
+msgstr "Imgur 圖片"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/imgur.js:182"
+msgid "embed.imgur.images"
+msgstr "圖片"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:201\n"
+"/lib/resolvers/imgur.js:301"
+msgid "embed.imgur.likes"
+msgstr "正評"
+
+#, icu-message-format, lp-defaults:"{\"count\":24}"
+msgctxt ""
+"/lib/resolvers/imgur.js:395\n"
+"/lib/resolvers/waifutcg.js:83"
+msgid "embed.imgur.more"
+msgstr "以及另外 {count,number} 個"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/imgur.js:102"
+msgid "embed.imgur.points"
+msgstr "{count, plural, one {# 分} other {# 分}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:196\n"
+"/lib/resolvers/imgur.js:300"
+msgid "embed.imgur.score"
+msgstr "分數"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:221\n"
+"/lib/resolvers/imgur.js:316\n"
+"/lib/resolvers/imgur.js:333"
+msgid "embed.imgur.untitled"
+msgstr "未命名"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/imgur.js:174\n"
+"/lib/resolvers/imgur.js:295"
+msgid "embed.imgur.views"
+msgstr "瀏覽次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/linktree.js:150"
+msgid "embed.linktree.links"
+msgstr "{count,plural,one{# 個連結}other{# 個連結}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:794"
+msgid "embed.mastodon.audio"
+msgstr "音訊檔案（{length,duration}）"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:973"
+msgid "embed.mastodon.bot"
+msgstr "機械人"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:691"
+msgid "embed.mastodon.cw"
+msgstr "內容警告："
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:735"
+msgid "embed.mastodon.favorites"
+msgstr "收藏"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:465"
+msgid "embed.mastodon.followers"
+msgstr "追蹤者"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:464"
+msgid "embed.mastodon.following"
+msgstr "正在追蹤"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:717"
+msgid "embed.mastodon.info-line"
+msgstr ""
+"{created,time} • {created,date} • {reblogs,plural,one {# 次轉發} other {# 次"
+"轉發}} • {favorites,plural,one {# 次收藏} other {# 次收藏}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:456"
+msgid "embed.mastodon.joined"
+msgstr "於 {when,date} 加入"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:855"
+msgid "embed.mastodon.poll-closed"
+msgstr "呢個投票已經結束。"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:837"
+msgid "embed.mastodon.poll-entry"
+msgstr "{pct,number,percent} {name}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:856"
+msgid "embed.mastodon.poll-running"
+msgstr "投票進行中。"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:858"
+msgid "embed.mastodon.poll-votes"
+msgstr ""
+"{count,plural,one {# 票} other {# 票}} • {voters,plural,one {# 位投票者} "
+"other {# 位投票者}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/mastodon.js:660\n"
+"/lib/resolvers/mastodon.js:713"
+msgid "embed.mastodon.posted"
+msgstr "發佈："
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:439"
+msgid "embed.mastodon.profile-line"
+msgstr ""
+"{posts,plural,one {# 篇貼文} other {# 篇貼文}} • {following,number} 個追蹤中 "
+"• {followers,number} 位追蹤者 • 於 {joined,date} 加入"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:734"
+msgid "embed.mastodon.reblogs"
+msgstr "轉發"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:713"
+msgid "embed.mastodon.replied"
+msgstr "回覆："
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:733"
+msgid "embed.mastodon.replies"
+msgstr "回覆"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/mastodon.js:463"
+msgid "embed.mastodon.statuses"
+msgstr "貼文"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:209"
+msgid "embed.mcio.acr"
+msgstr "平均過關率"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:227"
+msgid "embed.mcio.adif"
+msgstr "平均難度"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:187"
+msgid "embed.mcio.alikes"
+msgstr "平均讚好"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:199"
+msgid "embed.mcio.aplays"
+msgstr "平均遊玩次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:404"
+msgid "embed.mcio.boos"
+msgstr "負評"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:425"
+msgid "embed.mcio.clear-rate"
+msgstr "過關率"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:410"
+msgid "embed.mcio.info-boos"
+msgstr "👎 {boos, number}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/makercentral.js:163\n"
+"/lib/resolvers/makercentral.js:306"
+msgid "embed.mcio.info-levels"
+msgstr "{count, plural, one {# 個關卡} other {# 個關卡}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/makercentral.js:176\n"
+"/lib/resolvers/makercentral.js:393"
+msgid "embed.mcio.info-likes"
+msgstr "👍 {likes, number}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:298"
+msgid "embed.mcio.info-mpoints"
+msgstr "{count, plural, one {# 點工匠點數} other {# 點工匠點數}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/makercentral.js:143\n"
+"/lib/resolvers/makercentral.js:369"
+msgid "embed.mcio.info-owner"
+msgstr "作者：{author}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/makercentral.js:204\n"
+"/lib/resolvers/makercentral.js:420"
+msgid "embed.mcio.info-plays"
+msgstr "{count, plural, one {# 次遊玩} other {# 次遊玩}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:302"
+msgid "embed.mcio.info-ulikes"
+msgstr "{count, plural, one {# 個讚好} other {# 個讚好}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:153"
+msgid "embed.mcio.info-worlds"
+msgstr "{count, plural, one {# 個世界} other {# 個世界}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:168"
+msgid "embed.mcio.levels"
+msgstr "關卡"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:398"
+msgid "embed.mcio.likes"
+msgstr "讚好"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:415"
+msgid "embed.mcio.plays"
+msgstr "遊玩次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:378"
+msgid "embed.mcio.style"
+msgstr "風格"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:384"
+msgid "embed.mcio.theme"
+msgstr "主題"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:181"
+msgid "embed.mcio.tlikes"
+msgstr "總讚好數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:193"
+msgid "embed.mcio.tplays"
+msgstr "總遊玩次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:126"
+msgid "embed.mcio.world-name"
+msgstr "超級 {maker} 世界"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/makercentral.js:158"
+msgid "embed.mcio.worlds"
+msgstr "世界"
+
+#, icu-message-format
+msgctxt ""
+"/lib/metadata.js:391\n"
+"/lib/metadata.js:457\n"
+"/lib/metadata.js:491"
+msgid "embed.metadata.unknown-type"
+msgstr "未知類型"
+
+#, icu-message-format
+msgctxt "/lib/metadata.js:633"
+msgid "embed.metadata.untitled"
+msgstr "未命名 HTML 文件"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:133"
+msgid "embed.mm2.attempts"
+msgstr "挑戰次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:145"
+msgid "embed.mm2.clears"
+msgstr "過關次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:165"
+msgid "embed.mm2.fcs"
+msgstr "首次過關"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:138"
+msgid "embed.mm2.info-attempts"
+msgstr "{count, plural, one {# 次挑戰} other {# 次挑戰}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:150"
+msgid "embed.mm2.info-clears"
+msgstr "{count, plural, one {# 次過關} other {# 次過關}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:115"
+msgid "embed.mm2.info-levels"
+msgstr "{count, plural, one {# 個關卡} other {# 個關卡}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:126"
+msgid "embed.mm2.info-played"
+msgstr "{count,number} 個已遊玩關卡"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:110"
+msgid "embed.mm2.levels"
+msgstr "已上傳關卡"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:104"
+msgid "embed.mm2.mlikes"
+msgstr "工匠讚好數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:98"
+msgid "embed.mm2.mpoints"
+msgstr "工匠點數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:121"
+msgid "embed.mm2.played"
+msgstr "已遊玩"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:157"
+msgid "embed.mm2.wrs"
+msgstr "世界紀錄"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:102"
+msgid "embed.ocw.attempts"
+msgstr "挑戰次數"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:235\n"
+"/lib/resolvers/smm2viewer.js:277"
+msgid "embed.ocw.boos"
+msgstr "負評"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:262\n"
+"/lib/resolvers/smm2viewer.js:308"
+msgid "embed.ocw.clear-rate"
+msgstr "過關率"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:114\n"
+"/lib/resolvers/opencourseworld.js:256\n"
+"/lib/resolvers/smm2viewer.js:298"
+msgid "embed.ocw.clears"
+msgstr "過關次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:134"
+msgid "embed.ocw.fcs"
+msgstr "首次過關"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:107"
+msgid "embed.ocw.info-attempts"
+msgstr "{count, plural, one {# 次挑戰} other {# 次挑戰}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:241\n"
+"/lib/resolvers/smm2viewer.js:283"
+msgid "embed.ocw.info-boos"
+msgstr "👎 {boos, number}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:119"
+msgid "embed.ocw.info-clears"
+msgstr "{count, plural, one {# 次過關} other {# 次過關}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:208\n"
+"/lib/resolvers/smm2viewer.js:240"
+msgid "embed.ocw.info-likes"
+msgstr "👍 {likes, number}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:198\n"
+"/lib/resolvers/smm2viewer.js:230"
+msgid "embed.ocw.info-owner"
+msgstr "作者：{author}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:251\n"
+"/lib/resolvers/opencourseworld.js:95\n"
+"/lib/resolvers/smm2viewer.js:293"
+msgid "embed.ocw.info-plays"
+msgstr "{count, plural, one {# 次遊玩} other {# 次遊玩}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:229\n"
+"/lib/resolvers/smm2viewer.js:271"
+msgid "embed.ocw.likes"
+msgstr "讚好"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:80"
+msgid "embed.ocw.mlikes"
+msgstr "工匠讚好數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:74"
+msgid "embed.ocw.mpoints"
+msgstr "工匠點數"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:246\n"
+"/lib/resolvers/opencourseworld.js:90\n"
+"/lib/resolvers/smm2viewer.js:288"
+msgid "embed.ocw.plays"
+msgstr "遊玩次數"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:214\n"
+"/lib/resolvers/smm2viewer.js:246"
+msgid "embed.ocw.style"
+msgstr "風格"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/smm2viewer.js:264"
+msgid "embed.ocw.tags"
+msgstr "標籤"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:220\n"
+"/lib/resolvers/smm2viewer.js:252"
+msgid "embed.ocw.theme"
+msgstr "主題"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:272\n"
+"/lib/resolvers/smm2viewer.js:316"
+msgid "embed.ocw.wr"
+msgstr "世界紀錄"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/opencourseworld.js:273\n"
+"/lib/resolvers/smm2viewer.js:317"
+msgid "embed.ocw.wr-by"
+msgstr "{time, duration}（紀錄保持者：{holder}）"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/opencourseworld.js:126"
+msgid "embed.ocw.wrs"
+msgstr "世界紀錄"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/pastebin.js:72"
+msgid "embed.pastebin.by"
+msgstr "{title}（作者：{user}）"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/pastebin.js:77"
+msgid "embed.pastebin.sub"
+msgstr "{format} • {size} • {views, plural, one {# 次瀏覽} other {# 次瀏覽}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:168"
+msgid "embed.src.igt"
+msgstr "IGT"
+
+#, icu-message-format, lp-defaults:"{\"when.type\":\"format\",\"when.format\":\"date\",\"when.value\":\"2014-11-13T13:08:31Z\"}"
+msgctxt "/lib/resolvers/speedrun.js:246"
+msgid "embed.src.joined"
+msgstr "於 {when} 加入"
+
+#, icu-message-format, lp-defaults:"{\"count\":32}"
+msgctxt "/lib/resolvers/speedrun.js:237"
+msgid "embed.src.more"
+msgstr "（以及其他 {count} 個）"
+
+#, icu-message-format, lp-defaults:"{\"user\":\"Milk\"}"
+msgctxt "/lib/resolvers/speedrun.js:255"
+msgid "embed.src.pbs"
+msgstr "{user} 嘅個人最佳紀錄"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:251"
+msgid "embed.src.pbs-level"
+msgstr "{user} 嘅最佳單關紀錄"
+
+#, icu-message-format, lp-defaults:"{\"place\":47}"
+msgctxt "/lib/resolvers/speedrun.js:149"
+msgid "embed.src.place"
+msgstr ""
+"{place,selectordinal,one {第 # 名} two {第 # 名} few {第 # 名} other {第 # "
+"名}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:169"
+msgid "embed.src.rt"
+msgstr "RT"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:260"
+msgid "embed.src.sub-level"
+msgstr ""
+"{runs,plural,one {# 次紀錄} other {# 次紀錄}} • {games,plural,one {# 款遊戲} "
+"other {# 款遊戲}} • {cats,plural,one {# 個分類} other {# 個分類}} • "
+"{levels,plural,one {# 個關卡} other {# 個關卡}}"
+
+#, icu-message-format, lp-defaults:"{\"wrs\":2,\"runs\":37,\"games\":25,\"cats\":37}"
+msgctxt "/lib/resolvers/speedrun.js:270"
+msgid "embed.src.subtitle"
+msgstr ""
+"{wrs,plural,one {# 項世界紀錄} other {# 項世界紀錄}} • {runs,plural,one {# 次"
+"紀錄} other {# 次紀錄}} • {games,plural,one {# 款遊戲} other {# 款遊戲}} • "
+"{cats,plural,one {# 個分類} other {# 個分類}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:331"
+msgid "embed.src.t-cat"
+msgstr "分類"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:319"
+msgid "embed.src.t-game"
+msgstr "遊戲"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:333"
+msgid "embed.src.t-level"
+msgstr "關卡"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:316"
+msgid "embed.src.t-place"
+msgstr "排名"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:337"
+msgid "embed.src.t-submitted"
+msgstr "提交時間"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/speedrun.js:322"
+msgid "embed.src.t-time"
+msgstr "時間"
+
+#, icu-message-format, lp-defaults:"{\"players.0.type\":\"link\",\"players.0.url\":\"https://www.speedrun.com/user/LoveBot\",\"players.0.content\":\"LoveBot\"}"
+msgctxt "/lib/resolvers/speedrun.js:215"
+msgid "embed.src.with"
+msgstr "連同 {players}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:470"
+msgid "embed.steam.f-posted"
+msgstr "發佈日期"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:475"
+msgid "embed.steam.f-updated"
+msgstr "更新日期"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:463"
+msgid "embed.steam.favs"
+msgstr "收藏"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:246"
+msgid "embed.steam.genre"
+msgstr "類型"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:439"
+msgid "embed.steam.items"
+msgstr "合集項目"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:236"
+msgid "embed.steam.metacritic"
+msgstr "Metacritic 評分"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:411"
+msgid "embed.steam.posted"
+msgstr "發佈於 {when}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:235"
+msgid "embed.steam.price"
+msgstr "價格"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:252"
+msgid "embed.steam.review-breakdown"
+msgstr ""
+"{count, plural, one {# 篇評論} other {# 篇評論}}中有 {positive, number, "
+"percent} 好評"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:434"
+msgid "embed.steam.score"
+msgstr "評分"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:444"
+msgid "embed.steam.size"
+msgstr "檔案大小"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:456"
+msgid "embed.steam.subs"
+msgstr "訂閱者"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:292"
+msgid "embed.steam.t-art"
+msgstr "藝術作品"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:302"
+msgid "embed.steam.t-binding"
+msgstr "控制器配置"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:290"
+msgid "embed.steam.t-collection"
+msgstr "合集"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:298"
+msgid "embed.steam.t-guide"
+msgstr "指南"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:300"
+msgid "embed.steam.t-merch"
+msgstr "周邊商品"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:296"
+msgid "embed.steam.t-screenshot"
+msgstr "螢幕擷圖"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:294"
+msgid "embed.steam.t-video"
+msgstr "影片"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:427"
+msgid "embed.steam.tags"
+msgstr "標籤"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:408"
+msgid "embed.steam.updated"
+msgstr "更新於 {when}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:249"
+msgid "embed.steam.user-reviews"
+msgstr "玩家評論"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:449"
+msgid "embed.steam.views"
+msgstr "瀏覽次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/steam.js:309"
+msgid "embed.steam.workshop"
+msgstr "工作坊"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:237"
+msgid "embed.twitter.following"
+msgstr "正在追蹤"
+
+#, icu-message-format, lp-defaults:"{\"created\":\"2021-06-30T19:38:53.000Z\",\"retweets\":12,\"likes\":150}"
+msgctxt "/lib/resolvers/fxtwitter.js:146"
+msgid "embed.twitter.info-line"
+msgstr ""
+"{created,time} • {created,date} • {retweets,plural,one {# 次轉推} other {# 次"
+"轉推}} • {likes,plural,one {# 個讚好} other {# 個讚好}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/fxtwitter.js:164\n"
+"/lib/resolvers/fxtwitter.js:239"
+msgid "embed.twitter.likes"
+msgstr "讚好"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:500"
+msgid "embed.twitter.poll-closed"
+msgstr "呢個投票已經結束。"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:501"
+msgid "embed.twitter.poll-running"
+msgstr "投票進行中。"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:503"
+msgid "embed.twitter.poll-votes"
+msgstr "{count,plural,one {# 票} other {# 票}}"
+
+#, icu-message-format, lp-defaults:"{\"tweets\":1125,\"following\":2,\"followers\":11844,\"joined\":\"2014-07-12T06:00:54.000Z\"}"
+msgctxt "/lib/resolvers/fxtwitter.js:210"
+msgid "embed.twitter.profile-line"
+msgstr ""
+"{tweets,plural,one {# 則推文} other {# 則推文}} • {following,number} 個追蹤"
+"中 • {followers,number} 位追蹤者 • 於 {joined,date} 加入"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:143"
+msgid "embed.twitter.replied"
+msgstr "回覆：{tweet}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:163"
+msgid "embed.twitter.replies"
+msgstr "回覆"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:261"
+msgid "embed.twitter.reply-and-others"
+msgstr "回覆 {name}、{second} 同另外 {count} 人"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:278"
+msgid "embed.twitter.reply-list"
+msgstr "回覆 {names}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:162"
+msgid "embed.twitter.retweets"
+msgstr "轉推"
+
+#, icu-message-format, lp-defaults:"{\"tweet\":\"This is some kind of tweet text.\"}"
+msgctxt "/lib/resolvers/fxtwitter.js:143"
+msgid "embed.twitter.tweeted"
+msgstr "發佈推文：{tweet}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:238"
+msgid "embed.twitter.tweets"
+msgstr "推文"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/fxtwitter.js:165"
+msgid "embed.twitter.views"
+msgstr "瀏覽次數"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/youtube.js:377"
+msgid "embed.youtube.info-1a"
+msgstr "{channel} • 👍 {likes,number} • "
+
+#, icu-message-format
+msgctxt "/lib/resolvers/youtube.js:442"
+msgid "embed.youtube.info-views"
+msgstr "{views,plural,one {# 次觀看} other {{views,number} 次觀看}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/youtube.js:311"
+msgid "embed.youtube.subs"
+msgstr "{count, plural, one {# 位訂閱者} other {# 位訂閱者}}"
+
+#, icu-message-format
+msgctxt "/lib/resolvers/youtube.js:313"
+msgid "embed.youtube.videos"
+msgstr "{count, plural, one {# 部影片} other {# 部影片}}"
+
+#, icu-message-format
+msgctxt ""
+"/lib/resolvers/fxtwitter.js:125\n"
+"/lib/resolvers/fxtwitter.js:192"
+msgid "nitter"
+msgstr "使用 Nitter 查看"
