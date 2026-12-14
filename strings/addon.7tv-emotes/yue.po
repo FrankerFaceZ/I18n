@@ -1,21 +1,21 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-12-15 20:32+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue <https://weblate.frankerfacez.com/projects/frankerfacez/"
-"addon-7tv-emotes/yue/>\n"
+"PO-Revision-Date: 2026-12-14 15:01+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addon7tv-emotes/yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/modules/main_menu/index.js:674
 #: /src/modules/main_menu/components/menu-tree.vue:1
 #: /src/modules/main_menu/components/menu-page.vue:1
 #, icu-message-format
 msgid "setting.add_ons.7tv_emotes"
-msgstr "7TV表情符號"
+msgstr "7TV 表情符號"
 
 #: /src/modules/main_menu/index.js:674
 #: /src/modules/main_menu/components/menu-container.vue:1
@@ -51,7 +51,7 @@ msgstr "動態頭像"
 #: /src/modules/main_menu/components/setting-check-box.vue:1
 #, icu-message-format, md-text
 msgid "setting.entry.addon.seventv_emotes.animated_avatars.description"
-msgstr "顯示 7TV 動態頭像。[(7TV 訂閱福利)](https://7tv.app/subscribe)"
+msgstr "為有設定嘅用戶顯示 7TV 動態頭像。[(7TV 訂閱福利)](https://7tv.app/store)"
 
 #: /src/modules/main_menu/index.js:635
 #: /src/modules/main_menu/components/setting-check-box.vue:1
@@ -63,7 +63,11 @@ msgstr "徽章"
 #: /src/modules/main_menu/components/setting-check-box.vue:1
 #, icu-message-format, md-text
 msgid "setting.entry.addon.seventv_emotes.badges.description"
-msgstr "顯示 7TV 用戶徽章。(喺 [聊天 >> 徽章 > 可見性 >附加組件](~chat.badges) 入面設定每個徽章嘅可見性)"
+msgstr ""
+"顯示 7TV 用戶徽章。\n"
+"\n"
+"(可以喺 [聊天 >> 徽章 > 可見性 > 附加組件](~chat.badges.tabs.visibility) 入面"
+"設定每個徽章嘅可見性)"
 
 #: /src/modules/main_menu/index.js:635
 #: /src/modules/main_menu/components/setting-check-box.vue:1
@@ -87,7 +91,7 @@ msgstr "啟用表情符號更新"
 #: /src/modules/main_menu/components/setting-check-box.vue:1
 #, icu-message-format, md-text
 msgid "setting.entry.addon.seventv_emotes.emote_updates.description"
-msgstr "喺當前頻道中添加或移除 7TV表情符號時啟用實時更新。"
+msgstr "喺當前頻道新增或移除 7TV 表情符號時啟用實時更新。"
 
 #: /src/modules/main_menu/index.js:635
 #: /src/modules/main_menu/components/setting-check-box.vue:1
@@ -111,7 +115,7 @@ msgstr "顯示未列出嘅表情符號"
 #: /src/modules/main_menu/components/setting-check-box.vue:1
 #, icu-message-format, md-text
 msgid "setting.entry.addon.seventv_emotes.unlisted_emotes.description"
-msgstr "顯示被 7TV 管理員視為未批准友好嘅表情符號。"
+msgstr "顯示尚未獲批，或被 7TV 管理員判定為不符合服務條款 (TOS) 嘅表情符號。"
 
 #: /src/modules/main_menu/index.js:635
 #: /src/modules/main_menu/components/setting-check-box.vue:1
@@ -123,4 +127,56 @@ msgstr "顯示更新訊息"
 #: /src/modules/main_menu/components/setting-check-box.vue:1
 #, icu-message-format, md-text
 msgid "setting.entry.addon.seventv_emotes.update_messages.description"
-msgstr "當喺此頻道中更新表情符號時晌聊天中顯示訊息。"
+msgstr "當前頻道更新表情符號時，喺聊天室顯示訊息。"
+
+#: /src/7tv-emotes/modules/emotes.js:33
+#, icu-message-format
+msgid "setting.entry.addon.seventv_emotes.emote_format"
+msgstr "表情符號格式"
+
+#: /src/7tv-emotes/modules/emotes.js:33
+#, icu-message-format, md-text
+msgid "setting.entry.addon.seventv_emotes.emote_format.description"
+msgstr "要使用嘅表情符號檔案格式。"
+
+#: /src/7tv-emotes/modules/emotes.js:42
+#, icu-message-format
+msgid "setting.entry.addon.seventv_emotes.emote_format.values.AVIF"
+msgstr "Avif"
+
+#: /src/7tv-emotes/modules/emotes.js:41
+#, icu-message-format
+msgid "setting.entry.addon.seventv_emotes.emote_format.values.WEBP"
+msgstr "Webp"
+
+#: /src/7tv-emotes/modules/nametag-paints.js:11
+#, icu-message-format
+msgid "setting.entry.addon.seventv_emotes.nametag_paints"
+msgstr "名牌塗裝"
+
+#: /src/7tv-emotes/modules/nametag-paints.js:21
+#, icu-message-format
+msgid "setting.entry.addon.seventv_emotes.nametag_paints_drop_shadows"
+msgstr "名牌塗裝陰影"
+
+#: /src/7tv-emotes/modules/nametag-paints.js:21
+#, icu-message-format, md-text
+msgid "setting.entry.addon.seventv_emotes.nametag_paints_drop_shadows.description"
+msgstr "係咪為名牌塗裝顯示陰影 **(注意：畫面上太多陰影可能會導致效能下降)**"
+
+#: /src/7tv-emotes/modules/nametag-paints.js:11
+#, icu-message-format, md-text
+msgid "setting.entry.addon.seventv_emotes.nametag_paints.description"
+msgstr ""
+"為有設定嘅用戶顯示 7TV 用戶名漸變色同圖片。[(7TV 訂閱福利)](https://7tv.app/"
+"store)"
+
+#: /src/7tv-emotes/modules/personal-emotes.js:13
+#, icu-message-format
+msgid "setting.entry.addon.seventv_emotes.personal_emotes"
+msgstr "個人表情符號"
+
+#: /src/7tv-emotes/modules/personal-emotes.js:13
+#, icu-message-format, md-text
+msgid "setting.entry.addon.seventv_emotes.personal_emotes.description"
+msgstr "啟用來自 7TV 嘅個人表情符號。"
