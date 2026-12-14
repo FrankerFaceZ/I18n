@@ -1,31 +1,31 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-12-15 20:32+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue "
-"<https://weblate.frankerfacez.com/projects/frankerfacez/addon-inline-tab-"
-"completion/yue/>\n"
+"PO-Revision-Date: 2026-12-14 13:33+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addoninline-tab-completion/"
+"yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/utilities/object.js:465
 #: /src/inline-tab-completion/index.jsx:215
 #, icu-message-format, lp-defaults:"{\"pos\":5,\"total\":40}"
 msgid "addon.inlinetab.item"
-msgstr "{pos,number} 於 {total,number}"
+msgstr "第 {pos,number} 項，共 {total,number} 項"
 
 #: /src/inline-tab-completion/index.jsx:181
 #, icu-message-format
 msgid "addon.inlinetab.type.command"
-msgstr "命令"
+msgstr "指令"
 
 #: /src/inline-tab-completion/index.jsx:172
 #, icu-message-format
 msgid "addon.inlinetab.type.emoji"
-msgstr "表情符號"
+msgstr "Emoji"
 
 #: /src/inline-tab-completion/index.jsx:176
 #, icu-message-format
@@ -39,14 +39,14 @@ msgstr "提及"
 
 #, icu-message-format
 msgid "setting.entry.addon.inlinetab.tip-count"
-msgstr "喺製表符完成貼士標籤中顯示多個條目。"
+msgstr "喺 Tab 自動完成提示框入面顯示多個項目。"
 
 #: /src/modules/main_menu/components/menu-tree.vue:82
 #: /src/modules/main_menu/components/menu-page.vue:12
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.inline_tab"
-msgstr "內聯標籤"
+msgstr "行內 Tab"
 
 #: /src/modules/main_menu/components/menu-container.vue:14
 #, icu-message-format
@@ -65,8 +65,8 @@ msgstr "內容"
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.inline_tab.content.description"
 msgstr ""
-"請注意，內置嘅 Twitch "
-"製表符完成功能將用于內聯製表符完成中未包含嘅内容。"
+"請注意，未包含喺行內 Tab 自動完成入面嘅內容，將會使用 Twitch 內置嘅 Tab 自動"
+"完成功能。"
 
 #: /src/modules/main_menu/components/menu-container.vue:14
 #, icu-message-format
@@ -78,22 +78,27 @@ msgstr "一般"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.inlinetab.mention_prefix"
-msgstr "前綴始終帶有 `@` 符號。"
+msgstr "提及用戶時，前面一律加上 `@` 符號。"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:34
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.inlinetab.no_commands"
-msgstr "唔好喺內聯制表符完成中包含命令。"
+msgstr "唔喺行內 Tab 自動完成入面包含指令。"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:34
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.inlinetab.no_mentions"
-msgstr "唔好喺內聯制表符完成中包括用戶。"
+msgstr "唔喺行內 Tab 自動完成入面包含用戶。"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:34
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.inlinetab.tips"
-msgstr "使用製表符完成時顯示貼士標籤。"
+msgstr "使用 Tab 自動完成時顯示提示框。"
+
+#: /src/inline-tab-completion/index.jsx:249
+#, icu-message-format
+msgid "addon.inlinetab.type.command-source"
+msgstr "指令 - {source}"
