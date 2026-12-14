@@ -1,2 +1,140 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-14 19:35+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addoncards/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/cards/tabs/badges.vue:164
+#, icu-message-format
+msgid "addon.card.badge.subscriber.title"
+msgstr "{channel} 嘅 {title} 徽章"
+
+#: /src/cards/index.js:141
+#, icu-message-format
+msgid "addon.cards.actions.follow.tooltip"
+msgstr "追隨 {user.login}"
+
+#: /src/cards/index.js:188
+#, icu-message-format
+msgid "addon.cards.actions.report.tooltip"
+msgstr "檢舉 {user.login}..."
+
+#: /src/cards/index.js:167
+#, icu-message-format
+msgid "addon.cards.actions.unfollow.tooltip"
+msgstr "取消追隨 {user.login}"
+
+#: /src/cards/components/card.vue:50
+#, icu-message-format
+msgid "addon.cards.age"
+msgstr "{created,humantime}"
+
+#: /src/cards/components/card.vue:47
+#, icu-message-format
+msgid "addon.cards.age-tip"
+msgstr "帳戶建立時間：{created,datetime}"
+
+#: /src/cards/tabs/badges.vue:13
+#, icu-message-format
+msgid "addon.cards.back"
+msgstr "返回"
+
+#: /src/cards/components/button-appearance.vue:30
+#, icu-message-format
+msgid "addon.cards.button-color"
+msgstr "按鈕顏色"
+
+#: /src/cards/components/card.vue:77
+#: /src/cards/components/card.vue:78
+#, icu-message-format
+msgid "addon.cards.close"
+msgstr "關閉"
+
+#: /src/cards/components/error-tab.vue:8
+#, icu-message-format
+msgid "addon.cards.error"
+msgstr "載入呢位用戶嘅資料時發生錯誤。"
+
+#: /src/cards/components/card.vue:63
+#, icu-message-format
+msgid "addon.cards.follow"
+msgstr "{followed,humantime}"
+
+#: /src/cards/components/card.vue:60
+#, icu-message-format
+msgid "addon.cards.follow-tip"
+msgstr "追隨時間：{followed,datetime}"
+
+#: /src/cards/components/button-appearance.vue:25
+#, icu-message-format
+msgid "addon.cards.is-button"
+msgstr "以帶背景嘅按鈕顯示。"
+
+#: /src/cards/components/button-appearance.vue:12
+#, icu-message-format
+msgid "addon.cards.is-menu"
+msgstr "喺子選單中顯示。"
+
+#: /src/cards/components/card.vue:71
+#, icu-message-format
+msgid "addon.cards.months"
+msgstr "{months, plural, other {# 個月}}"
+
+#: /src/cards/components/card.vue:67
+#, icu-message-format
+msgid "addon.cards.months-tip"
+msgstr "已訂閱 {months, plural, other {# 個月}}"
+
+#: /src/cards/tabs/actions.vue:17
+#: /src/cards/tabs/actions.vue:18
+#, icu-message-format
+msgid "addon.cards.more"
+msgstr "更多"
+
+#: /src/cards/components/card.vue:88
+#: /src/cards/components/card.vue:89
+#, icu-message-format
+msgid "addon.cards.pin"
+msgstr "釘選"
+
+#: /src/cards/components/card.vue:67
+#, icu-message-format
+msgid "addon.cards.previous-months-tip"
+msgstr "之前訂閱過 {months, plural, other {# 個月}}"
+
+#: /src/cards/index.js:34
+#, icu-message-format
+msgid "setting.add_ons.cards"
+msgstr "資料卡"
+
+#: /src/cards/index.js:34
+#, icu-message-format
+msgid "setting.add_ons.cards.tabs"
+msgstr "分頁"
+
+#: /src/cards/index.js:34
+#, icu-message-format
+msgid "setting.add_ons.cards.tabs.actions"
+msgstr "操作"
+
+#: /src/cards/index.js:34
+#, icu-message-format, md-text
+msgid "setting.add_ons.cards.tabs.actions.description"
+msgstr "你可以喺呢度設定觀眾資料卡上可用嘅操作。"
+
+#: /src/cards/components/card.vue:53
+#, icu-message-format
+msgid "viewer-card.followers"
+msgstr "追隨者"
+
+#: /src/cards/components/card.vue:56
+#, icu-message-format
+msgid "viewer-card.followers.number"
+msgstr "{followers,number}"
