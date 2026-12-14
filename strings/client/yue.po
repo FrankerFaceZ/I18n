@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-14 13:15+0000\n"
+"PO-Revision-Date: 2026-12-14 13:33+0000\n"
 "Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
 "Language-Team: Cantonese (Traditional Han script) <https://"
 "weblate.frankerfacez.com/projects/frankerfacez/client/yue_Hant/>\n"
@@ -13,87 +13,87 @@ msgstr ""
 #: /src/modules/main_menu/components/async-text.vue:52
 #, icu-message-format
 msgid "async-text.upload"
-msgstr "дёҠеӮі"
+msgstr "上傳"
 
 #: /src/std-components/autocomplete.vue:182
 #, icu-message-format
 msgid "autocomplete.empty"
-msgstr "еҶҮзөҗжһңгҖӮ"
+msgstr "冇結果。"
 
 #: /src/modules/chat/badges.jsx:292
 #, icu-message-format, lp-defaults:"{\"title\":\"Founder\",\"count\":\"18\"}"
 msgid "badges.founder.months"
 msgstr ""
 "{title}\n"
-"(е·ІиЁӮй–ұ {count, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}})"
+"（已訂閱 {count, plural, one {# 個月} other {# 個月}}）"
 
 #: /src/modules/chat/badges.jsx:287:15
 #, icu-message-format, lp-defaults:"{\"title\":\"Subscriber\",\"count\":\"1\"}"
 msgid "badges.subscriber.months"
 msgstr ""
 "{title}\n"
-"({count, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}})"
+"（{count, plural, one {# 個月} other {# 個月}}）"
 
 #: /src/modules/chat/badges.jsx:366
 #, icu-message-format, lp-defaults:"{\"title\":\"2-Year Subscriber\",\"tier\":3,\"months\":\"55\"}"
 msgid "badges.subscriber.tier-months"
 msgstr ""
 "{title}\n"
-"(еұӨзҙҡ {tier}пјҢ{months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}})"
+"（層級 {tier}，{months, plural, one {# 個月} other {# 個月}}）"
 
 #: /src/modules/chat/rich_providers.js:53:14
 #, icu-message-format
 msgid "card.empty"
-msgstr "еҶҮеӮіеӣһж•ёж“ҡгҖӮ"
+msgstr "冇傳回任何數據。"
 
 #: /src/modules/chat/rich_providers.js:44:13
 #, icu-message-format
 msgid "card.error"
-msgstr "зҷјз”ҹйҢҜиӘӨгҖӮ"
+msgstr "發生錯誤。"
 
 #: /src/sites/twitch-twilight/modules/chat/rich_content.jsx:101:14
 #, icu-message-format
 msgid "card.loading"
-msgstr "ијүе…Ҙдёӯ..."
+msgstr "載入中..."
 
 #: /src/modules/chat/rich_providers.js:119
 #: /src/modules/chat/rich_providers.js:123
 #, icu-message-format, lp-defaults:"{\"views\":33736583,\"followers\":167372}"
 msgid "cards.user.stats"
-msgstr "觀看次數: {views,number} • 追隨者: {followers,number}"
+msgstr "觀看次數：{views,number} • 追隨者：{followers,number}"
 
 #, icu-message-format
 msgid "channel.links.clips"
-msgstr "еүӘијҜ"
+msgstr "剪輯"
 
 #, icu-message-format
 msgid "channel.links.schedule"
-msgstr "жҷӮй–“иЎЁ"
+msgstr "時間表"
 
 #, icu-message-format
 msgid "channel.links.videos"
-msgstr "еҪұзүҮ"
+msgstr "影片"
 
 #: /src/modules/main_menu/components/action-editor.vue:514
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"ban\",\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-block\",\"appearance.color\":\"#D62929\",\"appearance.tooltip\":\"\",\"display.mod\":true,\"display.mod_icons\":true,\"display.deleted\":false}"
 msgid "chat.actions.ban"
-msgstr "зҰҒжӯўз”ЁжҲ¶"
+msgstr "封鎖用戶"
 
 #: /src/modules/chat/actions/types.jsx:154:9
 #, icu-message-format
 msgid "chat.actions.ban-reason"
-msgstr "зҰҒжӯў {user.login} еҺҹеӣ пјҡ"
+msgstr "封鎖 {user.login}，原因："
 
 #: /src/modules/chat/actions/types.jsx:158:9
 #, icu-message-format
 msgid "chat.actions.ban.tooltip"
-msgstr "зҰҒжӯў {user.login}"
+msgstr "封鎖 {user.login}"
 
 #: /src/modules/chat/actions/types.jsx:80:4
 #, icu-message-format, lp-defaults:"{\"action\":\"chat\",\"appearance.type\":\"text\",\"appearance.text\":\"Test\",\"options.command\":\"@{{user.login}} HeyGuys\",\"options.paste\":false,\"display.deleted\":true}"
 msgid "chat.actions.chat"
-msgstr "иҒҠеӨ©е®ӨжҢҮд»Ө"
+msgstr "聊天室指令"
 
 #: /src/modules/main_menu/components/action-editor.vue:545
 #, icu-message-format, lp-defaults:"{\"action\":\"chat\",\"appearance.type\":\"text\",\"appearance.text\":\"Test\",\"options.command\":\"@{{user.login}} HeyGuys\",\"options.paste\":false,\"display.deleted\":true}"
@@ -103,578 +103,578 @@ msgstr "{options.command}"
 #: /src/modules/chat/actions/types.jsx:121:9
 #, icu-message-format
 msgid "chat.actions.delete.tooltip"
-msgstr "еҲӘйҷӨ {user.login} еҳ…иҒҠеӨ©иЁҠжҒҜ"
+msgstr "刪除 {user.login} 嘅聊天訊息"
 
 #: /src/modules/chat/actions/types.jsx:21
 #, icu-message-format
 msgid "chat.actions.edit_overrides"
-msgstr "жӣҙж”№еҗҚзЁұеҗҢйЎҸиүІ"
+msgstr "更改名稱同顏色"
 
 #: /src/modules/main_menu/components/action-editor.vue:579
 #, icu-message-format
 msgid "chat.actions.edit_overrides.desc"
-msgstr ""
-"е…ҒиЁұдҪ е–әиҒҠеӨ©е®ӨиҮӘиЁӮз”ЁжҲ¶еҗҚзЁұеҗҢйЎҸиүІеҳ…жң¬ж©ҹиҰҶи“ӢиЁӯе®ҡгҖӮ"
+msgstr "允許你喺聊天室自訂用戶名稱同顏色嘅本機覆蓋設定。"
 
 #: /src/modules/main_menu/components/action-editor.vue:514
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"msg_delete\",\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-trash\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.msg_delete"
-msgstr "еҲӘйҷӨиЁҠжҒҜ"
+msgstr "刪除訊息"
 
 #: /src/modules/chat/actions/types.jsx:31:4
 #, icu-message-format, lp-defaults:"{\"action\":\"open_url\",\"title\":\"Open URL\",\"title_i18n\":\"chat.actions.open_url\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-link-ext\"}"
 msgid "chat.actions.open_url"
-msgstr "й–Ӣе•ҹз¶ІеқҖ"
+msgstr "開啟網址"
 
 #: /src/modules/chat/actions/types.jsx:24
 #, icu-message-format
 msgid "chat.actions.reply"
-msgstr "еӣһиҰҶиЁҠжҒҜ"
+msgstr "回覆訊息"
 
 #: /src/modules/main_menu/components/action-editor.vue:595
 #, icu-message-format
 msgid "chat.actions.reply.desc"
-msgstr "з•ҖдҪ зӣҙжҺҘеӣһиҰҶе…¶д»–з”ЁжҲ¶еҳ…иЁҠжҒҜгҖӮ"
+msgstr "俾你直接回覆其他用戶嘅訊息。"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:559
 #, icu-message-format
 msgid "chat.actions.reply.thread"
-msgstr "й–Ӣе•ҹиЁҺи«–дёІ"
+msgstr "開啟討論串"
 
 #: /src/modules/chat/actions/index.jsx:326:17
 #, icu-message-format
 msgid "chat.actions.select-reason"
-msgstr "и«Ӣеҫһд»ҘдёӢеҲ—иЎЁжҸҖдёҖеҖӢеҺҹеӣ пјҡ"
+msgstr "請從以下列表揀一個原因："
 
 #: /src/modules/main_menu/components/action-editor.vue:514
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"timeout\",\"title\":\"Timeout User\",\"title_i18n\":\"chat.actions.timeout\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-clock\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.timeout"
-msgstr "жҡ«зҰҒз”ЁжҲ¶"
+msgstr "禁言用戶"
 
 #: /src/modules/chat/actions/types.jsx:197:9
 #, icu-message-format
 msgid "chat.actions.timeout-reason"
-msgstr ""
-"жҡ«зҰҒ {user.login} {duration, plural, one {# з§’} other {# з§’}}пјҢеҺҹеӣ пјҡ"
+msgstr "禁言 {user.login} {duration, plural, one {# 秒} other {# 秒}}，原因："
 
 #: /src/modules/main_menu/components/action-editor.vue:545
 #, icu-message-format, lp-defaults:"{\"action\":\"timeout\",\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-clock\",\"display.mod\":true,\"display.mod_icons\":true,\"options.duration\":600}"
 msgid "chat.actions.timeout.desc"
-msgstr "{options.duration, plural, one {# з§’} other {# з§’}}"
+msgstr "{options.duration, plural, one {# 秒} other {# 秒}}"
 
 #: /src/modules/chat/actions/types.jsx:207:9
 #, icu-message-format, lp-defaults:"{\"user.login\":\"quoteconut\",\"duration\":600}"
 msgid "chat.actions.timeout.tooltip"
-msgstr "жҡ«зҰҒ {user.login} {duration, plural, one {# з§’} other {# з§’}}"
+msgstr "禁言 {user.login} {duration, plural, one {# 秒} other {# 秒}}"
 
 #: /src/modules/chat/actions/types.jsx:245:9
 #: /src/modules/main_menu/components/action-editor.vue:514
 #, icu-message-format, lp-defaults:"{\"action\":\"unban\",\"title\":\"Unban User\",\"title_i18n\":\"chat.actions.unban\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-ok\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.unban"
-msgstr "и§ЈйҷӨзҰҒжӯўз”ЁжҲ¶"
+msgstr "解除封鎖用戶"
 
 #: /src/modules/chat/actions/types.jsx:245
 #, icu-message-format, lp-defaults:"{\"user.login\":\"sirstendec\"}"
 msgid "chat.actions.unban.tooltip"
-msgstr "и§ЈйҷӨзҰҒжӯў {user.login}"
+msgstr "解除封鎖 {user.login}"
 
 #: /src/modules/chat/actions/index.jsx:216:11
 #, icu-message-format
 msgid "chat.actions.unknown"
-msgstr "жңӘзҹҘеӢ•дҪңйЎһеһӢ"
+msgstr "未知動作類型"
 
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"untimeout\",\"title\":\"Untimeout User\",\"title_i18n\":\"chat.actions.untimeout\",\"value.v\":null,\"appearance.type\":\"icon\",\"appearance.icon\":\"ffz-i-ok\",\"display.mod\":true,\"display.mod_icons\":true}"
 msgid "chat.actions.untimeout"
-msgstr "и§ЈйҷӨжҡ«зҰҒз”ЁжҲ¶"
+msgstr "解除禁言用戶"
 
 #: /src/modules/chat/actions/types.jsx:272:9
 #, icu-message-format
 msgid "chat.actions.untimeout.tooltip"
-msgstr "и§ЈйҷӨжҡ«зҰҒ {user.login}"
+msgstr "解除禁言 {user.login}"
 
 #: /src/modules/main_menu/components/chat-actions.vue:434
 #, icu-message-format, lp-defaults:"{\"action\":\"whisper\",\"title\":\"Whisper User\",\"title_i18n\":\"chat.actions.whisper\",\"value.v\":null,\"appearance.type\":\"text\",\"appearance.text\":\"W\"}"
 msgid "chat.actions.whisper"
-msgstr "жӮ„жӮ„и©ұз”ЁжҲ¶"
+msgstr "悄悄話用戶"
 
 #: /src/modules/chat/actions/types.jsx:298:9
 #, icu-message-format
 msgid "chat.actions.whisper.tooltip"
-msgstr "жӮ„жӮ„и©ұ {user.login}"
+msgstr "悄悄話 {user.login}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:855
 #, icu-message-format, lp-defaults:"{\"count\":100}"
 msgid "chat.bits-message"
-msgstr "жӯЎе‘је’— {count, plural, one {# еҖӢе°ҸеҘҮй»һ} other {# еҖӢе°ҸеҘҮй»һ}}"
+msgstr "歡呼咗 {count, plural, one {# 個小奇點} other {# 個小奇點}}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:311:9
 #, icu-message-format
 msgid "chat.deleted-messages"
 msgstr ""
 "{count,plural,\n"
-"one {жңүдёҖжўқиЁҠжҒҜе·Іиў«з®ЎзҗҶе“ЎеҲӘйҷӨгҖӮ}\n"
-"other {жңү # жўқиЁҠжҒҜе·Іиў«з®ЎзҗҶе“ЎеҲӘйҷӨгҖӮ}\n"
+"one {有一條訊息已被管理員刪除。}\n"
+"other {有 # 條訊息已被管理員刪除。}\n"
 "}"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:291
 #, icu-message-format, lp-defaults:"{\"website\":\"FrankerFaceZ website\"}"
 msgid "chat.ffz-badge.about"
 msgstr ""
-"е‘ўеҖӢеҫҪз« жңғе…ЁеҹҹйЎҜзӨәз•ҖжңүиЈқ FrankerFaceZ еҳ…з”ЁжҲ¶зқҮгҖӮи«ӢеүҚеҫҖ "
-"{website} жӣҙж”№е‘ўеҖӢеҫҪз« гҖӮ"
+"呢個徽章會全域顯示俾有裝 FrankerFaceZ 嘅用戶睇。請前往 {website} 更改呢個徽章"
+"。"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:294
 #, icu-message-format, lp-defaults:"{\"website\":\"FrankerFaceZ website\"}"
 msgid "chat.ffz-badge.site"
-msgstr "и«ӢеүҚеҫҖ {website} жӣҙж”№е‘ўеҖӢеҫҪз« гҖӮ"
+msgstr "請前往 {website} 更改呢個徽章。"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:296
 #, icu-message-format
 msgid "chat.ffz-badge.site-link"
-msgstr "FrankerFaceZ з¶Із«ҷ"
+msgstr "FrankerFaceZ 網站"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:292
 #, icu-message-format
 msgid "chat.ffz-badge.title"
-msgstr "FrankerFaceZ еҫҪз«"
+msgstr "FrankerFaceZ 徽章"
 
 #: /src/modules/chat/tokenizers.jsx:616:4
 #, icu-message-format
 msgid "chat.filtering.automod-term"
-msgstr "AutoMod е°ҒйҺ–еӯ—и©һ"
+msgstr "AutoMod 封鎖字詞"
 
 #: /src/modules/chat/tokenizers.jsx:618:3
 #, icu-message-format
 msgid "chat.filtering.automod-why"
-msgstr "е‘ўж®өе…§е®№иў«жЁҷиЁҳзӮәпјҡ "
+msgstr "呢段內容被標記為： "
 
 #, icu-message-format
 msgid "chat.filtering.automod.A"
-msgstr "ж•өж„Ҹ"
+msgstr "敵意"
 
 #, icu-message-format
 msgid "chat.filtering.automod.I"
-msgstr "жӯ§иҰ–"
+msgstr "歧視"
 
 #: /src/modules/chat/tokenizers.jsx:606
 #, icu-message-format
 msgid "chat.filtering.automod.P"
-msgstr "зІ—иЁҖз©ўиӘһ"
+msgstr "粗言穢語"
 
 #, icu-message-format
 msgid "chat.filtering.automod.S"
-msgstr "йңІйӘЁиүІжғ…иЁҖи«–"
+msgstr "露骨色情言論"
 
 #: /src/modules/chat/tokenizers.jsx:540:4
 #, icu-message-format
 msgid "chat.filtering.blocked-term"
-msgstr "е°ҒйҺ–еӯ—и©һ"
+msgstr "封鎖字詞"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:145
 #, icu-message-format
 msgid "chat.identity-menu"
-msgstr "иҒҠеӨ©е®Өиә«еҲҶ"
+msgstr "聊天室身份"
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:1157:18
 #, icu-message-format
 msgid "chat.ignore-clear"
-msgstr "е·ІеҝҪз•Ҙз®ЎзҗҶе“Ўжё…йҷӨиҒҠеӨ©е®Өеҳ…ж“ҚдҪңгҖӮ"
+msgstr "已忽略管理員清除聊天室嘅操作。"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:184:10
 #, icu-message-format
 msgid "chat.message-deleted"
-msgstr "<иЁҠжҒҜе·Іиў«еҲӘйҷӨ>"
+msgstr "<訊息已被刪除>"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:587:11
 #, icu-message-format
 msgid "chat.messages-below"
-msgstr "иҒҠеӨ©е®Өеӣ жҚІеӢ•иҖҢжҡ«еҒң"
+msgstr "聊天室因捲動而暫停"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:342:20
 #, icu-message-format
 msgid "chat.mod-action.ban"
-msgstr "е·ІзҰҒжӯў"
+msgstr "已封鎖"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:347:20
 #, icu-message-format
 msgid "chat.mod-action.by"
-msgstr "{action}пјҲз”ұ {login} еҹ·иЎҢпјү"
+msgstr "{action}（由 {login} 執行）"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:344:20
 #, icu-message-format
 msgid "chat.mod-action.delete"
-msgstr "е·ІеҲӘйҷӨ"
+msgstr "已刪除"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:336:20
 #, icu-message-format
 msgid "chat.mod-action.timeout"
-msgstr "жҡ«зҰҒ {duration}"
+msgstr "禁言 {duration}"
 
 #: /src/modules/chat/overrides.js:94
 #: /src/modules/chat/override-editor.vue:97
 #, icu-message-format
 msgid "chat.overrides.color"
-msgstr "йЎҸиүІ"
+msgstr "顏色"
 
 #: /src/modules/chat/override-editor.vue:23
 #, icu-message-format, lp-defaults:"{\"user.login\":\"SirStendec\"}"
 msgid "chat.overrides.editing"
-msgstr "жӯЈеңЁз·ЁијҜ {user.login}..."
+msgstr "正在編輯 {user.login}..."
 
 #: /src/modules/chat/overrides.js:94
 #: /src/modules/chat/override-editor.vue:45
 #, icu-message-format
 msgid "chat.overrides.name"
-msgstr "еҗҚзЁұ"
+msgstr "名稱"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:581:11
 #, icu-message-format, lp-defaults:"{\"reason\":\"Ctrl or Mouse\"}"
 msgid "chat.paused"
-msgstr "иҒҠеӨ©е®Өеӣ  {reason} иҖҢжҡ«еҒң"
+msgstr "聊天室因 {reason} 而暫停"
 
 #, icu-message-format
 msgid "chat.points.bypass-sub"
-msgstr "е–әеғ…йҷҗиЁӮй–ұиҖ…жЁЎејҸзҷјйҖҒиЁҠжҒҜ"
+msgstr "喺僅限訂閱者模式發送訊息"
 
 #, icu-message-format
 msgid "chat.points.choose-emote"
-msgstr "жҸҖдёҖеҖӢиҰҒи§ЈйҺ–еҳ…иЎЁжғ…з¬Ұиҷҹ"
+msgstr "揀一個要解鎖嘅表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/points.js:33
 #, icu-message-format
 msgid "chat.points.highlighted"
-msgstr "еҸҚзҷҪйЎҜзӨәжҲ‘еҳ…иЁҠжҒҜ"
+msgstr "醒目顯示我嘅訊息"
 
 #, icu-message-format
 msgid "chat.points.modify-emote"
-msgstr "дҝ®ж”№е–®дёҖиЎЁжғ…з¬Ұиҷҹ"
+msgstr "修改單一表情符號"
 
 #, icu-message-format
 msgid "chat.points.random-emote"
-msgstr "йҡЁж©ҹи§ЈйҺ–дёҖеҖӢиЁӮй–ұиҖ…иЎЁжғ…з¬Ұиҷҹ"
+msgstr "隨機解鎖一個訂閱者表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:718
 #, icu-message-format, lp-defaults:"{\"reward\":\"Highlight My Message\",\"cost\":\"500\"}"
 msgid "chat.points.redeemed"
-msgstr "з”Ё {cost} е…ҢжҸӣе’— {reward}"
+msgstr "用 {cost} 兌換咗 {reward}"
 
 #, icu-message-format
 msgid "chat.points.reward"
-msgstr "зҚҺеӢө"
+msgstr "獎勵"
 
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\",\"reward\":\"Highlight My Message\",\"cost\":\"500\"}"
 msgid "chat.points.user-redeemed"
-msgstr "{user} з”Ё {cost} е…ҢжҸӣе’— {reward}"
+msgstr "{user} 用 {cost} 兌換咗 {reward}"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reason.ignore"
-msgstr "з„ЎиҰ–еҜҰжіҒдё»пјҸз®ЎзҗҶе“Ў"
+msgstr "無視實況主／管理員"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reasons.evasion"
-msgstr "иҰҸйҒҝзҰҒжӯў"
+msgstr "規避封鎖"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reasons.hate"
-msgstr "д»ҮжҒЁпјҸйЁ·ж“ҫ"
+msgstr "仇恨／騷擾"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reasons.links"
-msgstr "зҷјдҪҲдёҚиүҜйҖЈзөҗ"
+msgstr "發佈不良連結"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reasons.personal"
-msgstr "еЁҒи„…пјҸеҖӢдәәиіҮж–ҷ"
+msgstr "威脅／個人資料"
 
 #: /src/modules/main_menu/components/reason-editor.vue:110
 #, icu-message-format
 msgid "chat.reasons.spam"
-msgstr "еҖӢдәәжҙ—зүҲ"
+msgstr "個人洗版"
 
 #: /src/modules/chat/tokenizers.jsx:274
 #, icu-message-format
 msgid "chat.reply-to"
-msgstr "жӯЈеңЁеӣһиҰҶпјҡ"
+msgstr "正在回覆："
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:673:7
 #, icu-message-format, lp-defaults:"{\"user\":\"FrankerFaceZ\"}"
 msgid "chat.ritual"
-msgstr "{user} дҝӮж–°еҡҹеҳ…пјҢжү“еҖӢжӢӣе‘је•ҰпјҒ"
+msgstr "{user} 係新嚟嘅，打個招呼啦！"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:122:13
 #, icu-message-format
 msgid "chat.settings.back"
-msgstr "иҝ”еӣһ"
+msgstr "返回"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:140:14
 #, icu-message-format
 msgid "chat.settings.open-settings"
-msgstr "й–Ӣе•ҹжҺ§еҲ¶дёӯеҝғ"
+msgstr "開啟控制中心"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:93:9
 #, icu-message-format
 msgid "chat.settings.pause"
-msgstr "жҡ«еҒңиҒҠеӨ©е®Ө"
+msgstr "暫停聊天室"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:131:12
 #, icu-message-format
 msgid "chat.settings.pause-explain"
 msgstr ""
-"FrankerFaceZ е·Із¶“е®Ңе…ЁиҰҶи“Ӣжҡ«еҒңиҒҠеӨ©е®Өеҳ…иЎҢзӮәгҖӮи«Ӣе–ә FFZ жҺ§еҲ¶"
-"дёӯеҝғе…Ҙйқўеҳ…гҖҢиҒҠеӨ©е®Ө > иЎҢзӮәгҖҚдҪҝз”Ё FFZ еҳ…жҚІеӢ•иЁӯе®ҡгҖӮ"
+"FrankerFaceZ 已經完全覆蓋暫停聊天室嘅行為。請喺 FFZ 控制中心入面嘅「聊天室 > "
+"行為」使用 FFZ 嘅捲動設定。"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:470:7
 #, icu-message-format
 msgid "chat.sub.anonymous-gifter"
-msgstr "еҢҝеҗҚйҖҒзҰ®иҖ…"
+msgstr "匿名送禮者"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:628:20
 #, icu-message-format
 msgid "chat.sub.cumulative-months"
-msgstr "дҪўе“Ӣе·Із¶“зҙҜз©ҚиЁӮй–ұе’— {cumulative"
+msgstr ""
+"佢哋已經累積訂閱咗 {cumulative,number} 個月，目前連續訂閱緊 {streak,number} "
+"個月！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:468:21
 #, icu-message-format, lp-defaults:"{\"count\":10,\"channel\":\"pyromancer\"}"
 msgid "chat.sub.gift"
 msgstr ""
-"{user} жӯЈеңЁеҗ‘ {channel} еҳ…зӨҫзҫӨиҙҲйҖҒ {count, plural, one {# д»ҪеұӨзҙҡ "
-"{tier} иЁӮй–ұ} other {# д»ҪеұӨзҙҡ {tier} иЁӮй–ұ}}пјҒ "
+"{user} 正在向 {channel} 嘅社群贈送 {count, plural, one {# 份層級 {tier} 訂"
+"閱} other {# 份層級 {tier} 訂閱}}！ "
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:484:19
 #, icu-message-format
 msgid "chat.sub.gift-first"
-msgstr "е‘ўж¬ЎдҝӮдҪўе“Ӣз¬¬дёҖж¬Ўе–әе‘ўеҖӢй »йҒ“иҙҲйҖҒиЁӮй–ұпјҒ"
+msgstr "呢次係佢哋第一次喺呢個頻道贈送訂閱！"
 
 #, icu-message-format, lp-defaults:"{\"user\":\"GrandPOObear\",\"months\":3,\"plan\":\"Tier 1\",\"recipient\":\"360Chrism\"}"
 msgid "chat.sub.gift-months"
 msgstr ""
-"{user} е°Ү {months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}} еҳ… {plan} иЁӮй–"
-"ұйҖҒз•Җ {recipient}пјҒ"
+"{user} 將 {months, plural, one {# 個月} other {# 個月}} 嘅 {plan} 訂閱送俾 "
+"{recipient}！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:567:7
 #, icu-message-format
 msgid "chat.sub.gift-plan"
-msgstr "еұӨзҙҡ {tier}"
+msgstr "層級 {tier}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:486:19
 #, icu-message-format, lp-defaults:"{\"count\":36}"
 msgid "chat.sub.gift-total"
-msgstr "дҪўе“Ӣе·Із¶“е–әе‘ўеҖӢй »йҒ“иҙҲйҖҒе’— {count,number} д»ҪиЁӮй–ұпјҒ"
+msgstr "佢哋已經喺呢個頻道贈送咗 {count,number} 份訂閱！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:614
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\",\"plan\":\"Tier 1\"}"
 msgid "chat.sub.main"
-msgstr "{user} е·ІиЁӮй–ұ {plan}гҖӮ "
+msgstr "{user} 已訂閱 {plan}。 "
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:638:20
 #, icu-message-format
 msgid "chat.sub.months"
-msgstr "дҪўе“Ӣе·Із¶“иЁӮй–ұе’— {count,number} еҖӢжңҲпјҒ"
+msgstr "佢哋已經訂閱咗 {count,number} 個月！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:556:21
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\",\"plan\":\"Tier 1\",\"recipient\":\"Quoteconut\"}"
 msgid "chat.sub.mystery"
-msgstr "{user} е°Ү {plan} иЁӮй–ұиҙҲйҖҒз•Җ {recipient}пјҒ "
+msgstr "{user} 將 {plan} 訂閱贈送俾 {recipient}！ "
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:624:8
 #, icu-message-format
 msgid "chat.sub.plan"
-msgstr "еұӨзҙҡ {tier}"
+msgstr "層級 {tier}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:623:8
 #, icu-message-format
 msgid "chat.sub.twitch-prime"
-msgstr "дҪҝз”Ё Prime Gaming"
+msgstr "使用 Prime Gaming"
 
 #: /src/modules/chat/rich_providers.js:115:14
 #, icu-message-format
 msgid "clip.desc.1.creative"
-msgstr "{user} жӯЈеңЁйҖІиЎҢеүөдҪң"
+msgstr "{user} 正在進行創作"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:428
 #, icu-message-format
 msgid "compat.bttv.emotes-on"
 msgstr ""
-"дҪ е–ә BetterTTV еҳ…иЁӯе®ҡе…Ҙйқўй–Ӣе•ҹе’—гҖҢFrankerFaceZ EmotesгҖҚпјҢдҪҶдҪ "
-"еҗҢжҷӮдәҰе®үиЈқе’— FrankerFaceZгҖӮи«Ӣе–ә BetterTTV иЁӯе®ҡе…ҘйқўеҒңз”"
-"ЁгҖҢFrankerFaceZ EmotesгҖҚпјҢе””йңҖиҰҒйҮҚиӨҮй–Ӣе•ҹгҖӮ"
+"你喺 BetterTTV 嘅設定入面開啟咗「FrankerFaceZ Emotes」，但你同時亦安裝咗 "
+"FrankerFaceZ。請喺 BetterTTV 設定入面停用「FrankerFaceZ Emotes」，唔需要重複"
+"開啟。"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.allow.media"
-msgstr "е…ҒиЁұеӘ’й«”"
+msgstr "允許媒體"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.allow.unsafe"
-msgstr "е…ҒиЁұ NSFW"
+msgstr "允許 NSFW"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.embed"
-msgstr "иұҗеҜҢеөҢе…Ҙ"
+msgstr "豐富嵌入"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.force-tooltip"
-msgstr "еј·еҲ¶жҸҗзӨәжЎҶ"
+msgstr "強制提示框"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.full-embed"
-msgstr "е®Ңж•ҙеөҢе…Ҙ"
+msgstr "完整嵌入"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.link"
-msgstr "иҒҠеӨ©е®ӨйҖЈзөҗ"
+msgstr "聊天室連結"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.raw"
-msgstr "еҺҹе§Ӣж•ёж“ҡ"
+msgstr "原始數據"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.refresh"
-msgstr "йҮҚж–°ж•ҙзҗҶ"
+msgstr "重新整理"
 
 #: /src/modules/main_menu/components/link-tester.vue:1
 #, icu-message-format
 msgid "debug.link-provider.url"
-msgstr "жё¬и©Ұз¶ІеқҖ"
+msgstr "測試網址"
 
 #: /src/sites/twitch-twilight/modules/directory/game.jsx:97:5
 #, icu-message-format
 msgid "directory.block"
-msgstr "е°ҒйҺ–"
+msgstr "封鎖"
 
 #: /src/sites/twitch-twilight/modules/directory/game.jsx:106:5
 #, icu-message-format
 msgid "directory.hide-thumbnails"
-msgstr "йҡұи—Ҹзё®ең–"
+msgstr "隱藏縮圖"
 
 #: /src/sites/twitch-twilight/modules/directory/following.jsx:242:4
 #, icu-message-format
 msgid "directory.hosted"
-msgstr "е·ІиҪүж’ӯеҳ…й »йҒ“"
+msgstr "已轉播嘅頻道"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:299:9
 #, icu-message-format, lp-defaults:"{\"count\":2}"
 msgid "directory.hosted.by-many"
-msgstr "з”ұ {count, plural, one {# еҖӢй »йҒ“} other {# еҖӢй »йҒ“}} иҪүж’ӯ"
+msgstr "由 {count, plural, one {# 個頻道} other {# 個頻道}} 轉播"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:300:9
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\"}"
 msgid "directory.hosted.by-one"
-msgstr "з”ұ {user} иҪүж’ӯ"
+msgstr "由 {user} 轉播"
 
 #: /src/sites/twitch-twilight/modules/directory/following.jsx:263:4
 #, icu-message-format
 msgid "directory.hosting"
-msgstr "иҪүж’ӯдёӯй »йҒ“"
+msgstr "轉播中頻道"
 
 #: /src/sites/twitch-twilight/modules/directory/game.jsx:105:5
 #, icu-message-format
 msgid "directory.show-thumbnails"
-msgstr "йЎҜзӨәзё®ең–"
+msgstr "顯示縮圖"
 
 #: /src/sites/twitch-twilight/modules/directory/game.jsx:96:5
 #, icu-message-format
 msgid "directory.unblock"
-msgstr "и§ЈйҷӨе°ҒйҺ–"
+msgstr "解除封鎖"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:289:10
 #, icu-message-format, lp-defaults:"{\"user\":\"SirStendec\",\"game\":\"Portal 2\"}"
 msgid "directory.user-playing"
-msgstr "{user} е–әеәҰзҺ©з·Ҡ {game}"
+msgstr "{user} 喺度玩緊 {game}"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.activities"
-msgstr "жҙ»еӢ•"
+msgstr "活動"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.animals___nature"
-msgstr "еӢ•зү©иҲҮиҮӘз„¶"
+msgstr "動物與自然"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:700
 #, icu-message-format
 msgid "emoji.category.animals_nature"
-msgstr "еӢ•зү©иҲҮиҮӘз„¶"
+msgstr "動物與自然"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.flags"
-msgstr "ж——е№ҹ"
+msgstr "旗幟"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.food___drink"
-msgstr "йЈҹзү©иҲҮйЈІе“Ғ"
+msgstr "食物與飲品"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:700
 #, icu-message-format
 msgid "emoji.category.food_drink"
-msgstr "йЈҹзү©иҲҮйЈІе“Ғ"
+msgstr "食物與飲品"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.objects"
-msgstr "зү©д»¶"
+msgstr "物件"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:700
 #, icu-message-format
 msgid "emoji.category.people_body"
-msgstr "дәәзү©"
+msgstr "人物"
 
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.skin_tones"
-msgstr "иҶҡиүІ"
+msgstr "膚色"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.smileys___people"
-msgstr "з¬‘иҮүиҲҮдәәзү©"
+msgstr "笑臉與人物"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:700
 #, icu-message-format
 msgid "emoji.category.smileys_emotion"
-msgstr "з¬‘иҮүиҲҮжғ…з·’"
+msgstr "笑臉與情緒"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.symbols"
-msgstr "з¬Ұиҷҹ"
+msgstr "符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582
 #: /src/modules/chat/tokenizers.jsx:1089
 #, icu-message-format
 msgid "emoji.category.travel___places"
-msgstr "ж—…йҒҠиҲҮең°й»һ"
+msgstr "旅遊與地點"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:700
 #, icu-message-format
 msgid "emoji.category.travel_places"
-msgstr "ж—…йҒҠиҲҮең°й»һ"
+msgstr "旅遊與地點"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1272
 #, icu-message-format
@@ -684,14 +684,12 @@ msgstr "Prime"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1734:22
 #, icu-message-format
 msgid "emote-menu.channel"
-msgstr "й »йҒ“"
+msgstr "頻道"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:793:12
 #, icu-message-format
 msgid "emote-menu.disable"
-msgstr ""
-"дҪңзӮәжҡ«жҷӮи§Јжұәж–№жі•пјҢи«Ӣи©ҰдёӢе–ә FFZ жҺ§еҲ¶дёӯеҝғеҒңз”Ё FFZ иЎЁжғ…з¬"
-"ҰиҷҹйҒёе–®гҖӮ"
+msgstr "作為暫時解決方法，請試下喺 FFZ 控制中心停用 FFZ 表情符號選單。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1112:15
 #, icu-message-format
@@ -702,95 +700,93 @@ msgstr "Emoji"
 #, icu-message-format, lp-defaults:"{\"bits_remaining\":1000}"
 msgid "emote-menu.emote-cheer"
 msgstr ""
-"еҶҚжӯЎе‘јеӨҡ {bits_remaining, plural, one {# еҖӢе°ҸеҘҮй»һ} other {# еҖӢе°"
-"ҸеҘҮй»һ}}еҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+"再歡呼多 {bits_remaining, plural, one {# 個小奇點} other {# 個小奇點}}即可解"
+"鎖呢個表情符號。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:820
 #, icu-message-format, lp-defaults:"{\"user\":\"itmeJP\"}"
 msgid "emote-menu.emote-follower"
-msgstr "иҝҪйҡЁ {user} еҚіеҸҜи§ЈйҺ–дҪўе“Ӣй »йҒ“еҳ…е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "追隨 {user} 即可解鎖佢哋頻道嘅呢個表情符號。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:609:8
 #, icu-message-format
 msgid "emote-menu.emote-sub"
-msgstr "д»Ҙ {price} иЁӮй–ұеҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "以 {price} 訂閱即可解鎖呢個表情符號。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:610:8
 #, icu-message-format
 msgid "emote-menu.emote-up"
-msgstr "е°ҮдҪ еҳ…иЁӮй–ұеҚҮзҙҡеҲ° {price} еҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "將你嘅訂閱升級到 {price} 即可解鎖呢個表情符號。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1620:7
 #, icu-message-format
 msgid "emote-menu.empty"
-msgstr "е‘ўеәҰд№ңйғҪеҶҮгҖӮ"
+msgstr "呢度乜都冇。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1619:7
 #, icu-message-format, lp-defaults:"{\"hotkey\":\"Ctrl\"}"
 msgid "emote-menu.empty-favs"
-msgstr ""
-"дҪ д»ІжңӘжңүд»»дҪ•жңҖж„ӣиЎЁжғ…з¬ҰиҷҹгҖӮиҰҒж”¶и—ҸиЎЁжғ…з¬ҰиҷҹпјҢжҗөеҲ°"
-"дҪўеҶҚжҢүдҪҸ {hotkey} ж’ідёҖдёӢе°ұеҫ—гҖӮ"
+msgstr "你仲未有任何最愛表情符號。要收藏表情符號，搵到佢再按住 {hotkey} 撳一下就得。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1617:6
 #, icu-message-format
 msgid "emote-menu.empty-search"
-msgstr "жҗөе””еҲ°з¬ҰеҗҲжўқд»¶еҳ…иЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "搵唔到符合條件嘅表情符號。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:786:11
 #, icu-message-format
 msgid "emote-menu.error"
-msgstr "йЎҜзӨәе‘ўеҖӢйҒёе–®жҷӮеҮәйҢҜгҖӮ"
+msgstr "顯示呢個選單時出錯。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:789:11
 #, icu-message-format
 msgid "emote-menu.error-report"
-msgstr "е·ІиҮӘеӢ•жҸҗдәӨйҢҜиӘӨе ұе‘ҠгҖӮ"
+msgstr "已自動提交錯誤報告。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1720:22
 #, icu-message-format
 msgid "emote-menu.favorites"
-msgstr "жңҖж„ӣ"
+msgstr "最愛"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1513
 #, icu-message-format, lp-defaults:"{\"name\":\"Featured\",\"i18n_key\":\"emote-menu.featured\",\"sort_key\":75}"
 msgid "emote-menu.featured"
-msgstr "зІҫйҒё"
+msgstr "精選"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1263:17
 #, icu-message-format
 msgid "emote-menu.global"
-msgstr "е…ЁеҹҹиЎЁжғ…з¬Ұиҷҹ"
+msgstr "全域表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1249:16
 #, icu-message-format
 msgid "emote-menu.inventory"
-msgstr "зү©е“Ғеә«"
+msgstr "物品庫"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1627:6
 #, icu-message-format
 msgid "emote-menu.loading"
-msgstr "ијүе…Ҙдёӯ..."
+msgstr "載入中..."
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1518:6
 #, icu-message-format
 msgid "emote-menu.main-set"
-msgstr "й »йҒ“иЎЁжғ…з¬Ұиҷҹ"
+msgstr "頻道表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1278
 #, icu-message-format
 msgid "emote-menu.misc"
-msgstr "йӣңй …"
+msgstr "雜項"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1748:22
 #, icu-message-format
 msgid "emote-menu.my-emotes"
-msgstr "жҲ‘еҳ…иЎЁжғ…з¬Ұиҷҹ"
+msgstr "我嘅表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1261
 #, icu-message-format
 msgid "emote-menu.points"
-msgstr "з”Ёй»һж•ёи§ЈйҺ–"
+msgstr "用點數解鎖"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1255:16
 #, icu-message-format
@@ -800,81 +796,79 @@ msgstr "Prime"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1775:22
 #, icu-message-format
 msgid "emote-menu.refresh"
-msgstr "йҮҚж–°ж•ҙзҗҶж•ёж“ҡ"
+msgstr "重新整理數據"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1697:12
 #, icu-message-format
 msgid "emote-menu.search"
-msgstr "жҗңе°ӢиЎЁжғ…з¬Ұиҷҹ"
+msgstr "搜尋表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1696:12
 #, icu-message-format
 msgid "emote-menu.search-emoji"
-msgstr "жҗңе°Ӣ Emoji"
+msgstr "搜尋 Emoji"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1891
 #, icu-message-format
 msgid "emote-menu.settings"
-msgstr "й–Ӣе•ҹиЁӯе®ҡ"
+msgstr "開啟設定"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:673:6
 #, icu-message-format
 msgid "emote-menu.sub-basic"
-msgstr "иЁӮй–ұд»Ҙи§ЈйҺ–йғЁеҲҶиЎЁжғ…з¬Ұиҷҹ"
+msgstr "訂閱以解鎖部分表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:574:16
 #, icu-message-format, lp-defaults:"{\"seconds\":2402847.089}"
 msgid "emote-menu.sub-ends"
-msgstr "е‘ўеҖӢиЁӮй–ұжңғе–ә {seconds,humantime} зөҗжқҹгҖӮ"
+msgstr "呢個訂閱會喺 {seconds,humantime} 結束。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:569:16
 #, icu-message-format
 msgid "emote-menu.sub-gift-ends"
-msgstr "е‘ўеҖӢзҚІиҙҲеҳ…иЁӮй–ұжңғе–ә {seconds,humantime} зөҗжқҹгҖӮ"
+msgstr "呢個獲贈嘅訂閱會喺 {seconds,humantime} 結束。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:564:16
 #, icu-message-format
 msgid "emote-menu.sub-prime"
 msgstr ""
-"е‘ўеҖӢдҝӮдҪ йҖҸйҒҺ Twitch Prime зҚІеҫ—еҳ…е…ҚиІ»иЁӮй–ұгҖӮ\n"
-"дҪўжңғе–ә {seconds,humantime} зөҗжқҹгҖӮ"
+"呢個係你透過 Twitch Prime 獲得嘅免費訂閱。\n"
+"佢會喺 {seconds,humantime} 結束。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:556:15
 #, icu-message-format, lp-defaults:"{\"seconds\":388800.09}"
 msgid "emote-menu.sub-renews"
-msgstr "е‘ўеҖӢиЁӮй–ұжңғе–ә {seconds,humantime} зәҢиЁӮгҖӮ"
+msgstr "呢個訂閱會喺 {seconds,humantime} 續訂。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1375:14
 #, icu-message-format
 msgid "emote-menu.sub-set"
-msgstr "иЁӮй–ұиҖ…иЎЁжғ…з¬Ұиҷҹ"
+msgstr "訂閱者表情符號"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:672:6
 #, icu-message-format
 msgid "emote-menu.sub-unlock"
 msgstr ""
-"д»Ҙ {price} иЁӮй–ұеҚіеҸҜи§ЈйҺ– {count, plural, one {# еҖӢиЎЁжғ…з¬Ұиҷҹ} other "
-"{# еҖӢиЎЁжғ…з¬Ұиҷҹ}}"
+"以 {price} 訂閱即可解鎖 {count, plural, one {# 個表情符號} other {# 個表情符"
+"號}}"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2075
 #, icu-message-format
 msgid "emote-menu.toggle-hide.info"
 msgstr ""
-"иЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶е…ҒиЁұдҪ еҫһиЎЁжғ…з¬ҰиҷҹйҒёе–®е…Ҙйқўе–®зҚЁжҲ–жҢүзө"
-"„еҗҲйҡұи—ҸиЎЁжғ…з¬ҰиҷҹгҖӮе•ҹз”ЁиЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶"
-"еҫҢпјҢеҸӘйңҖж’ідёҖдёӢиЎЁжғ…з¬ҰиҷҹеҚіеҸҜйҡұи—ҸжҲ–еҸ–ж¶Ҳйҡұи—ҸгҖӮи«ӢжіЁж„"
-"ҸпјҢеҰӮжһңжңүдәәе–әиҒҠеӨ©е®ӨдҪҝз”Ёе‘ўе•ІиЎЁжғ…з¬ҰиҷҹпјҢдҪ дҫқз„¶жңғиҰӢеҲ°"
-"пјҢдҪҶдҪўе“Ӣе””жңғеҶҚеҮәзҸҫе–әдҪ еҳ…иЎЁжғ…з¬ҰиҷҹйҒёе–®е…ҘйқўгҖӮ"
+"表情符號可見性控制允許你從表情符號選單入面單獨或按組合隱藏表情符號。啟用表情"
+"符號可見性控制後，只需撳一下表情符號即可隱藏或取消隱藏。請注意，如果有人喺聊"
+"天室使用呢啲表情符號，你依然會睇到，但佢哋唔會再出現喺你嘅表情符號選單入面。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2072
 #, icu-message-format
 msgid "emote-menu.toggle-hide.off"
-msgstr "иЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶"
+msgstr "表情符號可見性控制"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2071
 #, icu-message-format
 msgid "emote-menu.toggle-hide.on"
-msgstr "йҖҖеҮәиЎЁжғ…з¬ҰиҷҹеҸҜиҰӢжҖ§жҺ§еҲ¶"
+msgstr "退出表情符號可見性控制"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1300:16
 #, icu-message-format
@@ -884,64 +878,64 @@ msgstr "Twitch"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:582:22
 #, icu-message-format
 msgid "emote-menu.unknown"
-msgstr "жңӘзҹҘдҫҶжәҗ"
+msgstr "未知來源"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1272:16
 #, icu-message-format, lp-defaults:"{\"set_id\":300206295}"
 msgid "emote-menu.unknown-set"
-msgstr "иЎЁжғ…йӣҶ #{set_id}"
+msgstr "表情集 #{set_id}"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:677
 #, icu-message-format
 msgid "emote-menu.visibility.hidden"
-msgstr "е·Ійҡұи—Ҹ"
+msgstr "已隱藏"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:678
 #, icu-message-format
 msgid "emote-menu.visibility.visible"
-msgstr "еҸҜиҰӢ"
+msgstr "可見"
 
 #: /src/modules/chat/tokenizers.jsx:1063
 #, icu-message-format
 msgid "emote.2fa"
-msgstr "Twitch 2FA иЎЁжғ…з¬Ұиҷҹ"
+msgstr "Twitch 2FA 表情符號"
 
 #: /src/modules/chat/tokenizers.jsx:1052
 #, icu-message-format
 msgid "emote.bits"
-msgstr "Twitch е°ҸеҘҮй»һзҚҺеӢө"
+msgstr "Twitch 小奇點獎勵"
 
 #: /src/modules/chat/tokenizers.jsx:1054
 #, icu-message-format, lp-defaults:"{\"source\":\"Twitch Bits Reward\",\"channel\":\"SirStendec\"}"
 msgid "emote.bits-owner"
 msgstr ""
 "{source}\n"
-"й »йҒ“пјҡ{channel}"
+"頻道：{channel}"
 
 #: /src/utilities/rich_tokens.js:814
 #, icu-message-format
 msgid "emote.ffz.status.1"
-msgstr "е·Іжү№еҮҶ"
+msgstr "已批准"
 
 #: /src/modules/chat/tokenizers.jsx:1365
 #, icu-message-format, lp-defaults:"{\"source\":\"itmeJP\"}"
 msgid "emote.follower"
-msgstr "иҝҪйҡЁиҖ…иЎЁжғ…з¬ҰиҷҹпјҲ{source}пјү"
+msgstr "追隨者表情符號（{source}）"
 
 #: /src/modules/chat/tokenizers.jsx:1038:14
 #, icu-message-format
 msgid "emote.global"
-msgstr "Twitch е…Ёеҹҹ"
+msgstr "Twitch 全域"
 
 #: /src/modules/chat/tokenizers.jsx:1054
 #, icu-message-format
 msgid "emote.limited"
-msgstr "йҷҗжҷӮйҷҗе®ҡиЎЁжғ…з¬Ұиҷҹ"
+msgstr "限時限定表情符號"
 
 #: /src/modules/chat/tokenizers.jsx:1060:13
 #, icu-message-format, lp-defaults:"{\"owner\":\"Dubhzo\"}"
 msgid "emote.owner"
-msgstr "дҫҶиҮӘпјҡ{owner}"
+msgstr "來自：{owner}"
 
 #: /src/modules/chat/tokenizers.jsx:1041:14
 #, icu-message-format
@@ -951,572 +945,564 @@ msgstr "Prime Gaming"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1602:8
 #, icu-message-format
 msgid "error.try-again"
-msgstr "еҶҚи©ҰдёҖж¬Ў"
+msgstr "再試一次"
 
 #: /src/sites/twitch-twilight/modules/featured_follow.js:131
 #, icu-message-format, lp-defaults:"{\"user\":\"Drast\"}"
 msgid "featured-follow.button.unfollow"
-msgstr "еҸ–ж¶ҲиҝҪйҡЁ {user}"
+msgstr "取消追隨 {user}"
 
 #: /src/sites/twitch-twilight/modules/featured_follow.js:131
 #, icu-message-format
 msgid "featured-follow.notify.on"
-msgstr "йҖҡзҹҘзӣ®еүҚе·Іе•ҹз”ЁгҖӮж’ідёҖдёӢеҚіеҸҜеҒңз”ЁгҖӮ"
+msgstr "通知目前已啟用。撳一下即可停用。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.badge"
-msgstr "зӘҒйЎҜеҫҪз«"
+msgstr "突顯徽章"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.mention"
-msgstr "жҸҗеҸҠ"
+msgstr "提及"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.term"
-msgstr "зӘҒйЎҜеӯ—и©һ"
+msgstr "突顯字詞"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:47
 #, icu-message-format
 msgid "hl-reason.user"
-msgstr "зӘҒйЎҜз”ЁжҲ¶"
+msgstr "突顯用戶"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:257
 #, icu-message-format, lp-defaults:"{\"text\":\"U\"}"
 msgid "i18n.diff.added"
 msgstr ""
-"ж–°еўһпјҡ\n"
+"新增：\n"
 "{text}"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:254
 #, icu-message-format, lp-defaults:"{\"text\":\".login}\"}"
 msgid "i18n.diff.removed"
 msgstr ""
-"е·Із§»йҷӨпјҡ\n"
+"已移除：\n"
 "{text}"
 
 #: /src/modules/main_menu/components/i18n-open.vue:9
 #, icu-message-format
 msgid "i18n.interest"
 msgstr ""
-"жңүиҲҲи¶Је№«жүӢеҒҡжң¬ең°еҢ–зҝ»иӯҜе·ҘдҪңпјҹи«Ӣ[еҠ е…ҘжҲ‘е“Ӣеҳ… Discord]"
-"(https://discord.gg/UrAkGhT) дёҰеүҚеҫҖжң¬ең°еҢ–й »йҒ“еҳ…иҒҠеӨ©е®ӨгҖӮ\n"
+"有興趣幫手做本地化翻譯工作？請[加入我哋嘅 Discord](https://discord.gg/"
+"UrAkGhT) 並前往本地化頻道嘅聊天室。\n"
 "\n"
-"е‘ўеҖӢе·Ҙе…·еҸҜд»Ҙз•Җзҝ»иӯҜдәәе“Ўе–әжҮүз”ЁзЁӢејҸе…ҘйқўеҚіжҷӮжё¬и©ҰдҪўе“Ӣеҳ…еӯ"
-"—дёІпјҢзўәдҝқжҸҗдәӨзҝ»иӯҜд№ӢеүҚжүҖжңүеҳўйғҪйЎҜзӨәжӯЈеёёгҖӮ"
+"呢個工具可以俾翻譯人員喺應用程式入面即時測試佢哋嘅字串，確保提交翻譯之前所有"
+"嘢都顯示正常。"
 
 #: /src/modules/main_menu/setting-mixin.js:67
 #, icu-message-format, lp-defaults:"{\"name\":\"suomi\",\"coverage\":0.98}"
 msgid "i18n.locale-coverage"
-msgstr "{name} (е·Іе®ҢжҲҗ {coverage,number,percent})"
+msgstr "{name}（已完成 {coverage,number,percent}）"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:484
 #, icu-message-format
 msgid "i18n.ui.added"
-msgstr "ж–°еӯ—дёІ"
+msgstr "新字串"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:373
 #, icu-message-format
 msgid "i18n.ui.all"
-msgstr "жүҖжңүеӯ—дёІ"
+msgstr "所有字串"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:540
 #, icu-message-format
 msgid "i18n.ui.changed"
-msgstr "е·Іжӣҙж”№еӯ—дёІ"
+msgstr "已更改字串"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:129
 #: /src/modules/translation_ui/components/i18n-entry.vue:186
 #, icu-message-format
 msgid "i18n.ui.context"
-msgstr "иӘһеўғ"
+msgstr "語境"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:428
 #, icu-message-format
 msgid "i18n.ui.existing"
-msgstr "зҸҫжңүеӯ—дёІ"
+msgstr "現有字串"
 
 #, icu-message-format
 msgid "i18n.ui.invalid"
-msgstr "з„Ўж•Ҳеӯ—дёІ"
+msgstr "無效字串"
 
 #: /src/modules/main_menu/components/i18n-open.vue:19
 #, icu-message-format
 msgid "i18n.ui.open"
-msgstr "й–Ӣе•ҹзҝ»иӯҜжё¬и©ҰеҷЁ"
+msgstr "開啟翻譯測試器"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:265
 #, icu-message-format, lp-defaults:"{\"current\":4,\"total\":4}"
 msgid "i18n.ui.pages"
-msgstr "з¬¬ {current,number} й ҒпјҢе…ұ {total,number} й Ғ"
+msgstr "第 {current,number} 頁，共 {total,number} 頁"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:597
 #, icu-message-format
 msgid "i18n.ui.pending"
-msgstr "еҫ…иҷ•зҗҶеӯ—дёІ"
+msgstr "待處理字串"
 
 #: /src/modules/translation_ui/index.js:77
 #: /src/modules/translation_ui/components/translation-ui.vue:202
 #, icu-message-format
 msgid "i18n.ui.popout"
-msgstr "е–әж–°иҰ–зӘ—й–Ӣе•ҹзҝ»иӯҜз·ЁијҜеҷЁ"
+msgstr "喺新視窗開啟翻譯編輯器"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:161
 #, icu-message-format
 msgid "i18n.ui.preview"
-msgstr "й җиҰҪ"
+msgstr "預覽"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:123
 #, icu-message-format
 msgid "i18n.ui.refresh"
-msgstr "йҮҚж–°ж•ҙзҗҶеӯ—дёІ"
+msgstr "重新整理字串"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:96
 #, icu-message-format
 msgid "i18n.ui.save"
-msgstr "з”ўз”ҹи®Ҡжӣҙ Blob"
+msgstr "產生變更 Blob"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:37
 #: /src/modules/translation_ui/components/translation-ui.vue:56
 #, icu-message-format
 msgid "i18n.ui.search"
-msgstr "жҗңе°Ӣеӯ—дёІ"
+msgstr "搜尋字串"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:106
 #, icu-message-format
 msgid "i18n.ui.source"
-msgstr "дҫҶжәҗ"
+msgstr "來源"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:26
 #, icu-message-format
 msgid "i18n.ui.title"
-msgstr "зҝ»иӯҜжё¬и©ҰеҷЁ"
+msgstr "翻譯測試器"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:124
 #, icu-message-format
 msgid "i18n.ui.upload"
-msgstr "дёҠеӮіи®Ҡжӣҙ"
+msgstr "上傳變更"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:573:18
 #, icu-message-format
 msgid "key.alt"
-msgstr "Alt йҚө"
+msgstr "Alt 鍵"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:577:22
 #, icu-message-format
 msgid "key.alt_mouse"
-msgstr "Alt жҲ–ж»‘йј"
+msgstr "Alt 或滑鼠"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:571:25
 #, icu-message-format
 msgid "key.ctrl"
-msgstr "Ctrl йҚө"
+msgstr "Ctrl 鍵"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:575:20
 #, icu-message-format
 msgid "key.ctrl_mouse"
-msgstr "Ctrl жҲ–ж»‘йј"
+msgstr "Ctrl 或滑鼠"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:83:13
 #, icu-message-format
 msgid "key.hover"
-msgstr "ж»‘йј жҮёеҒң"
+msgstr "滑鼠懸停"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:572:17
 #, icu-message-format
 msgid "key.meta"
-msgstr "Meta (Win) йҚө"
+msgstr "Meta (Win) 鍵"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:576:21
 #, icu-message-format
 msgid "key.meta_mouse"
-msgstr "Meta (Win) йҚөжҲ–ж»‘йј"
+msgstr "Meta (Win) 鍵或滑鼠"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:579:14
 #, icu-message-format
 msgid "key.mouse"
-msgstr "ж»‘йј з§»еӢ•"
+msgstr "滑鼠移動"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:574:19
 #, icu-message-format
 msgid "key.shift"
-msgstr "Shift йҚө"
+msgstr "Shift 鍵"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:578:23
 #, icu-message-format
 msgid "key.shift_mouse"
-msgstr "Shift жҲ–ж»‘йј"
+msgstr "Shift 或滑鼠"
 
 #: /src/modules/main_menu/index.js:202
 #: /src/modules/main_menu/components/main-menu.vue:225
 #, icu-message-format
 msgid "main-menu.mark-all-seen"
-msgstr "жЁҷиЁҳе…ЁйғЁзӮәе·Іи®Җ"
+msgstr "標記全部為已讀"
 
 #: /src/modules/main_menu/index.js:202
 #: /src/modules/main_menu/components/main-menu.vue:124
 #, icu-message-format
 msgid "main-menu.popout"
-msgstr "е–әж–°иҰ–зӘ—й–Ӣе•ҹиЁӯе®ҡ"
+msgstr "喺新視窗開啟設定"
 
 #: /src/modules/main_menu/index.js:202
 #: /src/modules/main_menu/components/main-menu.vue:42
 #: /src/modules/main_menu/components/main-menu.vue:61
 #, icu-message-format
 msgid "main-menu.search"
-msgstr "жҗңе°ӢиЁӯе®ҡ"
+msgstr "搜尋設定"
 
 #: /src/modules/main_menu/index.js:202
 #: /src/modules/main_menu/components/main-menu.vue:267
 #, icu-message-format, lp-defaults:"{\"version\":\"4.12.4-dev\"}"
 msgid "main-menu.version"
-msgstr "зүҲжң¬ {version}"
+msgstr "版本 {version}"
 
 #: /src/sites/twitch-twilight/modules/featured_follow.js:78:11
 #, icu-message-format
 msgid "metadata.featured-follow.button.featured"
-msgstr "зІҫйҒё"
+msgstr "精選"
 
 #: /src/sites/twitch-twilight/modules/featured-follow.vue:19
 #, icu-message-format
 msgid "metadata.featured-follow.title"
-msgstr "зІҫйҒёй »йҒ“"
+msgstr "精選頻道"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:94:7
 #, icu-message-format
 msgid "metadata.host-button.host"
-msgstr "иҪүж’ӯ"
+msgstr "轉播"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:103:12
 #, icu-message-format, lp-defaults:"{\"channel\":\"None\"}"
 msgid "metadata.host-button.tooltip"
-msgstr "зӣ®еүҚиҪүж’ӯпјҡ{channel}"
+msgstr "目前轉播：{channel}"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:106:45
 #, icu-message-format
 msgid "metadata.host-button.tooltip.none"
-msgstr "з„Ў"
+msgstr "無"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:93:7
 #, icu-message-format
 msgid "metadata.host-button.unhost"
-msgstr "еҸ–ж¶ҲиҪүж’ӯ"
+msgstr "取消轉播"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:90:12
 #, icu-message-format
 msgid "metadata.host-button.updating"
-msgstr "жӣҙж–°дёӯ..."
+msgstr "更新中..."
 
 #: /src/sites/twitch-twilight/modules/host_button.js:209
 #, icu-message-format
 msgid "metadata.host.add-channel"
-msgstr "еҠ еҲ°иҮӘеӢ•иҪүж’ӯ"
+msgstr "加到自動轉播"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:282
 #, icu-message-format
 msgid "metadata.host.setting.auto-hosting.description"
-msgstr "з•¶дҪ йӣўз·ҡжҷӮпјҢиҮӘеӢ•еҫһдҪ еҳ…иҪүж’ӯеҲ—иЎЁе…ҘйқўиҪүж’ӯй »йҒ“гҖӮ"
+msgstr "當你離線時，自動從你嘅轉播列表入面轉播頻道。"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:258
 #, icu-message-format
 msgid "metadata.host.setting.auto-hosting.title"
-msgstr "иҮӘеӢ•иҪүж’ӯ"
+msgstr "自動轉播"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:516
 #, icu-message-format
 msgid "metadata.host.setting.strategy.description"
-msgstr "е•ҹз”ЁеҫҢпјҢжңғеҫһеҲ—иЎЁе…ҘйқўйҡЁж©ҹжҸҖйҒёиҪүж’ӯй »йҒ“гҖӮ"
+msgstr "啟用後，會從列表入面隨機挑選轉播頻道。"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:492
 #, icu-message-format
 msgid "metadata.host.setting.strategy.title"
-msgstr "йҡЁж©ҹжҺ’еәҸиҪүж’ӯй »йҒ“"
+msgstr "隨機排序轉播頻道"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:358
 #, icu-message-format
 msgid "metadata.host.setting.team-hosting.description"
-msgstr "е–әдҪ еҳ…иҪүж’ӯеҲ—иЎЁеҢ…еҗ«еңҳйҡҠй »йҒ“гҖӮ"
+msgstr "喺你嘅轉播列表包含團隊頻道。"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:334
 #, icu-message-format
 msgid "metadata.host.setting.team-hosting.title"
-msgstr "еңҳйҡҠиҪүж’ӯ"
+msgstr "團隊轉播"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:438
 #, icu-message-format
 msgid "metadata.host.setting.vodcast-hosting.description"
-msgstr "еҢ…еҗ«жӯЈеңЁзӣҙж’ӯй җйҢ„еҪұзүҮпјҲдҫӢеҰӮйҰ–ж’ӯжҲ–йҮҚж’ӯпјүеҳ…й »йҒ“"
+msgstr "包含正在直播預錄影片（例如首播或重播）嘅頻道"
 
 #: /src/sites/twitch-twilight/modules/host_button/host-options.vue:414
 #, icu-message-format
 msgid "metadata.host.setting.vodcast-hosting.title"
-msgstr "иҪүж’ӯй җйҢ„еҪұзүҮ"
+msgstr "轉播預錄影片"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:209
 #, icu-message-format
 msgid "metadata.host.tab.auto-host"
-msgstr "иҮӘеӢ•иҪүж’ӯ"
+msgstr "自動轉播"
 
 #: /src/sites/twitch-twilight/modules/host_button.js:209
 #, icu-message-format
 msgid "metadata.host.tab.settings"
-msgstr "иЁӯе®ҡ"
+msgstr "設定"
 
 #: /src/sites/twitch-twilight/modules/host-options.vue:17
 #, icu-message-format
 msgid "metadata.host.title"
-msgstr "иҮӘеӢ•иҪүж’ӯз®ЎзҗҶ"
+msgstr "自動轉播管理"
 
 #: /src/modules/metadata.jsx:245:30
 #, icu-message-format
 msgid "metadata.player-stats.broadcast-ago"
-msgstr "ж–ј {count,number} з§’еүҚзӣҙж’ӯ"
+msgstr "於 {count,number} 秒前直播"
 
 #: /src/modules/metadata.jsx:224:8
 #, icu-message-format
 msgid "metadata.player-stats.delay-warning"
-msgstr ""
-"дҪ еҳ…жң¬ж©ҹжҷӮйҗҳдјјд№ҺеҒҸе·®е’—еӨ§зҙ„ {count,number} з§’пјҢеҸҜиғҪжңғд»"
-"Өе‘ўеҖӢж•ёеҖје””жә–зўәгҖӮ"
+msgstr "你嘅本機時鐘似乎偏差咗大約 {count,number} 秒，可能會令呢個數值唔準確。"
 
 #: /src/modules/metadata.jsx:232:22
 #, icu-message-format
 msgid "metadata.player-stats.latency-tip"
-msgstr "зӣҙж’ӯе»¶йҒІ"
+msgstr "直播延遲"
 
 #: /src/modules/metadata.jsx:319
 #, icu-message-format, lp-defaults:"{\"rate\":\"1.03\"}"
 msgid "metadata.player-stats.rate-warning"
-msgstr "жӯЈд»Ҙ {rate,number}x йҖҹеәҰж’ӯж”ҫд»Ҙжёӣе°‘е»¶йҒІгҖӮ"
+msgstr "正以 {rate,number}x 速度播放以減少延遲。"
 
 #: /src/modules/metadata.jsx:179:19
 #, icu-message-format
 msgid "metadata.player-stats.subtitle"
-msgstr "е»¶йҒІ"
+msgstr "延遲"
 
 #: /src/modules/metadata.jsx:235:18
 #, icu-message-format, lp-defaults:"{\"videoResolution\":\"1920x1080\",\"fps\":\"60\",\"playbackRate\":8207,\"skippedFrames\":3}"
 msgid "metadata.player-stats.video-info"
 msgstr ""
-"еҪұзүҮпјҡ{videoResolution}p{fps}\n"
-"дҪҚе…ғзҺҮпјҡ{playbackRate, number} Kbps\n"
-"жҺүж јж•ёпјҡ{skippedFrames, number}"
+"影片：{videoResolution}p{fps}\n"
+"位元率：{playbackRate, number} Kbps\n"
+"掉格數：{skippedFrames, number}"
 
 #: /src/modules/metadata.jsx:242:25
 #, icu-message-format
 msgid "metadata.player-stats.video-tip"
-msgstr "еҪұзүҮиіҮиЁҠ"
+msgstr "影片資訊"
 
 #: /src/modules/metadata.jsx:164
 #: /src/modules/metadata.jsx:174
 #, icu-message-format
 msgid "metadata.uptime.copy"
-msgstr "иӨҮиЈҪеҲ°еүӘиІјз°ҝ"
+msgstr "複製到剪貼簿"
 
 #: /src/modules/metadata.jsx:150
 #, icu-message-format, lp-defaults:"{\"time\":\"1:02:31\"}"
 msgid "metadata.uptime.link-to"
-msgstr "йҖЈзөҗеҲ° {time}"
+msgstr "連結到 {time}"
 
 #: /src/modules/metadata.jsx:116:29
 #, icu-message-format, lp-defaults:"{}"
 msgid "metadata.uptime.since"
-msgstr "пјҲз”ұ {since,datetime} иө·пјү"
+msgstr "（由 {since,datetime} 起）"
 
 #: /src/modules/metadata.jsx:107:19
 #, icu-message-format
 msgid "metadata.uptime.subtitle"
-msgstr "зӣҙж’ӯжҷӮй•·"
+msgstr "直播時長"
 
 #: /src/modules/metadata.jsx:113:14
 #, icu-message-format
 msgid "metadata.uptime.tooltip"
-msgstr "зӣҙж’ӯжҷӮй•·"
+msgstr "直播時長"
 
 #: /src/modules/metadata.jsx:110
 #, icu-message-format
 msgid "metadata.viewers"
-msgstr "и§Җзңҫдәәж•ё"
+msgstr "觀眾人數"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:321
 #, icu-message-format
 msgid "page.next"
-msgstr "дёӢдёҖй Ғ"
+msgstr "下一頁"
 
 #: /src/modules/translation_ui/components/translation-ui.vue:246
 #, icu-message-format
 msgid "page.previous"
-msgstr "дёҠдёҖй Ғ"
+msgstr "上一頁"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1014
 #, icu-message-format
 msgid "player.comp_button.disabled"
-msgstr "зқҮеүӘијҜжҷӮз„Ўжі•е•ҹз”ЁйҹіиЁҠеЈ“зё®еҷЁгҖӮ"
+msgstr "睇剪輯時無法啟用音訊壓縮器。"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1115
 #, icu-message-format
 msgid "player.comp_button.firefox"
-msgstr "е•ҹз”ЁеЈ“зё®еҷЁеҫҢпјҢFirefox з”ЁжҲ¶е°Үз„Ўжі•дҪҝз”Ёж’ӯж”ҫйҖҹеәҰжҺ§еҲ¶гҖӮ"
+msgstr "啟用壓縮器後，Firefox 用戶將無法使用播放速度控制。"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1016
 #, icu-message-format
 msgid "player.comp_button.help"
-msgstr ""
-"и©іжғ…и«ӢеҸғй–ұ FFZ жҺ§еҲ¶дёӯеҝғгҖӮеҰӮжһңиҒІйҹіз•°еёёпјҢи«ӢйҮҚиЁӯж’ӯж”ҫеҷЁгҖӮ"
+msgstr "詳情請參閱 FFZ 控制中心。如果聲音異常，請重設播放器。"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1002
 #, icu-message-format
 msgid "player.comp_button.off"
-msgstr "еҒңз”ЁйҹіиЁҠеЈ“зё®еҷЁ"
+msgstr "停用音訊壓縮器"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:1003
 #, icu-message-format
 msgid "player.comp_button.on"
-msgstr "йҹіиЁҠеЈ“зё®еҷЁ"
+msgstr "音訊壓縮器"
 
 #: /src/sites/shared/player.jsx:1113
 #: /src/sites/shared/player.jsx:1172
 #, icu-message-format
 msgid "player.gain.label"
-msgstr "еўһзӣҠжҺ§еҲ¶"
+msgstr "增益控制"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:823:20
 #, icu-message-format
 msgid "player.pip_button"
-msgstr "з•«дёӯз•«"
+msgstr "畫中畫"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:865
 #, icu-message-format
 msgid "player.pip_button.fs"
-msgstr "е…Ёиһўе№•жҷӮз„Ўжі•дҪҝз”Ёз•«дёӯз•«"
+msgstr "全螢幕時無法使用畫中畫"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:819
 #, icu-message-format
 msgid "player.pip_button.off"
-msgstr "йҖҖеҮәз•«дёӯз•«"
+msgstr "退出畫中畫"
 
 #: /src/sites/twitch-twilight/modules/player.jsx:881:20
 #, icu-message-format
 msgid "player.reset_button"
-msgstr "йҮҚиЁӯж’ӯж”ҫеҷЁпјҲйӣҷж“Ҡпјү"
+msgstr "重設播放器（雙擊）"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:406
 #, icu-message-format
 msgid "player.reset_button.all"
-msgstr "йҮҚиЁӯжүҖжңүж’ӯж”ҫеҷЁпјҲйӣҷж“Ҡпјү"
+msgstr "重設所有播放器（雙擊）"
 
 #: /src/modules/main_menu/index.js:793:11
 #, icu-message-format
 msgid "popup.error"
-msgstr ""
-"жҲ‘е“Ӣеҳ—и©Ұй–Ӣе•ҹеҪҲеҮәиҰ–зӘ—дҪҶеӨұж•—е’—гҖӮи«Ӣзўәдҝқе…ҒиЁұдҫҶиҮӘ Twitch еҳ…"
-"еҪҲеҮәиҰ–зӘ—гҖӮ"
+msgstr "我哋嘗試開啟彈出視窗但失敗咗。請確保允許來自 Twitch 嘅彈出視窗。"
 
 #: /src/sites/twitch-twilight/modules/chat/settings_menu.jsx:63:9
 #, icu-message-format
 msgid "site.menu_button"
-msgstr "FrankerFaceZ жҺ§еҲ¶дёӯеҝғ"
+msgstr "FrankerFaceZ 控制中心"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:107:10
 #, icu-message-format
 msgid "site.menu_button.addon-dev"
-msgstr "a-й–ӢзҷјзүҲ"
+msgstr "a-開發版"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:184:7
 #, icu-message-format
 msgid "site.menu_button.addon-dev-desc"
-msgstr "дҪ е·Іеҫһжң¬ж©ҹй–ӢзҷјдјәжңҚеҷЁијүе…Ҙйҷ„еҠ зө„д»¶ж•ёж“ҡгҖӮ"
+msgstr "你已從本機開發伺服器載入附加組件數據。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:321
 #, icu-message-format
 msgid "site.menu_button.changed"
-msgstr ""
-"FrankerFaceZ еҳ…иЁӯе®ҡжҸҗдҫӣиҖ…е·Іи®ҠжӣҙгҖӮи«ӢйҮҚж–°ж•ҙзҗҶе‘ўеҖӢеҲҶй Ғд»ҘйҒҝе"
-"…Қз•°еёёиЎҢзӮәгҖӮ"
+msgstr "FrankerFaceZ 嘅設定提供者已變更。請重新整理呢個分頁以避免異常行為。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:101:10
 #, icu-message-format
 msgid "site.menu_button.dev"
-msgstr "й–ӢзҷјзүҲ"
+msgstr "開發版"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:219
 #, icu-message-format
 msgid "site.menu_button.error"
-msgstr "ијүе…Ҙ FFZ жҺ§еҲ¶дёӯеҝғжҷӮеҮәйҢҜгҖӮи«ӢйҮҚж–°ж•ҙзҗҶдёҰеҶҚи©ҰдёҖж¬ЎгҖӮ"
+msgstr "載入 FFZ 控制中心時出錯。請重新整理並再試一次。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:104:10
 #, icu-message-format
 msgid "site.menu_button.main-dev"
-msgstr "m-й–ӢзҷјзүҲ"
+msgstr "m-開發版"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:181:7
 #, icu-message-format
 msgid "site.menu_button.main-dev-desc"
-msgstr "дҪ жӯЈеңЁйҒӢиЎҢ FrankerFaceZ еҳ…й–Ӣзҷјдәәе“ЎзүҲжң¬гҖӮ"
+msgstr "你正在運行 FrankerFaceZ 嘅開發人員版本。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:178:7
 #, icu-message-format
 msgid "site.menu_button.new-desc"
-msgstr "е‘ўеәҰжңү {count,plural,one {# еҖӢж–°иЁӯе®ҡ} other {# еҖӢж–°иЁӯе®ҡ}}гҖӮ"
+msgstr "呢度有 {count,plural,one {# 個新設定} other {# 個新設定}}。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:333
 #, icu-message-format, lp-defaults:"{\"param\":\"?ffz-no-settings\"}"
 msgid "site.menu_button.no-settings"
-msgstr "з”ұж–јз¶ІеқҖеҢ…еҗ«гҖҢ{param}гҖҚпјҢе‘ўеҖӢеҲҶй Ғеҳ…иЁӯе®ҡе·Іиў«еҒңз”ЁгҖӮ"
+msgstr "由於網址包含「{param}」，呢個分頁嘅設定已被停用。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:359
 #, icu-message-format
 msgid "site.menu_button.profiles"
-msgstr "иЁӯе®ҡжӘ”"
+msgstr "設定檔"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:441
 #, icu-message-format
 msgid "site.menu_button.quota-exceeded"
 msgstr ""
-"дҪ е–әе‘ўеҖӢз¶Із«ҷеҳ…жң¬ж©ҹе„Іеӯҳз©әй–“е·Іж»ҝпјҢз„Ўжі•е„ІеӯҳиЁӯе®ҡгҖӮи«ӢеӮҷд»"
-"ҪдҪ еҳ…иЁӯе®ҡпјҢдёҰе–ә [ж•ёж“ҡз®ЎзҗҶ > е„Іеӯҳз©әй–“ >> жҸҗдҫӣиҖ…]"
-"(~data_management.storage.tabs.provider) еҲҮжҸӣиҮіжӣҙеӨ§е®№йҮҸеҳ…е„"
-"ІеӯҳжҸҗдҫӣиҖ…гҖӮ"
+"你喺呢個網站嘅本機儲存空間已滿，無法儲存設定。請備份你嘅設定，並喺 [數據管"
+"理 > 儲存空間 >> 提供者](~data_management.storage.tabs.provider) 切換至更大容"
+"量嘅儲存提供者。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:190
 #, icu-message-format, lp-defaults:"{\"added\":241,\"changed\":3}"
 msgid "site.menu_button.strings"
 msgstr ""
-"жңү {added,plural,one {# жўқж–°еӯ—дёІ} other {# жўқж–°еӯ—дёІ}} еҗҢ "
-"{changed,plural,one {# жўқе·Іи®Ҡжӣҙеӯ—дёІ} other {# жўқе·Іи®Ҡжӣҙеӯ—дёІ}}гҖӮ"
+"有 {added,plural,one {# 條新字串} other {# 條新字串}} 同 {changed,plural,one "
+"{# 條已變更字串} other {# 條已變更字串}}。"
 
 #: /src/sites/twitch-twilight/modules/menu_button.jsx:175:7
 #, icu-message-format
 msgid "site.menu_button.update-desc"
-msgstr "жңүеҸҜз”Ёеҳ…жӣҙж–°гҖӮи«ӢйҮҚж–°ж•ҙзҗҶдҪ еҳ…й ҒйқўгҖӮ"
+msgstr "有可用嘅更新。請重新整理你嘅頁面。"
 
 #: /src/modules/main_menu/components/socket-info.vue:151
 #, icu-message-format
 msgid "socket.info.command"
-msgstr "жҢҮд»Ө"
+msgstr "指令"
 
 #: /src/modules/main_menu/components/socket-info.vue:243
 #, icu-message-format
 msgid "socket.info.connected"
-msgstr "е·ІйҖЈз·ҡ"
+msgstr "已連線"
 
 #: /src/modules/main_menu/components/socket-info.vue:154
 #: /src/modules/main_menu/components/socket-info.vue:122
 #, icu-message-format
 msgid "socket.info.count"
-msgstr "иЁҲж•ё"
+msgstr "計數"
 
 #: /src/modules/main_menu/components/socket-info.vue:247
 #, icu-message-format
 msgid "socket.info.disconnected"
-msgstr "е·Ідёӯж–·йҖЈз·ҡ"
+msgstr "已中斷連線"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.local_time"
-msgstr "жң¬ж©ҹжҷӮй–“"
+msgstr "本機時間"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
@@ -1526,87 +1512,87 @@ msgstr "Ping"
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.server"
-msgstr "дјәжңҚеҷЁ"
+msgstr "伺服器"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.server_time"
-msgstr "дјәжңҚеҷЁжҷӮй–“"
+msgstr "伺服器時間"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.state"
-msgstr "зӢҖж…Ӣ"
+msgstr "狀態"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.stats.authenticated"
-msgstr "е·ІиӘҚиӯү"
+msgstr "已認證"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.connected_clients"
-msgstr "е·ІйҖЈз·ҡз”ЁжҲ¶з«Ҝ"
+msgstr "已連線用戶端"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.live_clients"
-msgstr "жҙ»иәҚз”ЁжҲ¶з«Ҝ"
+msgstr "活躍用戶端"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.total_commands"
-msgstr "жҢҮд»Ө"
+msgstr "指令"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.total_messages"
-msgstr "иҒҠеӨ©иЁҠжҒҜ"
+msgstr "訊息"
 
 #: /src/modules/main_menu/components/socket-info.vue:49
 #, icu-message-format
 msgid "socket.info.stats.versions"
-msgstr "з”ЁжҲ¶з«ҜзүҲжң¬"
+msgstr "用戶端版本"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.time_offset"
-msgstr "жҷӮй–“еҒҸе·®"
+msgstr "時間偏差"
 
 #: /src/modules/main_menu/components/socket-info.vue:10
 #, icu-message-format
 msgid "socket.info.topics"
-msgstr "дё»йЎҢ"
+msgstr "主題"
 
 #: /src/modules/main_menu/components/socket-info.vue:119
 #, icu-message-format
 msgid "socket.info.version"
-msgstr "зүҲжң¬"
+msgstr "版本"
 
 #: /src/sites/twitch-twilight/modules/sub_button.jsx:92:17
 #, icu-message-format
 msgid "sub-button.prime"
-msgstr "дҪ еҸҜд»ҘдҪҝз”Ё Prime еҳ…е…ҚиІ»й »йҒ“иЁӮй–ұгҖӮ"
+msgstr "你可以使用 Prime 嘅免費頻道訂閱。"
 
 #: /src/modules/chat/tokenizers.jsx:771:3
 #, icu-message-format
 msgid "tooltip.bits"
-msgstr "{count,number} е°ҸеҘҮй»һ"
+msgstr "{count,number} 小奇點"
 
 #: /src/modules/chat/tokenizers.jsx:790:13
 #, icu-message-format
 msgid "tooltip.bits.more"
-msgstr "пјҲеҸҰеӨ–д»Іжңү {count, number} еҖӢпјү"
+msgstr "（另外仲有 {count, number} 個）"
 
 #: /src/modules/chat/tokenizers.jsx:1044:14
 #, icu-message-format, lp-defaults:"{\"source\":\"sirstendec\"}"
 msgid "tooltip.channel"
-msgstr "й »йҒ“пјҡ{source}"
+msgstr "頻道：{source}"
 
 #: /src/modules/chat/tokenizers.jsx:48:11
 #, icu-message-format
 msgid "tooltip.email-link"
-msgstr "йӣ»йғө {address}"
+msgstr "電郵 {address}"
 
 #: /src/modules/chat/tokenizers.jsx:1088:12
 #, icu-message-format, lp-defaults:"{\"category\":\"Smileys & People\"}"
@@ -1616,72 +1602,71 @@ msgstr "Emoji - {category}"
 #: /src/modules/chat/tokenizers.jsx:1105:51
 #, icu-message-format, lp-defaults:"{\"name\":\"6Head\"}"
 msgid "tooltip.emote"
-msgstr "иЎЁжғ…з¬Ұиҷҹпјҡ{name}"
+msgstr "表情符號：{name}"
 
 #: /src/modules/chat/tokenizers.jsx:100:12
 #, icu-message-format
 msgid "tooltip.error"
-msgstr "зҷјз”ҹйҢҜиӘӨгҖӮпјҲ{error}пјү"
+msgstr "發生錯誤。（{error}）"
 
 #: /src/modules/chat/tokenizers.jsx:60:14
 #, icu-message-format, lp-defaults:"{\"url\":\"https://www.twitch.tv/products/pangaeapanga/ticket\"}"
 msgid "tooltip.link-destination"
-msgstr "зӣ®жЁҷз¶ІеқҖпјҡ{url}"
+msgstr "目標網址：{url}"
 
 #: /src/modules/chat/tokenizers.jsx:68:14
 #, icu-message-format, lp-defaults:"{\"reasons\":\"malware\"}"
 msgid "tooltip.link-unsafe"
-msgstr ""
-"иӯҰе‘Ҡпјҡе‘ўеҖӢз¶ІеқҖе·Іиў«д»ҘдёӢдҫҶжәҗжЁҷиЁҳзӮәеҸҜиғҪжңүе®іпјҡ{reasons}"
+msgstr "警告：呢個網址已被以下來源標記為可能有害：{reasons}"
 
 #, icu-message-format
 msgid "tooltip.link.urls"
-msgstr "зҖҸиҰҪйҒҺеҳ…з¶ІеқҖ"
+msgstr "瀏覽過嘅網址"
 
 #, icu-message-format, lp-defaults:"{\"err\":\"TypeError: Something bad happened in JavaScript land.\"}"
 msgid "tooltip.render-error"
 msgstr ""
-"йЎҜзӨәе‘ўеҖӢе·Ҙе…·жҸҗзӨәжҷӮеҮәйҢҜгҖӮ\n"
+"顯示呢個工具提示時出錯。\n"
 "{err}"
 
 #, icu-message-format
 msgid "tooltip.shift-detail"
-msgstr "пјҲжҢүдҪҸ Shift жҹҘзңӢи©іжғ…пјү"
+msgstr "（按住 Shift 查看詳情）"
 
 #: /src/sites/twitch-twilight/modules/video_chat/index.jsx:298:11
 #, icu-message-format
 msgid "video-chat.jump"
-msgstr "и·іиҪүиҮіеҪұзүҮ"
+msgstr "跳轉至影片"
 
 #: /src/sites/twitch-twilight/modules/video_chat/index.jsx:255:46
 #, icu-message-format
 msgid "video-chat.reply"
-msgstr "еӣһиҰҶ"
+msgstr "回覆"
 
 #: /src/sites/twitch-twilight/modules/video_chat/index.jsx:310:11
 #, icu-message-format
 msgid "video-chat.show-more"
-msgstr "йЎҜзӨәжӣҙеӨҡеӣһиҰҶ..."
+msgstr "顯示更多回覆..."
 
 #: /src/sites/twitch-twilight/modules/video_chat/index.jsx:258:10
 #, icu-message-format
 msgid "video-chat.time"
-msgstr "{time,humantime} еүҚ"
+msgstr "{time,humantime} 前"
 
 #: /src/sites/twitch-twilight/modules/channel_bar.jsx:105
 #, icu-message-format, lp-defaults:"{\"date\":\"2019-05-30T02:30:12.000Z\"}"
 msgid "video.published-on"
-msgstr "зҷјдҪҲж–јпјҡ{date,date}"
+msgstr "發佈於：{date,date}"
 
 #: /src/modules/main_menu/components/link-tester.vue:293
 #, icu-message-format
 msgid "debug.link-provider.mid-embed"
-msgstr "йҒ©дёӯеөҢе…Ҙ"
+msgstr "適中嵌入"
 
 #: /src/modules/main_menu/components/link-tester.vue:353
 #, icu-message-format
 msgid "debug.link-provider.raw-length"
-msgstr "еҺҹе§Ӣй•·еәҰ"
+msgstr "原始長度"
 
 #: /src/modules/chat/rich_providers.js:111
 #: /src/modules/chat/rich_providers.js:114
@@ -1722,19 +1707,19 @@ msgstr "{length,duration} — {views,number} 次觀看數 — {date,datetime}"
 #: /src/addons.ts:527
 #, icu-message-format
 msgid "addons.reload.toast"
-msgstr "е·ІйҮҚж–°ијүе…Ҙйҷ„еҠ зө„д»¶"
+msgstr "已重新載入附加組件"
 
 #: /src/addons.ts:485
 #: /src/addons.ts:512
 #, icu-message-format
 msgid "addons.reload.toast-error"
-msgstr "йҮҚж–°ијүе…Ҙйҷ„еҠ зө„д»¶жҷӮеҮәйҢҜ"
+msgstr "重新載入附加組件時出錯"
 
 #: /src/addons.ts:512
 #, icu-message-format
 msgid "addons.reload.toast-error.reload"
 msgstr ""
-"з„Ўжі•зӮәйҷ„еҠ зө„д»¶ \"{addon_id}\" ијүе…Ҙж–°жЁЎзө„пјҡ\n"
+"無法為附加組件「{addon_id}」載入新模組：\n"
 "\n"
 "{error}"
 
@@ -1742,292 +1727,285 @@ msgstr ""
 #, icu-message-format
 msgid "addons.reload.toast-error.unload"
 msgstr ""
-"з„Ўжі•зӮәйҷ„еҠ зө„д»¶ \"{addon_id}\" еҚёијүзҸҫжңүжЁЎзө„пјҡ\n"
+"無法為附加組件「{addon_id}」卸載現有模組：\n"
 "\n"
 "{error}"
 
 #: /src/addons.ts:527
 #, icu-message-format
 msgid "addons.reload.toast.text"
-msgstr "е·ІжҲҗеҠҹе–ә {duration}ms е…§йҮҚж–°ијүе…Ҙйҷ„еҠ зө„д»¶ \"{addon_id}\"гҖӮ"
+msgstr "已成功喺 {duration}ms 內重新載入附加組件「{addon_id}」。"
 
 #: /src/modules/main_menu/components/async-text.vue:12
 #, icu-message-format
 msgid "async-text.uploading"
-msgstr "дёҠеӮідёӯ..."
+msgstr "上傳中..."
 
 #: /src/modules/chat/badges.jsx:1366
 #, icu-message-format
 msgid "badges.subwoofer.lifetime"
-msgstr "зөӮиә« Subwoofer"
+msgstr "終身 Subwoofer"
 
 #: /src/modules/chat/badges.jsx:1368
 #, icu-message-format
 msgid "badges.subwoofer.months"
-msgstr "({count, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}})"
+msgstr "（{count, plural, one {# 個月} other {# 個月}}）"
 
 #: /src/modules/chat/link_providers.js:317
 #, icu-message-format, lp-defaults:"{\"game\":\"Doom Eternal\"}"
 msgctxt "/lib/resolvers/twitch.js:347"
 msgid "cards.user.streaming"
-msgstr "е–әеәҰзӣҙж’ӯ {game}"
+msgstr "喺度直播 {game}"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:674
 #, icu-message-format
 msgid "chat.acting"
-msgstr "еҹ·иЎҢж“ҚдҪңдёӯ"
+msgstr "執行操作中"
 
 #: /src/modules/chat/actions/types.jsx:303
 #, icu-message-format
 msgid "chat.actions.chat.desc.current"
-msgstr "зӣ®еүҚй »йҒ“"
+msgstr "目前頻道"
 
 #: /src/modules/chat/actions/types.jsx:296
 #, icu-message-format
 msgid "chat.actions.chat.desc.paste"
-msgstr "иІјдёҠеҲ°иҒҠеӨ©е®Өпјҡ{cmd}"
+msgstr "貼上到聊天室：{cmd}"
 
 #: /src/modules/chat/actions/types.jsx:300
 #, icu-message-format
 msgid "chat.actions.chat.desc.target"
-msgstr "е–ә {target} зҷјйҖҒпјҡ{cmd}"
+msgstr "喺 {target} 發送：{cmd}"
 
 #: /src/modules/chat/actions/types.jsx:322
 #, icu-message-format
 msgid "chat.actions.chat.with-target"
-msgstr "е–әй »йҒ“ {target} еҳ…иҒҠеӨ©е®ӨжҢҮд»Ө"
+msgstr "喺頻道 {target} 嘅聊天室指令"
 
 #: /src/modules/chat/actions/types.jsx:182
 #: /src/modules/chat/actions/types.jsx:208
 #, icu-message-format
 msgid "chat.actions.copy_message"
-msgstr "иӨҮиЈҪиЁҠжҒҜ"
+msgstr "複製訊息"
 
 #: /src/modules/chat/actions/types.jsx:182
 #, icu-message-format
 msgid "chat.actions.copy_message.desc"
-msgstr "з•ҖдҪ еҝ«йҖҹе°ҮиҒҠеӨ©е®ӨиЁҠжҒҜиӨҮиЈҪеҲ°еүӘиІјз°ҝгҖӮ"
+msgstr "俾你快速將聊天室訊息複製到剪貼簿。"
 
 #: /src/modules/chat/actions/types.jsx:587
 #, icu-message-format
 msgid "chat.actions.mod"
-msgstr "иЁӯзӮәз®ЎзҗҶе“Ў"
+msgstr "設為管理員"
 
 #: /src/modules/chat/actions/types.jsx:600
 #, icu-message-format
 msgid "chat.actions.mod.tooltip"
-msgstr "е°Ү {user.login} иЁӯзӮәз®ЎзҗҶе“Ў"
+msgstr "將 {user.login} 設為管理員"
 
 #: /src/modules/chat/actions/types.jsx:11
 #: /src/modules/chat/actions/types.jsx:31
 #, icu-message-format
 msgid "chat.actions.pin"
-msgstr "зҪ®й Ӯе‘ўжўқиЁҠжҒҜ"
+msgstr "置頂呢條訊息"
 
 #: /src/modules/chat/actions/types.jsx:29
 #, icu-message-format
 msgid "chat.actions.pin.already"
-msgstr "е‘ўжўқиЁҠжҒҜе·Із¶“зҪ®й Ӯе’—гҖӮ"
+msgstr "呢條訊息已經置頂咗。"
 
 #: /src/modules/chat/actions/types.jsx:11
 #, icu-message-format
 msgid "chat.actions.pin.desc"
-msgstr "еҰӮжһңдҪ дҝӮз®ЎзҗҶе“ЎпјҢе°ұеҸҜд»ҘзҪ®й ӮиҒҠеӨ©е®ӨиЁҠжҒҜгҖӮ"
+msgstr "如果你係管理員，就可以置頂聊天室訊息。"
 
 #: /src/modules/chat/actions/types.jsx:708
 #, icu-message-format
 msgid "chat.actions.toggle_profile"
-msgstr "еҲҮжҸӣиЁӯе®ҡжӘ”"
+msgstr "切換設定檔"
 
 #: /src/modules/chat/actions/types.jsx:758
 #, icu-message-format
 msgid "chat.actions.toggle_profile.tooltip"
-msgstr "еҲҮжҸӣиЁӯе®ҡжӘ”пјҡ{name}"
+msgstr "切換設定檔：{name}"
 
 #: /src/modules/chat/actions/types.jsx:622
 #, icu-message-format
 msgid "chat.actions.unmod"
-msgstr "з§»йҷӨз®ЎзҗҶе“Ў"
+msgstr "移除管理員"
 
 #: /src/modules/chat/actions/types.jsx:635
 #, icu-message-format
 msgid "chat.actions.unmod.tooltip"
-msgstr "з§»йҷӨ {user.login} еҳ…з®ЎзҗҶе“Ўж¬Ҡйҷҗ"
+msgstr "移除 {user.login} 嘅管理員權限"
 
 #: /src/modules/chat/actions/types.jsx:388
 #, icu-message-format
 msgid "chat.actions.warn"
-msgstr "иӯҰе‘Ҡз”ЁжҲ¶"
+msgstr "警告用戶"
 
 #: /src/modules/chat/actions/types.jsx:408
 #, icu-message-format
 msgid "chat.actions.warn.tooltip"
-msgstr "иӯҰе‘Ҡ {user.login}"
+msgstr "警告 {user.login}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:506
 #, icu-message-format
 msgid "chat.announcement"
-msgstr "е…¬е‘Ҡ"
+msgstr "公告"
 
 #: /src/modules/chat/index.js:1628
 #, icu-message-format
 msgid "chat.command.reload"
-msgstr ""
-"йҮҚж–°ијүе…Ҙ FFZ еҗҢйҷ„еҠ зө„д»¶еҳ…иҒҠеӨ©е®Өж•ёж“ҡпјҲиЎЁжғ…з¬ҰиҷҹгҖҒеҫҪз« "
-"зӯүпјү"
+msgstr "重新載入 FFZ 同附加組件嘅聊天室數據（表情符號、徽章等）"
 
 #: /src/modules/chat/index.js:1652
 #, icu-message-format
 msgid "chat.command.reload.done"
-msgstr "FFZ е·Із¶“е®ҢжҲҗйҮҚж–°ијүе…Ҙж•ёж“ҡгҖӮпјҲдҫҶжәҗпјҡ{list}пјү"
+msgstr "FFZ 已經完成重新載入數據。（來源：{list}）"
 
 #: /src/modules/chat/index.js:1642
 #, icu-message-format
 msgid "chat.command.reload.starting"
-msgstr "FFZ жӯЈеңЁйҮҚж–°ијүе…Ҙж•ёж“ҡ..."
+msgstr "FFZ 正在重新載入數據..."
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:2977
 #, icu-message-format
 msgid "chat.ffz-command.invalid"
-msgstr "еҶҮе‘ўеҖӢжҢҮд»Өпјҡ/ffz:{subcmd}"
+msgstr "冇呢個指令：/ffz:{subcmd}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:485
 #, icu-message-format
 msgid "chat.ftc-message"
-msgstr "йҰ–ж¬ЎзҷјиЁҖи§Җзңҫ"
+msgstr "首次發言觀眾"
 
 #: /src/modules/chat/tokenizers.jsx:2297
 #, icu-message-format
 msgid "chat.gif.report"
-msgstr "иҲүе ұ GIF"
+msgstr "舉報 GIF"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:171
 #, icu-message-format
 msgid "chat.hype-chat"
-msgstr "зҷјйҖҒе’—еғ№еҖј {amount} еҳ… Hype ChatпјҒ"
+msgstr "發送咗價值 {amount} 嘅 Hype Chat！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:159
 #, icu-message-format
 msgid "chat.hype-chat.user"
-msgstr "{user} зҷјйҖҒе’—еғ№еҖј {amount} еҳ… Hype ChatпјҒ"
+msgstr "{user} 發送咗價值 {amount} 嘅 Hype Chat！"
 
 #: /src/sites/twitch-twilight/modules/chat/scroller.js:711
 #, icu-message-format
 msgid "chat.paused.unread"
-msgstr "{count, plural, one {# жўқж–°иЁҠжҒҜ} other {# жўқж–°иЁҠжҒҜ}}"
+msgstr "{count, plural, one {# 條新訊息} other {# 條新訊息}}"
 
 #: /src/sites/twitch-twilight/modules/chat/points.js:51
 #, icu-message-format
 msgid "chat.points.animated"
-msgstr "иЁҠжҒҜзү№ж•Ҳ"
+msgstr "訊息特效"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:567
 #, icu-message-format
 msgid "chat.raid.notice"
-msgstr "{user} её¶дҪҸ {count} дҪҚи§ҖзңҫеҡҹзӘҒиҘІпјҲRaidпјүпјҒ"
+msgstr "{user} 帶住 {count} 位觀眾嚟突襲（Raid）！"
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:1426
 #, icu-message-format
 msgid "chat.reconnect"
-msgstr "FFZ жӯЈеңЁеј·еҲ¶йҮҚж–°йҖЈз·ҡиҒҠеӨ©е®Ө..."
+msgstr "FFZ 正在強制重新連線聊天室..."
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:1421
 #, icu-message-format
 msgid "chat.reconnect.unable"
-msgstr "FFZ з„Ўжі•еј·еҲ¶йҮҚж–°йҖЈз·ҡиҒҠеӨ©е®ӨгҖӮ"
+msgstr "FFZ 無法強制重新連線聊天室。"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:813
 #, icu-message-format
 msgid "chat.reply.bad-user"
-msgstr "з„Ўж•Ҳз”ЁжҲ¶пјҢжҲ–иҖ…еҶҮе·ІзҹҘиЁҠжҒҜеҸҜд»ҘеӣһиҰҶгҖӮ"
+msgstr "無效用戶，或者冇已知訊息可以回覆。"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:1014
 #: /src/sites/twitch-twilight/modules/chat/line.js:1351
 #: /src/sites/twitch-twilight/modules/chat/line.js:1361
 #, icu-message-format
 msgid "chat.sent-from-source"
-msgstr "дҫҶиҮӘ {source}"
+msgstr "來自 {source}"
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:3885
 #, icu-message-format
 msgid "chat.shared-chat.welcome"
 msgstr ""
-"FrankerFaceZпјҡе‘ўеҖӢдҝӮе…ұдә«иҒҠеӨ©е®ӨпјҲShared ChatпјүпјҢдҝӮ Twitch е°"
-"ҮеӨҡеҖӢзӣҙж’ӯиҒҠеӨ©е®ӨеҗҲдҪөзӮәдёҖеҳ…ж–°еҠҹиғҪгҖӮFrankerFaceZ еҳ…ж”ҜжҸҙд»Іе–"
-"әж—©жңҹйҡҺж®өпјҢйғЁеҲҶиЁҠжҒҜеҳ…йЎҜзӨәеҸҜиғҪе””еӨӘжә–зўәпјҢе””еҘҪж„ҸжҖқйҖ "
-"жҲҗдёҚдҫҝпјҒ"
+"FrankerFaceZ：呢個係共享聊天室（Shared Chat），係 Twitch 將多個直播聊天室合併"
+"為一嘅新功能。FrankerFaceZ 嘅支援仲喺早期階段，部分訊息嘅顯示可能唔太準確，唔"
+"好意思造成不便！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:603
 #, icu-message-format
 msgid "chat.shoutout"
-msgstr "еӨ§иҒІжҺЁи–ҰпјҲShoutoutпјүпјҒ"
+msgstr "大聲推薦（Shoutout）！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:610
 #, icu-message-format
 msgid "chat.shoutout.body"
-msgstr "е·ІжҺЁи–Ұз•Җ {user}"
+msgstr "已推薦 {user}"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:257
 #, icu-message-format
 msgid "chat.sub.main-multi"
-msgstr ""
-"{user} й җе…ҲиЁӮй–ұе’— {multi, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}} еҳ… "
-"{plan}гҖӮ "
+msgstr "{user} 預先訂閱咗 {multi, plural, one {# 個月} other {# 個月}} 嘅 {plan}。 "
 
 #: /src/modules/chat/warn-editor.vue:4
 #, icu-message-format
 msgid "chat.warn.editing"
-msgstr "иӯҰе‘Ҡ {user.login}..."
+msgstr "警告 {user.login}..."
 
 #: /src/modules/chat/warn-editor.vue:16
 #, icu-message-format
 msgid "chat.warn.reason"
-msgstr "еҺҹеӣ"
+msgstr "原因"
 
 #: /src/modules/chat/warn-editor.vue:24
 #, icu-message-format
 msgid "chat.warn.reason-placeholder"
-msgstr "ијёе…ҘеҺҹеӣ ..."
+msgstr "輸入原因..."
 
 #: /src/modules/chat/warn-editor.vue:37
 #, icu-message-format
 msgid "chat.warn.send"
-msgstr "иӯҰе‘Ҡ"
+msgstr "警告"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:539
 #, icu-message-format
 msgid "chat.watch-streak.body"
-msgstr ""
-"{user} зӣ®еүҚе·Із¶“йҖЈзәҢи§ҖзңӢ {streak, plural, one {# е ҙ} other {# е ҙ}}"
-"зӣҙж’ӯпјҒ"
+msgstr "{user} 目前已經連續觀看 {streak, plural, one {# 場} other {# 場}}直播！"
 
 #: /src/sites/twitch-twilight/modules/chat/line.js:523
 #, icu-message-format
 msgid "chat.watch-streak.header"
-msgstr "{icon}йҒ”жҲҗйҖЈзәҢи§ҖзңӢзҙҖйҢ„ {points_icon}+{copo}"
+msgstr "{icon}達成連續觀看紀錄 {points_icon}+{copo}"
 
 #: /src/modules/chat/link_providers.js:98
 #, icu-message-format
 msgctxt "/lib/resolvers/twitch.js:138"
 msgid "clip.desc.1"
-msgstr "{user} еҳ…еүӘијҜ"
+msgstr "{user} 嘅剪輯"
 
 #: /src/modules/chat/link_providers.js:93
 #, icu-message-format, lp-defaults:"{\"user\":\"PangaeaPanga\",\"game\":\"Super Mario Maker 2\"}"
 msgctxt "/lib/resolvers/twitch.js:135"
 msgid "clip.desc.1.playing"
-msgstr "{user} е–әеәҰзҺ©з·Ҡ {game}"
+msgstr "{user} 喺度玩緊 {game}"
 
 #: /src/modules/chat/link_providers.js:123
 #, icu-message-format
 msgid "clip.desc.no-views"
-msgstr "з”ұ {curator} еүӘијҜ"
+msgstr "由 {curator} 剪輯"
 
 #: /src/modules/chat/link_providers.js:103
 #, icu-message-format
 msgctxt "/lib/resolvers/twitch.js:143"
 msgid "clip.unknown"
-msgstr "жңӘзҹҘ"
+msgstr "未知"
 
 #: /src/modules/emote_card/components/manage-ffz-collection.vue:34
 #, icu-message-format
@@ -2037,124 +2015,122 @@ msgstr "{count,number} / {limit,number}"
 #: /src/modules/main_menu/components/chat-tester.vue:94
 #, icu-message-format
 msgid "debug.chat-tester.capture-chat"
-msgstr "ж“·еҸ–иҒҠеӨ©е®ӨиЁҠжҒҜ"
+msgstr "擷取聊天室訊息"
 
 #: /src/modules/main_menu/components/chat-tester.vue:128
 #, icu-message-format
 msgid "debug.chat-tester.capture-pubsub"
-msgstr "ж“·еҸ– PubSub"
+msgstr "擷取 PubSub"
 
 #: /src/modules/main_menu/components/chat-tester.vue:138
 #, icu-message-format
 msgid "debug.chat-tester.clear-log"
-msgstr "жё…йҷӨиЁҳйҢ„"
+msgstr "清除記錄"
 
 #: /src/modules/main_menu/components/chat-tester.vue:4
 #, icu-message-format
 msgid "debug.chat-tester.exclusive"
-msgstr "е–ӮпјҒе‘ўеҖӢеҠҹиғҪе–әе‘ўеәҰз”Ёе””еҲ°г—ҺпјҒ"
+msgstr "喂！呢個功能喺呢度用唔到㗎！"
 
 #: /src/modules/main_menu/components/chat-tester.vue:7
 #, icu-message-format
 msgid "debug.chat-tester.exclusive-explain"
 msgstr ""
-"з•¶ FFZ жҺ§еҲ¶дёӯеҝғеҪҲеҮәзӮәзҚЁз«ӢиҰ–зӘ—жҷӮпјҢе‘ўеҖӢеҠҹиғҪдҝӮз”Ёе””еҲ°еҳ…"
-"гҖӮдҪ йңҖиҰҒе–әзқҮеҲ°иҒҠеӨ©е®Өеҳ…иҰ–зӘ—е…ҘйқўдҪҝз”ЁгҖӮ"
+"當 FFZ 控制中心彈出為獨立視窗時，呢個功能係用唔到嘅。你需要喺睇到聊天室嘅視窗"
+"入面使用。"
 
 #: /src/modules/main_menu/components/chat-tester.vue:111
 #, icu-message-format
 msgid "debug.chat-tester.ignore-privmsg"
-msgstr "еҝҪз•Ҙ PRIVMSG"
+msgstr "忽略 PRIVMSG"
 
 #: /src/modules/main_menu/components/chat-tester.vue:11
 #, icu-message-format
 msgid "debug.chat-tester.message"
-msgstr "жё¬и©ҰиЁҠжҒҜ"
+msgstr "測試訊息"
 
 #: /src/modules/main_menu/components/chat-tester.vue:74
 #, icu-message-format
 msgid "debug.chat-tester.play"
-msgstr "ж’ӯж”ҫиЁҠжҒҜ"
+msgstr "播放訊息"
 
 #: /src/modules/main_menu/components/chat-tester.vue:180
 #, icu-message-format
 msgid "debug.chat-tester.replay"
-msgstr "йҮҚж’ӯ"
+msgstr "重播"
 
 #: /src/modules/main_menu/components/chat-tester.vue:64
 #, icu-message-format
 msgid "debug.chat-tester.replay-fix"
-msgstr "дҝ®жӯЈ ID еҗҢй »йҒ“"
+msgstr "修正 ID 同頻道"
 
 #: /src/modules/main_menu/components/graphql-inspect.vue:4
 #, icu-message-format
 msgid "debug.graphql.query"
-msgstr "жҹҘи©ўпјҡ"
+msgstr "查詢："
 
 #: /src/modules/chat/index.js:2900
 #, icu-message-format
 msgid "embed.tos-open-settings"
-msgstr "{link}й–Ӣе•ҹдҪ еҳ…иЁӯе®ҡгҖӮ"
+msgstr "{link}開啟你嘅設定。"
 
 #: /src/modules/chat/index.js:2908
 #, icu-message-format
 msgid "embed.tos-open-settings.click"
-msgstr "ж’іе‘ўеәҰ"
+msgstr "撳呢度"
 
 #: /src/modules/chat/index.js:2916
 #, icu-message-format
 msgid "embed.tos-settings"
-msgstr ""
-"й–Ӣе•ҹ FFZ жҺ§еҲ¶дёӯеҝғпјҢз„¶еҫҢеүҚеҫҖгҖҢиҒҠеӨ©е®Ө > е·Ҙе…·жҸҗзӨәгҖҚд»ҘеҗҢж„"
-"Ҹжўқж¬ҫгҖӮ"
+msgstr "開啟 FFZ 控制中心，然後前往「聊天室 > 工具提示」以同意條款。"
 
 #: /src/utilities/constants.ts:391
 #, icu-message-format
 msgid "embed.warn.youtube.agree"
-msgstr "дҝӮпјҢжҲ‘жҺҘеҸ— YouTube жңҚеӢҷжўқж¬ҫгҖӮ"
+msgstr "係，我接受 YouTube 服務條款。"
 
 #: /src/utilities/constants.ts:391
 #, icu-message-format
 msgid "embed.warn.youtube.links"
 msgstr ""
-"иҰҒзқҮ YouTube еөҢе…Ҙе…§е®№пјҢдҪ еҝ…й Ҳе…ҲеҗҢж„Ҹ YouTube еҳ…жңҚеӢҷжўқж¬ҫпјҡ\n"
-"* [жңҚеӢҷжўқж¬ҫ](https://www.youtube.com/t/terms)\n"
-"* [з§Ғйҡұж”ҝзӯ–](https://policies.google.com/privacy)"
+"要睇 YouTube 嵌入內容，你必須先同意 YouTube 嘅服務條款：\n"
+"* [服務條款](https://www.youtube.com/t/terms)\n"
+"* [私隱政策](https://policies.google.com/privacy)"
 
 #: /src/modules/chat/emoji.js:31
 #, icu-message-format
 msgid "emoji.category.component"
-msgstr "зө„д»¶"
+msgstr "組件"
 
 #: /src/modules/emote_card/components/card.vue:89
 #, icu-message-format
 msgid "emote-card.aliases"
-msgstr "еҲҘеҗҚпјҡ{aliases}"
+msgstr "別名：{aliases}"
 
 #: /src/modules/emote_card/components/card.vue:72
 #: /src/modules/emote_card/components/modifiers.vue:76
 #, icu-message-format
 msgid "emote-card.artist"
-msgstr "еүөдҪңиҖ…пјҡ{artist}"
+msgstr "創作者：{artist}"
 
 #: /src/modules/emote_card/index.jsx:235
 #, icu-message-format
 msgid "emote-card.bits"
-msgstr "{amount,number} е°ҸеҘҮй»һзҚҺеӢөпјҲ{source}пјү"
+msgstr "{amount,number} 小奇點獎勵（{source}）"
 
 #: /src/modules/emote_card/components/twitch-body.vue:45
 #, icu-message-format
 msgid "emote-card.bits.unlocked"
 msgstr ""
-"дҪ е·Із¶“йҖҸйҒҺе–ә {user} еҳ…й »йҒ“дҪҝз”Ё {count, plural, one {# еҖӢе°ҸеҘҮй»"
-"һ} other {# еҖӢе°ҸеҘҮй»һ}} и§ЈйҺ–е’—е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+"你已經透過喺 {user} 嘅頻道使用 {count, plural, one {# 個小奇點} other {# 個小"
+"奇點}} 解鎖咗呢個表情符號。"
 
 #: /src/modules/emote_card/components/twitch-body.vue:51
 #, icu-message-format
 msgid "emote-card.bits.upsell"
 msgstr ""
-"е–ә {user} еҳ…й »йҒ“еҶҚз”ЁеӨҡ {count, plural, one {# еҖӢе°ҸеҘҮй»һ} other {# "
-"еҖӢе°ҸеҘҮй»һ}}пјҢе°ұеҸҜд»Ҙж°ёд№…и§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹзҚҺеӢөгҖӮ"
+"喺 {user} 嘅頻道再用多 {count, plural, one {# 個小奇點} other {# 個小奇點}}，"
+"就可以永久解鎖呢個表情符號獎勵。"
 
 #: /src/modules/emote_card/components/card.vue:114
 #: /src/modules/emote_card/components/card.vue:115
@@ -2163,54 +2139,54 @@ msgstr ""
 #: /src/modules/link_card/components/card.vue:99
 #, icu-message-format
 msgid "emote-card.close"
-msgstr "й—ңй–ү"
+msgstr "關閉"
 
 #: /src/modules/emote_card/components/manage-ffz.vue:35
 #, icu-message-format
 msgid "emote-card.error"
-msgstr "ијүе…Ҙж•ёж“ҡжҷӮеҮәйҢҜгҖӮ"
+msgstr "載入數據時出錯。"
 
 #: /src/modules/emote_card/components/card.vue:247
 #, icu-message-format
 msgid "emote-card.fav"
-msgstr "ж”¶и—Ҹе‘ўеҖӢиЎЁжғ…з¬Ұиҷҹ"
+msgstr "收藏呢個表情符號"
 
 #: /src/modules/emote_card/components/twitch-body.vue:59
 #, icu-message-format
 msgid "emote-card.follow.unlocked"
-msgstr "дҪ е·Із¶“йҖҸйҒҺиҝҪйҡЁ {user} еҳ…й »йҒ“и§ЈйҺ–е’—е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "你已經透過追隨 {user} 嘅頻道解鎖咗呢個表情符號。"
 
 #: /src/modules/emote_card/components/twitch-body.vue:64
 #, icu-message-format
 msgid "emote-card.follow.upsell"
 msgstr ""
-"иҝҪйҡЁ {user} еҳ…й »йҒ“еҚіеҸҜдҪҝз”Ё{emotes, plural, one {дҪўе“Ӣеҳ…иЎЁжғ…з¬"
-"Ұиҷҹ} other {дҪўе“Ӣеҳ… # еҖӢиЎЁжғ…з¬Ұиҷҹ}}пјҢеҢ…жӢ¬пјҡ"
+"追隨 {user} 嘅頻道即可使用{emotes, plural, one {佢哋嘅表情符號} other {佢哋"
+"嘅 # 個表情符號}}，包括："
 
 #: /src/modules/emote_card/components/manage-ffz-collection.vue:74
 #, icu-message-format
 msgid "emote-card.in-collection"
-msgstr "е‘ўеҖӢиЎЁжғ…з¬Ұиҷҹе–әе‘ўеҖӢж”¶и—ҸеӨҫе…ҘйқўгҖӮ"
+msgstr "呢個表情符號喺呢個收藏夾入面。"
 
 #: /src/modules/emote_card/components/twitch-body.vue:16
 #, icu-message-format
 msgid "emote-card.live"
-msgstr "зӣҙж’ӯдёӯ"
+msgstr "直播中"
 
 #: /src/modules/emote_card/components/card.vue:35
 #, icu-message-format
 msgid "emote-card.loading"
-msgstr "ијүе…Ҙдёӯ..."
+msgstr "載入中..."
 
 #: /src/modules/emote_card/components/manage-ffz.vue:12
 #, icu-message-format
 msgid "emote-card.manage"
-msgstr "з®ЎзҗҶжҲ‘еҳ…ж”¶и—ҸеӨҫ"
+msgstr "管理我嘅收藏夾"
 
 #: /src/modules/emote_card/components/modifiers.vue:11
 #, icu-message-format
 msgid "emote-card.modifiers"
-msgstr "дҝ®йЈҫз¬Ұ"
+msgstr "修飾符"
 
 #: /src/modules/emote_card/components/card.vue:129
 #: /src/modules/emote_card/components/card.vue:130
@@ -2218,199 +2194,191 @@ msgstr "дҝ®йЈҫз¬Ұ"
 #: /src/modules/link_card/components/card.vue:48
 #, icu-message-format
 msgid "emote-card.more"
-msgstr "жӣҙеӨҡ"
+msgstr "更多"
 
 #: /src/modules/emote_card/components/manage-ffz-collection.vue:76
 #, icu-message-format
 msgid "emote-card.not-in-collection"
-msgstr "е‘ўеҖӢиЎЁжғ…з¬Ұиҷҹе””е–әе‘ўеҖӢж”¶и—ҸеӨҫе…ҘйқўгҖӮ"
+msgstr "呢個表情符號唔喺呢個收藏夾入面。"
 
 #: /src/modules/emote_card/components/card.vue:56
 #: /src/modules/emote_card/components/modifiers.vue:60
 #, icu-message-format
 msgid "emote-card.owner"
-msgstr "ж“ҒжңүиҖ…пјҡ{owner}"
+msgstr "擁有者：{owner}"
 
 #: /src/modules/emote_card/components/report-form.vue:71
 #: /src/modules/emote_card/index.jsx:290
 #: /src/modules/emote_card/index.jsx:443
 #, icu-message-format
 msgid "emote-card.report"
-msgstr "иҲүе ұиЎЁжғ…з¬Ұиҷҹ"
+msgstr "舉報表情符號"
 
 #: /src/modules/emote_card/components/report-form.vue:47
 #, icu-message-format
 msgid "emote-card.report-details"
-msgstr ""
-"дҪ жӯЈеңЁеӣ зӮәгҖҢ{reason}гҖҚиҲүе ұе‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮи«Ӣе–әдёӢйқўијёе…Ҙд»»"
-"дҪ•иЈңе……и©іжғ…пјҡ"
+msgstr "你正在因為「{reason}」舉報呢個表情符號。請喺下面輸入任何補充詳情："
 
 #: /src/modules/emote_card/components/report-form.vue:78
 #, icu-message-format
 msgid "emote-card.report-why"
-msgstr "дҪ й»һи§ЈиҰҒжҸҗдәӨе‘ўеҖӢиҲүе ұпјҹ"
+msgstr "你點解要提交呢個舉報？"
 
 #: /src/modules/emote_card/components/report-form.vue:128
 #, icu-message-format
 msgid "emote-card.report.bully-harass"
-msgstr "ж¬әеҮҢжҲ–йЁ·ж“ҫ"
+msgstr "欺凌或騷擾"
 
 #: /src/modules/emote_card/components/report-form.vue:26
 #, icu-message-format
 msgid "emote-card.report.error"
-msgstr "жҸҗдәӨиҲүе ұжҷӮеҮәйҢҜгҖӮ"
+msgstr "提交舉報時出錯。"
 
 #: /src/modules/emote_card/components/report-form.vue:136
 #, icu-message-format
 msgid "emote-card.report.explicit"
-msgstr "иЈёйңІжҲ–иүІжғ…е…§е®№"
+msgstr "裸露或色情內容"
 
 #: /src/modules/emote_card/components/report-form.vue:132
 #, icu-message-format
 msgid "emote-card.report.hateful"
-msgstr "д»ҮжҒЁиЎҢзӮә"
+msgstr "仇恨行為"
 
 #: /src/modules/emote_card/components/report-form.vue:115
 #, icu-message-format
 msgid "emote-card.report.next"
-msgstr "дёӢдёҖжӯҘ"
+msgstr "下一步"
 
 #: /src/modules/emote_card/components/report-form.vue:15
 #, icu-message-format
 msgid "emote-card.report.no-user"
 msgstr ""
-"е””еҘҪж„ҸжҖқпјҢдҪ дјјд№ҺеҶҮ FrankerFaceZ еёіжҲ¶жҲ–иҖ…жңӘзҷ»е…ҘгҖӮдҪ йңҖиҰҒж“"
-"Ғжңү FFZ еёіжҲ¶е…ҲеҸҜд»ҘжҸҗдәӨиҲүе ұгҖӮ"
+"唔好意思，你似乎冇 FrankerFaceZ 帳戶或者尚未登入。你需要擁有 FFZ 帳戶先可以提"
+"交舉報。"
 
 #: /src/modules/emote_card/components/report-form.vue:140
 #, icu-message-format
 msgid "emote-card.report.other"
-msgstr "е…¶д»–"
+msgstr "其他"
 
 #: /src/modules/emote_card/components/report-form.vue:57
 #, icu-message-format
 msgid "emote-card.report.placeholder"
-msgstr "е–әе‘ўеәҰијёе…ҘиҲүе ұиЁҠжҒҜгҖӮ"
+msgstr "喺呢度輸入舉報訊息。"
 
 #: /src/modules/emote_card/components/report-form.vue:31
 #, icu-message-format
 msgid "emote-card.report.success"
-msgstr "дҪ еҳ…иҲүе ұе·ІжҲҗеҠҹжҸҗдәӨгҖӮ"
+msgstr "你嘅舉報已成功提交。"
 
 #: /src/modules/emote_card/index.jsx:215
 #, icu-message-format
 msgid "emote-card.sub"
-msgstr "еұӨзҙҡ {tier} иЁӮй–ұиЎЁжғ…з¬ҰиҷҹпјҲ{source}пјү"
+msgstr "層級 {tier} 訂閱表情符號（{source}）"
 
 #: /src/modules/emote_card/components/twitch-body.vue:99
 #, icu-message-format
 msgid "emote-card.sub-button"
-msgstr "иЁӮй–ұ"
+msgstr "訂閱"
 
 #: /src/modules/emote_card/components/twitch-body.vue:22
 #, icu-message-format
 msgid "emote-card.sub.unlocked"
-msgstr ""
-"дҪ е·Із¶“йҖҸйҒҺд»ҘеұӨзҙҡ {tier} иЁӮй–ұ {user} еҳ…й »йҒ“и§ЈйҺ–е’—е‘ўеҖӢиЎЁжғ…з"
-"¬ҰиҷҹгҖӮ"
+msgstr "你已經透過以層級 {tier} 訂閱 {user} 嘅頻道解鎖咗呢個表情符號。"
 
 #: /src/modules/emote_card/components/twitch-body.vue:28
 #, icu-message-format
 msgid "emote-card.sub.upsell"
 msgstr ""
-"иЁӮй–ұ {user} еҳ…й »йҒ“еҚіеҸҜдҪҝз”Ё {emote} д»ҘеҸҠ{emotes, plural, one {еҸҰеӨ"
-"– # еҖӢиЎЁжғ…з¬Ұиҷҹ} other {еҸҰеӨ– # еҖӢиЎЁжғ…з¬Ұиҷҹ}}пјҢеҢ…жӢ¬пјҡ"
+"訂閱 {user} 嘅頻道即可使用 {emote} 以及{emotes, plural, one {另外 # 個表情符"
+"號} other {另外 # 個表情符號}}，包括："
 
 #: /src/modules/emote_card/components/twitch-body.vue:35
 #, icu-message-format
 msgid "emote-card.sub.upsell-tier"
 msgstr ""
-"д»ҘеұӨзҙҡ {tier} иЁӮй–ұ {user} еҳ…й »йҒ“еҚіеҸҜдҪҝз”Ё {emote} д»ҘеҸҠ{emotes, "
-"plural, one {еҸҰеӨ– # еҖӢиЎЁжғ…з¬Ұиҷҹ} other {еҸҰеӨ– # еҖӢиЎЁжғ…з¬Ұиҷҹ}}пјҢеҢ"
-"…жӢ¬пјҡ"
+"以層級 {tier} 訂閱 {user} 嘅頻道即可使用 {emote} 以及{emotes, plural, one {另"
+"外 # 個表情符號} other {另外 # 個表情符號}}，包括："
 
 #: /src/modules/emote_card/index.jsx:451
 #, icu-message-format
 msgid "emote-card.view-external"
-msgstr "е–ә {source} дёҠжӘўиҰ–"
+msgstr "喺 {source} 上檢視"
 
 #: /src/modules/emote_card/index.jsx:436
 #, icu-message-format
 msgid "emote-card.view-on-ffz"
-msgstr "е–ә FrankerFaceZ дёҠжӘўиҰ–"
+msgstr "喺 FrankerFaceZ 上檢視"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3296
 #, icu-message-format
 msgid "emote-menu.effects"
-msgstr "иЎЁжғ…з¬Ұиҷҹзү№ж•Ҳ"
+msgstr "表情符號特效"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1206
 #, icu-message-format
 msgid "emote-menu.emote-subwoofer"
-msgstr "жҲҗзӮә FFZ Subwoofer еҚіеҸҜи§ЈйҺ–е‘ўеҖӢиЎЁжғ…з¬ҰиҷҹгҖӮ"
+msgstr "成為 FFZ Subwoofer 即可解鎖呢個表情符號。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1307
 #, icu-message-format
 msgid "emote-menu.ffz-unlock"
-msgstr "е‘ўеҖӢеҠҹиғҪеҸӘдҫӣ FFZ Subwoofer дҪҝз”ЁгҖӮ"
+msgstr "呢個功能只供 FFZ Subwoofer 使用。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1329
 #, icu-message-format
 msgid "emote-menu.free-sub"
-msgstr "дҪҝз”ЁжҲ‘еҳ…е…ҚиІ»жңҲд»Ҫ"
+msgstr "使用我嘅免費月份"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1314
 #, icu-message-format
 msgid "emote-menu.free-sub.about"
-msgstr ""
-"еӨҡи¬қдҪ дёҖзӣҙд»Ҙеҡҹе°ҚжҲ‘е“Ӣеҳ…ж”ҜжҢҒпјҢдҪ еҸҜд»Ҙе…ҚиІ»зҚІеҫ—дёҖеҖӢжңҲеҳ… "
-"FFZ Subwoofer иіҮж јгҖӮ"
+msgstr "多謝你一直以嚟對我哋嘅支持，你可以免費獲得一個月嘅 FFZ Subwoofer 資格。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1691
 #, icu-message-format
 msgid "emote-menu.gif-cooldown"
-msgstr "дҪ еҸҜд»Ҙе–ә {seconds} з§’еҫҢеҶҚзҷјйҖҒдёӢдёҖеҖӢ GIFгҖӮ"
+msgstr "你可以喺 {seconds} 秒後再發送下一個 GIF。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:911
 #, icu-message-format
 msgid "emote-menu.gif-empty"
-msgstr "жҗөе””еҲ° GIFгҖӮ"
+msgstr "搵唔到 GIF。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1693
 #, icu-message-format
 msgid "emote-menu.gif-failed"
-msgstr "з„Ўжі•зҷјйҖҒи©І GIFпјҢи«Ӣи©ҰдёӢе…¶д»– GIFгҖӮ"
+msgstr "無法發送該 GIF，請試下其他 GIF。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:906
 #, icu-message-format
 msgid "emote-menu.gif-loading"
-msgstr "ијүе…Ҙдёӯ..."
+msgstr "載入中..."
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:926
 #, icu-message-format
 msgid "emote-menu.gif-send"
-msgstr "зҷјйҖҒ"
+msgstr "發送"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:1695
 #, icu-message-format
 msgid "emote-menu.gif-unavailable"
-msgstr "GIF еҠҹиғҪжҡ«жҷӮз„Ўжі•дҪҝз”ЁгҖӮ"
+msgstr "GIF 功能暫時無法使用。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:938
 #, icu-message-format
 msgid "emote-menu.gif-upsell"
-msgstr ""
-"еұӨзҙҡ 2 жҲ–д»ҘдёҠеҳ…иЁӮй–ұиҖ…дҫқе®¶еҸҜд»Ҙе–әе‘ўеҖӢиҒҠеӨ©е®ӨзҷјйҖҒ GIFпјҒ"
+msgstr "層級 2 或以上嘅訂閱者依家可以喺呢個聊天室發送 GIF！"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:941
 #, icu-message-format
 msgid "emote-menu.gif-upsell.about"
-msgstr "з”ұеҜҰжіҒдё»е•ҹз”ЁпјҢйҡЁжҷӮеҸҜиғҪжңғи®ҠжӣҙжҲ–еҸ–ж¶ҲгҖӮ"
+msgstr "由實況主啟用，隨時可能會變更或取消。"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:951
 #, icu-message-format
 msgid "emote-menu.gif-upsell.button"
-msgstr "иЁӮй–ұеұӨзҙҡ 2 д»Ҙи§ЈйҺ–"
+msgstr "訂閱層級 2 以解鎖"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3339
 #, icu-message-format
@@ -2420,221 +2388,217 @@ msgstr "GIF"
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:3223
 #, icu-message-format
 msgid "emote-menu.search-gifs"
-msgstr "жҗңе°Ӣ GIPHY"
+msgstr "搜尋 GIPHY"
 
 #: /src/sites/twitch-twilight/modules/chat/emote_menu.jsx:2862
 #, icu-message-format
 msgid "emote-menu.source-set"
-msgstr "{channel} еҳ…иЎЁжғ…з¬Ұиҷҹ"
+msgstr "{channel} 嘅表情符號"
 
 #: /src/modules/main_menu/components/emote-priorities.vue:62
 #, icu-message-format
 msgid "emote-source.unknown"
-msgstr "жңӘзҹҘпјҲ{id}пјү"
+msgstr "未知（{id}）"
 
 #: /src/modules/chat/emotes.js:1218
 #, icu-message-format
 msgid "emote-updates.added"
 msgstr ""
-"е·Іе°Ү{count, plural, one {иЎЁжғ…з¬Ұиҷҹ {emotes}} other {иЎЁжғ…з¬Ұиҷҹ "
-"{emotes}}}ж–°еўһиҮі {set}гҖӮ"
+"已將{count, plural, one {表情符號 {emotes}} other {表情符號 {emotes}}}新增至 "
+"{set}。"
 
 #: /src/modules/chat/emotes.js:1225
 #, icu-message-format
 msgid "emote-updates.modified"
 msgstr ""
-"е·Іе–ә {set} е…Ҙйқўжӣҙж–°{count, plural, one {иЎЁжғ…з¬Ұиҷҹ {emotes}} other "
-"{иЎЁжғ…з¬Ұиҷҹ {emotes}}}гҖӮ"
+"已喺 {set} 入面更新{count, plural, one {表情符號 {emotes}} other {表情符號 "
+"{emotes}}}。"
 
 #: /src/modules/chat/emotes.js:1232
 #, icu-message-format
 msgid "emote-updates.removed"
 msgstr ""
-"е·Іеҫһ {set} е…Ҙйқўз§»йҷӨ{count, plural, one {иЎЁжғ…з¬Ұиҷҹ {emotes}} other "
-"{иЎЁжғ…з¬Ұиҷҹ {emotes}}}гҖӮ"
+"已從 {set} 入面移除{count, plural, one {表情符號 {emotes}} other {表情符號 "
+"{emotes}}}。"
 
 #: /src/modules/chat/tokenizers.jsx:1795
 #, icu-message-format
 msgid "emote.artist"
-msgstr "еүөдҪңиҖ…пјҡ{artist}"
+msgstr "創作者：{artist}"
 
 #: /src/modules/chat/tokenizers.jsx:1593
 #: /src/modules/chat/tokenizers.jsx:1599
 #: /src/modules/emote_card/components/card.vue:46
 #, icu-message-format
 msgid "emote.original-name"
-msgstr "еҗҚзЁұпјҡ{name}"
+msgstr "名稱：{name}"
 
 #: /src/modules/chat/tokenizers.jsx:1562
 #: /src/modules/emote_card/index.jsx:245
 #, icu-message-format
 msgid "emote.points"
-msgstr "еҝ иӘ й»һж•ёиЎЁжғ…з¬Ұиҷҹ"
+msgstr "忠誠點數表情符號"
 
 #: /src/sites/twitch-twilight/modules/featured-follow.vue:72
 #, icu-message-format
 msgid "featured-follow.button.follow"
-msgstr "иҝҪйҡЁ"
+msgstr "追隨"
 
 #: /src/sites/twitch-twilight/modules/featured-follow.vue:32
 #, icu-message-format
 msgid "featured-follow.error"
-msgstr "зҷјз”ҹйҢҜиӘӨгҖӮ"
+msgstr "發生錯誤。"
 
 #: /src/sites/twitch-twilight/modules/featured-follow.vue:105
 #, icu-message-format
 msgid "featured-follow.notify.off"
-msgstr "йҖҡзҹҘзӣ®еүҚе·ІеҒңз”ЁгҖӮж’ідёҖдёӢеҚіеҸҜе•ҹз”ЁгҖӮ"
+msgstr "通知目前已停用。撳一下即可啟用。"
 
 #: /src/std-components/follow-button.vue:8
 #, icu-message-format
 msgid "follow-btn.error"
-msgstr "йҢҜиӘӨ"
+msgstr "錯誤"
 
 #: /src/std-components/follow-button.vue:36
 #, icu-message-format
 msgid "follow-btn.follow"
-msgstr "иҝҪйҡЁ"
+msgstr "追隨"
 
 #: /src/std-components/follow-button.vue:17
 #, icu-message-format
 msgid "follow-btn.unfollow"
-msgstr "еҸ–ж¶ҲиҝҪйҡЁ"
+msgstr "取消追隨"
 
 #: /src/modules/chat/index.js:117
 #, icu-message-format
 msgid "hl-reason.badge.label"
-msgstr "еҫҪз«"
+msgstr "徽章"
 
 #: /src/modules/chat/index.js:115
 #, icu-message-format
 msgid "hl-reason.mention.label"
-msgstr "жҸҗеҸҠ"
+msgstr "提及"
 
 #: /src/modules/chat/index.js:118
 #, icu-message-format
 msgid "hl-reason.term.label"
-msgstr "еӯ—и©һ"
+msgstr "字詞"
 
 #: /src/modules/chat/index.js:116
 #, icu-message-format
 msgid "hl-reason.user.label"
-msgstr "з”ЁжҲ¶"
+msgstr "用戶"
 
 #: /src/modules/translation_ui/components/i18n-entry.vue:33
 #, icu-message-format
 msgid "i18n.ui.error"
-msgstr "йҢҜиӘӨ"
+msgstr "錯誤"
 
 #: /src/modules/link_card/components/card.vue:291
 #, icu-message-format
 msgid "link-card.manage-emote"
-msgstr "з®ЎзҗҶиЎЁжғ…з¬Ұиҷҹ"
+msgstr "管理表情符號"
 
 #: /src/modules/link_card/components/card.vue:30
 #, icu-message-format
 msgid "link-card.open-ext"
-msgstr "й–Ӣе•ҹйҖЈзөҗ"
+msgstr "開啟連結"
 
 #: /src/modules/link_card/components/card.vue:284
 #, icu-message-format
 msgid "link-card.preview"
-msgstr "й җиҰҪ"
+msgstr "預覽"
 
 #: /src/modules/link_card/components/card.vue:181
 #, icu-message-format
 msgid "link-card.shortened"
-msgstr "е·Ізё®зҹӯ"
+msgstr "已縮短"
 
 #: /src/modules/metadata.tsx:493
 #, icu-message-format
 msgid "metadata.clip-download"
-msgstr "дёӢијү"
+msgstr "下載"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:883
 #, icu-message-format
 msgid "metadata.flags.tooltip"
-msgstr "йҒ©еҗҲзү№е®ҡи§Җзңҫи§ҖзңӢгҖӮеҸҜиғҪеҢ…еҗ«пјҡ"
+msgstr "適合特定觀眾觀看。可能包含："
 
 #: /src/modules/metadata.tsx:730
 #: /src/sites/player/metadata.jsx:321
 #, icu-message-format
 msgid "metadata.player-stats.buffered"
-msgstr "е·Із·©иЎқпјҡ{buffered} з§’"
+msgstr "已緩衝：{buffered} 秒"
 
 #: /src/modules/metadata.tsx:681
 #: /src/sites/player/metadata.jsx:280
 #, icu-message-format
 msgid "metadata.player-stats.tampered"
-msgstr ""
-"дҪ еҳ…ж’ӯж”ҫеҷЁдҪҝз”Ёе’—йқһй җжңҹеҳ…ж’ӯж”ҫеҷЁйЎһеһӢпјҲ{type}"
-"пјүпјҢеҸҜиғҪжңғеҪұйҹҝдҪ еҳ…и§ҖзңӢй«”й©—гҖӮ"
+msgstr "你嘅播放器使用咗非預期嘅播放器類型（{type}），可能會影響你嘅觀看體驗。"
 
 #: /src/modules/metadata.tsx:412
 #: /src/sites/player/metadata.jsx:101
 #, icu-message-format
 msgid "metadata.uptime-no-id"
-msgstr "е””еҘҪж„ҸжҖқпјҢжҲ‘е“Ӣжҗөе””еҲ°зӣ®еүҚзӣҙж’ӯеҳ…еӯҳжӘ”еҪұзүҮгҖӮ"
+msgstr "唔好意思，我哋搵唔到目前直播嘅存檔影片。"
 
 #: /src/sites/shared/player.jsx:2159
 #, icu-message-format
 msgid "player.clip-button"
-msgstr "еүӘијҜпјҲAlt+Xпјү"
+msgstr "剪輯（Alt+X）"
 
 #: /src/sites/shared/player.jsx:2155
 #, icu-message-format
 msgid "player.clip-button.disabled"
-msgstr "еүӘијҜеҠҹиғҪе·ІеҒңз”Ё"
+msgstr "剪輯功能已停用"
 
 #: /src/sites/shared/player.jsx:2036
 #, icu-message-format
 msgid "player.pip_button.swap"
-msgstr "еҲҮжҸӣз•«дёӯз•«"
+msgstr "切換畫中畫"
 
 #: /src/modules/main_menu/components/socket-info.vue:245
 #, icu-message-format
 msgid "socket.info.connecting"
-msgstr "йҖЈз·ҡдёӯ"
+msgstr "連線中"
 
 #: /src/modules/main_menu/components/tooltip-tos.vue:63
 #, icu-message-format
 msgid "tooltip.accept-tos"
-msgstr "дҝӮпјҢжҲ‘жҺҘеҸ—жңҚеӢҷжўқж¬ҫгҖӮ"
+msgstr "係，我接受服務條款。"
 
 #: /src/modules/main_menu/components/tooltip-tos.vue:22
 #, icu-message-format
 msgid "tooltip.decline-tos"
-msgstr "жҲ‘е””жҺҘеҸ—гҖӮ"
+msgstr "我唔接受。"
 
 #: /src/modules/main_menu/components/tooltip-tos.vue:5
 #, icu-message-format
 msgid "tooltip.has-accepted"
-msgstr "дҪ е·ІжҺҘеҸ—жңҚеӢҷжўқж¬ҫгҖӮ"
+msgstr "你已接受服務條款。"
 
 #: /src/modules/main_menu/components/tooltip-tos.vue:26
 #, icu-message-format
 msgid "tooltip.has-declined-tos"
-msgstr ""
-"жҲ‘е“Ӣе””жңғеҶҚиҰҒжұӮдҪ жҺҘеҸ—жўқж¬ҫпјҢдҪҶдҪ дҫқз„¶еҸҜд»Ҙе–әе‘ўдёҖй Ғж”№и®Ҡдё"
-"»ж„ҸгҖӮ"
+msgstr "我哋唔會再要求你接受條款，但你依然可以喺呢一頁改變主意。"
 
 #: /src/modules/chat/link_providers.js:400
 #, icu-message-format
 msgctxt "/lib/resolvers/twitch.js:220"
 msgid "video.desc.1"
-msgstr "{user} еҳ…еҪұзүҮ"
+msgstr "{user} 嘅影片"
 
 #: /src/modules/chat/link_providers.js:387
 #, icu-message-format
 msgctxt "/lib/resolvers/twitch.js:217"
 msgid "video.desc.1.playing"
-msgstr "{user} зҺ©з·Ҡ {game} еҳ…еҪұзүҮ"
+msgstr "{user} 玩緊 {game} 嘅影片"
 
 #: /src/modules/chat/link_providers.js:466
 #, icu-message-format
 msgctxt "/lib/resolvers/twitch.js:261"
 msgid "video.views"
-msgstr "{views,number} ж¬Ўи§ҖзңӢ"
+msgstr "{views,number} 次觀看"
 
 #: /src/modules/viewer_cards/card.vue:55
 #, icu-message-format
@@ -2644,18 +2608,18 @@ msgstr "{created,humantime}"
 #: /src/modules/viewer_cards/card.vue:52
 #, icu-message-format
 msgid "viewer-card.age-tip"
-msgstr "еёіжҲ¶е»әз«ӢжҷӮй–“пјҡ{created,datetime}"
+msgstr "帳戶建立時間：{created,datetime}"
 
 #: /src/modules/viewer_cards/card.vue:75
 #: /src/modules/viewer_cards/card.vue:76
 #, icu-message-format
 msgid "viewer-card.close"
-msgstr "й—ңй–ү"
+msgstr "關閉"
 
 #: /src/modules/viewer_cards/components/error-tab.vue:8
 #, icu-message-format
 msgid "viewer-card.error"
-msgstr "ијүе…Ҙе‘ўдҪҚз”ЁжҲ¶еҳ…ж•ёж“ҡжҷӮеҮәйҢҜгҖӮ"
+msgstr "載入呢位用戶嘅數據時出錯。"
 
 #: /src/modules/viewer_cards/card.vue:62
 #, icu-message-format
@@ -2665,29 +2629,29 @@ msgstr "{followed,humantime}"
 #: /src/modules/viewer_cards/card.vue:59
 #, icu-message-format
 msgid "viewer-card.follow-tip"
-msgstr "иҝҪйҡЁжҷӮй–“пјҡ{followed,datetime}"
+msgstr "追隨時間：{followed,datetime}"
 
 #: /src/modules/viewer_cards/card.vue:69
 #, icu-message-format
 msgid "viewer-card.months"
-msgstr "{months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}}"
+msgstr "{months, plural, one {# 個月} other {# 個月}}"
 
 #: /src/modules/viewer_cards/card.vue:66
 #, icu-message-format
 msgid "viewer-card.months-tip"
-msgstr "е·ІиЁӮй–ұ {months, plural, one {# еҖӢжңҲ} other {# еҖӢжңҲ}}"
+msgstr "已訂閱 {months, plural, one {# 個月} other {# 個月}}"
 
 #: /src/modules/viewer_cards/card.vue:86
 #: /src/modules/viewer_cards/card.vue:87
 #, icu-message-format
 msgid "viewer-card.pin"
-msgstr "зҪ®й Ӯ"
+msgstr "置頂"
 
 #: /src/modules/chat/link_providers.js:114
 #, icu-message-format, lp-defaults:"{\"curator.type\":\"link\",\"curator.url\":\"https://www.twitch.tv/dexm23\",\"curator.content.type\":\"style\",\"curator.content.color\":\"alt-2\",\"curator.content.content\":\"DexM23\",\"views\":43807}"
 msgctxt "/lib/resolvers/twitch.js:145"
 msgid "clip.desc.2"
-msgstr "由 {curator} 剪輯 — {views, plural, other {# 次觀看}}"
+msgstr "由 {curator} 剪輯 — {views, plural, one {# 次觀看} other {# 次觀看}}"
 
 #: /src/modules/chat/link_providers.js:421
 #, icu-message-format, lp-defaults:"{\"length\":58,\"views\":121,\"date\":\"2016-02-10T02:30:02.436Z\"}"
