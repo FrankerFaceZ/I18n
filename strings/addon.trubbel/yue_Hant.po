@@ -1,2 +1,4732 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-14 15:45+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addontrubbel/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/trubbel/modules/channel/chat/input-latency.js:114
+#, icu-message-format
+msgid "addon.trubbel.chat.input.latency"
+msgstr "延遲：{latency} 秒"
+
+#: /src/trubbel/components/main_menu/preview-notification.vue:11
+#, icu-message-format
+msgid "addon.trubbel.preview_notification"
+msgstr "預覽通知"
+
+#: /src/trubbel/components/viewer_card/badge-carousel.vue:8
+#: /src/trubbel/components/viewer_card/gift-sub.vue:8
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:8
+#, icu-message-format
+msgid "back"
+msgstr "返回"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:45
+#, icu-message-format
+msgid "badge"
+msgstr "社群精彩時刻徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:205
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:38
+#, icu-message-format
+msgid "bits.button"
+msgstr "歡呼指南"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:35
+#, icu-message-format
+msgid "bits.description"
+msgstr "{userName} 喺 {channelName} 嘅頻道歡呼咗 {version} 個小奇點。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:34
+#, icu-message-format
+msgid "bits.header"
+msgstr "歡呼 {version} 徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:141
+#, icu-message-format
+msgid "campaign.ranking"
+msgstr "呢個徽章係喺 {channelName} 嘅活動期間成為頭號支持者而獲得"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:142
+#, icu-message-format
+msgid "campaign.sub"
+msgstr "呢個徽章係喺 {channelName} 嘅活動期間訂閱而獲得。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:139
+#, icu-message-format
+msgid "campaign.watch"
+msgstr "呢個徽章係喺 {channelName} 嘅活動期間觀看直播而獲得。"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:137
+#, icu-message-format
+msgid "claimed"
+msgstr ""
+"{count, plural, one {{count, number} 位觀眾已領取} other {{count, number} 位"
+"觀眾已領取}}"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:104
+#, icu-message-format
+msgid "developer.description"
+msgstr "{username} 係以下機構嘅遊戲開發者："
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:22
+#, icu-message-format
+msgid "empty.description"
+msgstr "唔好意思！你嘅精彩時刻可能已被頻道擁有者移除，或者因為版權問題而被下架。"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:18
+#, icu-message-format
+msgid "empty.image"
+msgstr "預設剪輯片段圖片"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:21
+#, icu-message-format
+msgid "empty.title"
+msgstr "暫時冇精彩時刻"
+
+#: /src/trubbel/components/viewer_card/gift-sub.vue:42
+#, icu-message-format
+msgid "error"
+msgstr "暫時無法載入贈送訂閱功能。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:78
+#, icu-message-format
+msgid "founder.description"
+msgstr "{userName} 係 {currentChannel} 頻道最早一批 Prime 或付費訂閱者之一。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:77
+#, icu-message-format
+msgid "founder.header"
+msgstr "創始者徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:211
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:48
+#, icu-message-format
+msgid "gift-sub"
+msgstr "贈送訂閱"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:44
+#, icu-message-format
+msgid "gifter.description"
+msgstr ""
+"{giftNumber, plural, one {{userName} 喺 {channelName} 嘅頻道贈送過訂閱} "
+"other {{userName} 喺 {channelName} 嘅頻道贈送咗 {giftNumber, number} 份訂閱}}"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:43
+#, icu-message-format
+msgid "gifter.header"
+msgstr "{badgeTitle} 徽章"
+
+#: /src/trubbel/modules/channel/chat/bttv.js:43
+#, icu-message-format
+msgid "hl-reason.bttv-moderation"
+msgstr "BTTV 管理員醒目提示"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:64
+#, icu-message-format
+msgid "label"
+msgstr "精彩時刻"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:216
+#, icu-message-format
+msgid "leader.alltime"
+msgstr "{userName} 目前係 {channelName} 頻道歷嚟第 {position} 名{leaderType}。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:204
+#, icu-message-format
+msgid "leader.cheerer"
+msgstr "歡呼者"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:207
+#, icu-message-format
+msgid "leader.clipper"
+msgstr "剪輯者"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:222
+#, icu-message-format
+msgid "leader.day"
+msgstr "日"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:210
+#, icu-message-format
+msgid "leader.gifter"
+msgstr "送禮者"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:229
+#, icu-message-format
+msgid "leader.header"
+msgstr "頭號{leaderType}徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:220
+#, icu-message-format
+msgid "leader.month"
+msgstr "月"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:223
+#, icu-message-format
+msgid "leader.period"
+msgstr ""
+"{userName} 目前係 {channelName} 頻道本{timeInterval}第 {position} 名"
+"{leaderType}。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:221
+#, icu-message-format
+msgid "leader.week"
+msgstr "週"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:208
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:25
+#, icu-message-format
+msgid "learn-more"
+msgstr "了解更多"
+
+#: /src/trubbel/components/viewer_card/gift-sub.vue:12
+#, icu-message-format
+msgid "loading"
+msgstr "載入中..."
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:94
+#, icu-message-format
+msgid "moments.button"
+msgstr "查看精彩時刻"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:88
+#, icu-message-format
+msgid "moments.description"
+msgstr ""
+"{moments, plural, one {{userName} 喺 {channelName} 嘅頻道參與過至少 "
+"{moments, number} 個精彩時刻。} other {{userName} 喺 {channelName} 嘅頻道參與"
+"過至少 {moments, number} 個精彩時刻。}}"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:87
+#, icu-message-format
+msgid "moments.header"
+msgstr "精彩時刻徽章（第 {tier} 級）"
+
+#: /src/trubbel/components/viewer_card/badge-carousel.vue:31
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:55
+#, icu-message-format
+msgid "next"
+msgstr "下一個徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:68
+#, icu-message-format
+msgid "predictions.description"
+msgstr "{userName} 喺 {currentChannel} 目前嘅頻道忠誠點數預測入面揀咗呢個結果。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:67
+#, icu-message-format
+msgid "predictions.header"
+msgstr "預測結果 {outcomeNumber}"
+
+#: /src/trubbel/components/viewer_card/badge-carousel.vue:13
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:29
+#, icu-message-format
+msgid "previous"
+msgstr "上一個徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:60
+#, icu-message-format
+msgid "prime.button"
+msgstr "了解更多 Prime 資訊"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:59
+#, icu-message-format
+msgid "prime.description"
+msgstr "Prime 包含每月免費訂閱一個 Twitch 頻道"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:58
+#, icu-message-format
+msgid "prime.header"
+msgstr "Prime 徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:240
+#, icu-message-format
+msgid "role.admin"
+msgstr ""
+"{userName} 負責審查舉報同執行我哋嘅《服務條款》。簡單嚟講，佢哋幫我哋保持 "
+"Twitch 安全又好玩。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:245
+#, icu-message-format
+msgid "role.artist"
+msgstr "{channelName} 已將 {userName} 認證為頻道嘅藝術家。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:242
+#, icu-message-format
+msgid "role.broadcaster"
+msgstr "{userName} 係你目前喺 Twitch 瀏覽緊嘅頻道擁有者。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:241
+#, icu-message-format
+msgid "role.extension"
+msgstr "呢條訊息係由呢個頻道安裝嘅擴充功能發送。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:238
+#, icu-message-format
+msgid "role.moderator"
+msgstr "{userName} 係 {channelName} 頻道嘅管理員。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:243
+#, icu-message-format
+msgid "role.partner"
+msgstr "{userName} 係 Twitch 認證用戶。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:239
+#, icu-message-format
+msgid "role.staff"
+msgstr "{userName} 係令 Twitch 運作暢順嘅優秀團隊成員之一。同佢打個招呼啦！"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:244
+#, icu-message-format
+msgid "role.vip"
+msgstr "{channelName} 已將 {userName} 認證為頻道嘅 VIP。"
+
+#: /src/trubbel/settings/appearance/declutter.js:104
+#: /src/trubbel/settings/appearance/declutter.js:117
+#: /src/trubbel/settings/appearance/declutter.js:130
+#: /src/trubbel/settings/appearance/declutter.js:144
+#: /src/trubbel/settings/appearance/declutter.js:159
+#: /src/trubbel/settings/appearance/declutter.js:173
+#: /src/trubbel/settings/appearance/declutter.js:18
+#: /src/trubbel/settings/appearance/declutter.js:188
+#: /src/trubbel/settings/appearance/declutter.js:200
+#: /src/trubbel/settings/appearance/declutter.js:212
+#: /src/trubbel/
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities"
+msgstr "Trubbel 實用工具"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:84
+#: /src/trubbel/settings/twilight/custom-sidebar.js:95
+#, icu-message-format
+msgid ""
+"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general."
+"appearance"
+msgstr "外觀"
+
+#: /src/trubbel/settings/appearance/declutter.js:104
+#: /src/trubbel/settings/appearance/declutter.js:117
+#: /src/trubbel/settings/appearance/declutter.js:130
+#: /src/trubbel/settings/appearance/declutter.js:144
+#: /src/trubbel/settings/appearance/declutter.js:159
+#: /src/trubbel/settings/appearance/declutter.js:173
+#: /src/trubbel/settings/appearance/declutter.js:18
+#: /src/trubbel/settings/appearance/declutter.js:188
+#: /src/trubbel/settings/appearance/declutter.js:200
+#: /src/trubbel/settings/appearance/declutter.js:212
+#: /src/trubbel/
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter"
+msgstr "精簡介面"
+
+#: /src/trubbel/settings/appearance/declutter.js:18
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.amazon"
+msgstr "Amazon"
+
+#: /src/trubbel/settings/appearance/declutter.js:36
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.carousel"
+msgstr "輪播區"
+
+#: /src/trubbel/settings/inventory/drops.js:26
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.inventory.drops.channel"
+msgstr "頻道"
+
+#: /src/trubbel/settings/channel/chat.js:1006
+#: /src/trubbel/settings/channel/chat.js:1021
+#: /src/trubbel/settings/channel/chat.js:1034
+#: /src/trubbel/settings/channel/chat.js:1076
+#: /src/trubbel/settings/channel/chat.js:1091
+#: /src/trubbel/settings/channel/chat.js:1106
+#: /src/trubbel/settings/channel/chat.js:1119
+#: /src/trubbel/settings/channel/chat.js:1132
+#: /src/trubbel/settings/channel/chat.js:1145
+#: /src/trubbel/settings/channel/chat.js:1164
+#: /src/trubbel/settings/channel/chat.js:1180
+#: /src/trubbel/settings/channel/chat.js:1
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat"
+msgstr "聊天室"
+
+#: /src/trubbel/settings/directory/following.js:19
+#: /src/trubbel/settings/directory/following.js:37
+#: /src/trubbel/settings/directory/following.js:53
+#: /src/trubbel/settings/directory/thumbnails.js:13
+#: /src/trubbel/settings/directory/thumbnails.js:30
+#: /src/trubbel/settings/directory/thumbnails.js:58
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory"
+msgstr "目錄"
+
+#: /src/trubbel/settings/appearance/declutter.js:144
+#: /src/trubbel/settings/appearance/declutter.js:159
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.front_page"
+msgstr "首頁"
+
+#: /src/trubbel/settings/appearance/declutter.js:149
+#: /src/trubbel/settings/appearance/declutter.js:164
+#: /src/trubbel/settings/appearance/declutter.js:176
+#: /src/trubbel/settings/appearance/declutter.js:188
+#: /src/trubbel/settings/appearance/declutter.js:202
+#: /src/trubbel/settings/appearance/declutter.js:214
+#: /src/trubbel/settings/appearance/declutter.js:226
+#: /src/trubbel/settings/appearance/declutter.js:238
+#: /src/trubbel/settings/appearance/declutter.js:250
+#: /src/trubbel/settings/appearance/declutter.js:262
+#: /src/trubbel
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.left_navigation"
+msgstr "左側導覽列"
+
+#: /src/trubbel/settings/channel/player.js:112
+#: /src/trubbel/settings/channel/player.js:126
+#: /src/trubbel/settings/channel/player.js:139
+#: /src/trubbel/settings/channel/player.js:154
+#: /src/trubbel/settings/channel/player.js:167
+#: /src/trubbel/settings/channel/player.js:26
+#: /src/trubbel/settings/channel/player.js:41
+#: /src/trubbel/settings/channel/player.js:54
+#: /src/trubbel/settings/channel/player.js:69
+#: /src/trubbel/settings/channel/player.js:84
+#: /src/trubbel/settings/channel/player.js:97
+#: /src/trubbel/settings/twilight/cli
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player"
+msgstr "播放器"
+
+#: /src/trubbel/settings/twilight/sidebar.js:100
+#: /src/trubbel/settings/twilight/sidebar.js:121
+#: /src/trubbel/settings/twilight/sidebar.js:143
+#: /src/trubbel/settings/twilight/sidebar.js:155
+#: /src/trubbel/settings/twilight/sidebar.js:167
+#: /src/trubbel/settings/twilight/sidebar.js:179
+#: /src/trubbel/settings/twilight/sidebar.js:191
+#: /src/trubbel/settings/twilight/sidebar.js:203
+#: /src/trubbel/settings/twilight/sidebar.js:21
+#: /src/trubbel/settings/twilight/sidebar.js:215
+#: /src/trubbel/settings/twilight/sidebar.js:227
+#: /src/tr
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar"
+msgstr "側邊欄"
+
+#: /src/trubbel/settings/appearance/declutter.js:472
+#: /src/trubbel/settings/appearance/declutter.js:484
+#: /src/trubbel/settings/appearance/declutter.js:496
+#: /src/trubbel/settings/appearance/declutter.js:508
+#: /src/trubbel/settings/appearance/declutter.js:520
+#: /src/trubbel/settings/appearance/declutter.js:532
+#: /src/trubbel/settings/appearance/declutter.js:544
+#: /src/trubbel/settings/appearance/declutter.js:556
+#: /src/trubbel/settings/appearance/declutter.js:568
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.stream"
+msgstr "直播"
+
+#: /src/trubbel/settings/appearance/declutter.js:583
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.top_navigation"
+msgstr "頂部導覽列"
+
+#: /src/trubbel/settings/appearance/declutter.js:598
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.user_menu"
+msgstr "用戶選單"
+
+#: /src/trubbel/settings/channel/vods.js:105
+#: /src/trubbel/settings/channel/vods.js:120
+#: /src/trubbel/settings/channel/vods.js:133
+#: /src/trubbel/settings/channel/vods.js:145
+#: /src/trubbel/settings/channel/vods.js:159
+#: /src/trubbel/settings/channel/vods.js:170
+#: /src/trubbel/settings/channel/vods.js:184
+#: /src/trubbel/settings/channel/vods.js:203
+#: /src/trubbel/settings/channel/vods.js:24
+#: /src/trubbel/settings/channel/vods.js:38
+#: /src/trubbel/settings/channel/vods.js:51
+#: /src/trubbel/settings/channel/vods.js:76
+#: /src/trubbel
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.vods"
+msgstr "VOD"
+
+#: /src/trubbel/settings/channel/chat.js:772
+#: /src/trubbel/settings/channel/chat.js:787
+#: /src/trubbel/settings/channel/chat.js:804
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.notifications"
+msgstr "通知"
+
+#: /src/trubbel/settings/twilight/custom-style.js:48
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.css.custom"
+msgstr "自訂"
+
+#: /src/trubbel/settings/appearance/tweaks.js:113
+#: /src/trubbel/settings/appearance/tweaks.js:128
+#: /src/trubbel/settings/appearance/tweaks.js:142
+#: /src/trubbel/settings/appearance/tweaks.js:155
+#: /src/trubbel/settings/appearance/tweaks.js:167
+#: /src/trubbel/settings/appearance/tweaks.js:179
+#: /src/trubbel/settings/appearance/tweaks.js:18
+#: /src/trubbel/settings/appearance/tweaks.js:191
+#: /src/trubbel/settings/appearance/tweaks.js:203
+#: /src/trubbel/settings/appearance/tweaks.js:217
+#: /src/trubbel/settings/appearance/tweaks.js:
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks"
+msgstr "微調"
+
+#: /src/trubbel/settings/appearance/tweaks.js:18
+#: /src/trubbel/settings/appearance/tweaks.js:30
+#, icu-message-format
+msgid ""
+"setting.add_ons.trubbel_s_utilities.appearance.tweaks.buttons__input__"
+"select__textarea"
+msgstr "按鈕、輸入框、選單、文字區"
+
+#: /src/trubbel/settings/inventory/drops.js:26
+#: /src/trubbel/settings/inventory/drops.js:45
+#: /src/trubbel/settings/inventory/drops.js:62
+#: /src/trubbel/settings/inventory/drops.js:81
+#: /src/trubbel/settings/inventory/drops.js:96
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.inventory"
+msgstr "庫存"
+
+#: /src/trubbel/settings/appearance/tweaks.js:113
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.scrollbars"
+msgstr "捲軸"
+
+#: /src/trubbel/settings/appearance/tweaks.js:128
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.system_theme"
+msgstr "系統主題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:142
+#: /src/trubbel/settings/appearance/tweaks.js:155
+#: /src/trubbel/settings/appearance/tweaks.js:167
+#: /src/trubbel/settings/appearance/tweaks.js:179
+#: /src/trubbel/settings/appearance/tweaks.js:191
+#: /src/trubbel/settings/appearance/tweaks.js:203
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.titles"
+msgstr "標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:217
+#: /src/trubbel/settings/appearance/tweaks.js:230
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.unban_requests"
+msgstr "解除封鎖申請"
+
+#: /src/trubbel/settings/channel/chat.js:136
+#: /src/trubbel/settings/channel/chat.js:149
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.accessibility"
+msgstr "無障礙輔助"
+
+#: /src/trubbel/settings/channel/chat.js:136
+#: /src/trubbel/settings/channel/chat.js:149
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.accessibility.emotes"
+msgstr "表情符號"
+
+#: /src/trubbel/settings/channel/chat.js:164
+#: /src/trubbel/settings/channel/chat.js:187
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.commands"
+msgstr "指令"
+
+#: /src/trubbel/settings/channel/chat.js:241
+#: /src/trubbel/settings/channel/chat.js:757
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.header"
+msgstr "頂部"
+
+#: /src/trubbel/settings/twilight/timestamp.js:17
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.timestamp.info"
+msgstr "資訊"
+
+#: /src/trubbel/settings/channel/chat.js:757
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.header.popout"
+msgstr "彈出視窗"
+
+#: /src/trubbel/settings/channel/chat.js:209
+#: /src/trubbel/settings/channel/chat.js:226
+#: /src/trubbel/settings/channel/chat.js:262
+#: /src/trubbel/settings/channel/chat.js:280
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.input"
+msgstr "輸入框"
+
+#: /src/trubbel/settings/channel/chat.js:262
+#: /src/trubbel/settings/channel/chat.js:280
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.input.counter"
+msgstr "字數統計"
+
+#: /src/trubbel/settings/channel/chat.js:209
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.input.first_time_chatter"
+msgstr "首次發言者"
+
+#: /src/trubbel/settings/channel/chat.js:226
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.input.latency"
+msgstr "延遲"
+
+#: /src/trubbel/settings/channel/chat.js:1006
+#: /src/trubbel/settings/channel/chat.js:1021
+#: /src/trubbel/settings/channel/chat.js:1034
+#: /src/trubbel/settings/channel/chat.js:1106
+#: /src/trubbel/settings/channel/chat.js:1119
+#: /src/trubbel/settings/channel/chat.js:1132
+#: /src/trubbel/settings/channel/chat.js:1145
+#: /src/trubbel/settings/channel/chat.js:295
+#: /src/trubbel/settings/channel/chat.js:308
+#: /src/trubbel/settings/channel/chat.js:323
+#: /src/trubbel/settings/channel/chat.js:335
+#: /src/trubbel/settings/channel/chat.js:350
+#, icu-message-format
+msgctxt "/"
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages"
+msgstr "訊息"
+
+#: /src/trubbel/settings/channel/chat.js:350
+#: /src/trubbel/settings/channel/chat.js:367
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.highlights"
+msgstr "醒目提示"
+
+#: /src/trubbel/settings/channel/chat.js:295
+#: /src/trubbel/settings/channel/chat.js:308
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.links"
+msgstr "連結"
+
+#: /src/trubbel/settings/channel/chat.js:323
+#: /src/trubbel/settings/channel/chat.js:335
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.markdown"
+msgstr "Markdown"
+
+#: /src/trubbel/settings/channel/chat.js:703
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.pinned_messages"
+msgstr "置頂訊息"
+
+#: /src/trubbel/settings/channel/chat.js:717
+#: /src/trubbel/settings/channel/chat.js:730
+#: /src/trubbel/settings/channel/chat.js:742
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.reply_navigator"
+msgstr "回覆導航"
+
+#: /src/trubbel/settings/channel/chat.js:879
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.shared_chat"
+msgstr "共享聊天室"
+
+#: /src/trubbel/settings/channel/chat.js:893
+#: /src/trubbel/settings/channel/chat.js:906
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.text_replace"
+msgstr "文字取代"
+
+#: /src/trubbel/settings/channel/chat.js:917
+#: /src/trubbel/settings/channel/chat.js:930
+#: /src/trubbel/settings/channel/chat.js:942
+#: /src/trubbel/settings/channel/chat.js:962
+#: /src/trubbel/settings/channel/chat.js:976
+#: /src/trubbel/settings/channel/chat.js:990
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.text_to_speech"
+msgstr "文字轉語音"
+
+#: /src/trubbel/settings/twilight/timestamp.js:17
+#: /src/trubbel/settings/twilight/timestamp.js:28
+#: /src/trubbel/settings/twilight/timestamp.js:40
+#: /src/trubbel/settings/twilight/timestamp.js:70
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.timestamp"
+msgstr "時間戳記"
+
+#: /src/trubbel/settings/channel/chat.js:1021
+#: /src/trubbel/settings/channel/chat.js:1034
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.translation"
+msgstr "翻譯"
+
+#: /src/trubbel/settings/channel/chat.js:1164
+#: /src/trubbel/settings/channel/chat.js:1180
+#: /src/trubbel/settings/channel/chat.js:1196
+#: /src/trubbel/settings/channel/chat.js:1212
+#: /src/trubbel/settings/channel/chat.js:1228
+#: /src/trubbel/settings/channel/chat.js:1240
+#: /src/trubbel/settings/channel/chat.js:1252
+#: /src/trubbel/settings/channel/chat.js:1265
+#: /src/trubbel/settings/channel/chat.js:1277
+#: /src/trubbel/settings/channel/chat.js:1289
+#: /src/trubbel/settings/channel/chat.js:1301
+#: /src/trubbel/settings/channel/chat.js:1
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.viewer_cards"
+msgstr "觀眾名片"
+
+#: /src/trubbel/settings/channel/chat.js:1355
+#: /src/trubbel/settings/channel/chat.js:1401
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.viewer_cards.moderation"
+msgstr "管理"
+
+#: /src/trubbel/settings/channel/chat.js:391
+#: /src/trubbel/settings/channel/chat.js:408
+#: /src/trubbel/settings/channel/chat.js:420
+#: /src/trubbel/settings/channel/chat.js:434
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.moderation.context_menu"
+msgstr "右鍵選單"
+
+#: /src/trubbel/settings/channel/chat.js:452
+#: /src/trubbel/settings/channel/chat.js:469
+#: /src/trubbel/settings/channel/chat.js:481
+#: /src/trubbel/settings/channel/chat.js:492
+#: /src/trubbel/settings/channel/chat.js:503
+#: /src/trubbel/settings/channel/chat.js:514
+#: /src/trubbel/settings/channel/chat.js:528
+#: /src/trubbel/settings/channel/chat.js:545
+#: /src/trubbel/settings/channel/chat.js:559
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.moderation.mod_navigator"
+msgstr "管理導航"
+
+#: /src/trubbel/settings/channel/chat.js:606
+#: /src/trubbel/settings/channel/chat.js:623
+#: /src/trubbel/settings/channel/chat.js:635
+#: /src/trubbel/settings/channel/chat.js:647
+#: /src/trubbel/settings/channel/chat.js:659
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.moderation.mod_shortcuts"
+msgstr "管理快捷鍵"
+
+#: /src/trubbel/settings/channel/chat.js:772
+#: /src/trubbel/settings/channel/chat.js:787
+#: /src/trubbel/settings/channel/chat.js:804
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.notifications.predictions"
+msgstr "預測"
+
+#: /src/trubbel/settings/channel/chat.js:823
+#: /src/trubbel/settings/channel/chat.js:841
+#: /src/trubbel/settings/channel/chat.js:859
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.raids"
+msgstr "揪團"
+
+#: /src/trubbel/settings/twilight/sidebar.js:100
+#: /src/trubbel/settings/twilight/sidebar.js:121
+#: /src/trubbel/settings/twilight/sidebar.js:143
+#: /src/trubbel/settings/twilight/sidebar.js:155
+#: /src/trubbel/settings/twilight/sidebar.js:167
+#: /src/trubbel/settings/twilight/sidebar.js:179
+#: /src/trubbel/settings/twilight/sidebar.js:191
+#: /src/trubbel/settings/twilight/sidebar.js:203
+#: /src/trubbel/settings/twilight/sidebar.js:21
+#: /src/trubbel/settings/twilight/sidebar.js:215
+#: /src/trubbel/settings/twilight/sidebar.js:227
+#: /src/tr
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar.preview"
+msgstr "預覽"
+
+#: /src/trubbel/settings/channel/chat.js:1076
+#: /src/trubbel/settings/channel/chat.js:1091
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.ui"
+msgstr "介面"
+
+#: /src/trubbel/settings/channel/chat.js:1076
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.ui.leaderboard"
+msgstr "排行榜"
+
+#: /src/trubbel/settings/channel/chat.js:1091
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.ui.viewer_list"
+msgstr "觀眾名單"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#: /src/trubbel/settings/twilight/custom-sidebar.js:42
+#: /src/trubbel/settings/twilight/custom-sidebar.js:56
+#: /src/trubbel/settings/twilight/custom-sidebar.js:68
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.general"
+msgstr "一般"
+
+#: /src/trubbel/settings/channel/chat.js:1228
+#: /src/trubbel/settings/channel/chat.js:1240
+#: /src/trubbel/settings/channel/chat.js:1252
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.viewer_cards.highlighting"
+msgstr "醒目提示"
+
+#: /src/trubbel/settings/channel/chat.js:1418
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.viewer_cards.user_notes"
+msgstr "用戶備註"
+
+#: /src/trubbel/settings/channel/mod-view.js:27
+#: /src/trubbel/settings/channel/mod-view.js:44
+#: /src/trubbel/settings/channel/mod-view.js:62
+#: /src/trubbel/settings/channel/mod-view.js:81
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.mod_view"
+msgstr "管理檢視"
+
+#: /src/trubbel/settings/channel/mod-view.js:27
+#: /src/trubbel/settings/channel/mod-view.js:44
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.mod_view.activity_feed"
+msgstr "活動動態"
+
+#: /src/trubbel/settings/twilight/sidebar.js:108
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.auto"
+msgstr "自動"
+
+#: /src/trubbel/settings/channel/mod-view.js:81
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.mod_view.landing_page"
+msgstr "起始頁"
+
+#: /src/trubbel/settings/channel/player.js:26
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.ads"
+msgstr "廣告"
+
+#: /src/trubbel/settings/channel/player.js:41
+#: /src/trubbel/settings/channel/player.js:54
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.channel_specific"
+msgstr "特定頻道設定"
+
+#: /src/trubbel/settings/twilight/clips.js:18
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.clips"
+msgstr "剪輯片段"
+
+#: /src/trubbel/settings/channel/player.js:21
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.errors"
+msgstr "錯誤"
+
+#: /src/trubbel/settings/channel/player.js:69
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.keyboard_shortcuts"
+msgstr "鍵盤快捷鍵"
+
+#: /src/trubbel/settings/channel/player.js:112
+#: /src/trubbel/settings/channel/player.js:84
+#: /src/trubbel/settings/channel/player.js:97
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.livestream"
+msgstr "直播"
+
+#: /src/trubbel/settings/channel/player.js:126
+#: /src/trubbel/settings/channel/player.js:139
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.quality"
+msgstr "畫質"
+
+#: /src/trubbel/settings/channel/player.js:154
+#: /src/trubbel/settings/channel/player.js:167
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.reset"
+msgstr "重設"
+
+#: /src/trubbel/settings/channel/vods.js:24
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.vods.playback"
+msgstr "播放"
+
+#: /src/trubbel/settings/channel/vods.js:38
+#: /src/trubbel/settings/channel/vods.js:51
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.vods.progress_bar"
+msgstr "進度條"
+
+#: /src/trubbel/settings/channel/vods.js:105
+#: /src/trubbel/settings/channel/vods.js:76
+#: /src/trubbel/settings/channel/vods.js:89
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.vods.seeking"
+msgstr "快轉／倒轉"
+
+#: /src/trubbel/settings/channel/vods.js:120
+#: /src/trubbel/settings/channel/vods.js:133
+#: /src/trubbel/settings/channel/vods.js:145
+#: /src/trubbel/settings/channel/vods.js:159
+#: /src/trubbel/settings/channel/vods.js:170
+#: /src/trubbel/settings/channel/vods.js:184
+#: /src/trubbel/settings/channel/vods.js:203
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.vods.segments"
+msgstr "片段"
+
+#: /src/trubbel/settings/dashboard/dashboard.js:16
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.dashboard"
+msgstr "儀表板"
+
+#: /src/trubbel/settings/dashboard/dashboard.js:16
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.dashboard.video_producer"
+msgstr "影片製作人"
+
+#: /src/trubbel/settings/dashboard/dashboard.js:16
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.dashboard.video_producer.deletion"
+msgstr "刪除"
+
+#: /src/trubbel/settings/directory/following.js:19
+#: /src/trubbel/settings/directory/following.js:37
+#: /src/trubbel/settings/directory/following.js:53
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory.following"
+msgstr "追隨中"
+
+#: /src/trubbel/settings/directory/following.js:19
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory.following.followed_channels"
+msgstr "已追隨頻道"
+
+#: /src/trubbel/settings/directory/following.js:37
+#: /src/trubbel/settings/directory/following.js:53
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory.following.tabs"
+msgstr "分頁"
+
+#: /src/trubbel/settings/directory/thumbnails.js:13
+#: /src/trubbel/settings/directory/thumbnails.js:30
+#: /src/trubbel/settings/directory/thumbnails.js:58
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory.thumbnails"
+msgstr "縮圖"
+
+#: /src/trubbel/settings/inventory/drops.js:26
+#: /src/trubbel/settings/inventory/drops.js:45
+#: /src/trubbel/settings/inventory/drops.js:62
+#: /src/trubbel/settings/inventory/drops.js:81
+#: /src/trubbel/settings/inventory/drops.js:96
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.inventory.drops"
+msgstr "掉寶"
+
+#: /src/trubbel/settings/inventory/drops.js:45
+#: /src/trubbel/settings/inventory/drops.js:62
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.inventory.drops.claim"
+msgstr "領取"
+
+#: /src/trubbel/settings/inventory/drops.js:81
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.inventory.drops.collapse"
+msgstr "摺疊"
+
+#: /src/trubbel/settings/inventory/drops.js:96
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.inventory.drops.progress"
+msgstr "進度"
+
+#: /src/trubbel/settings/twilight/ai-consent.js:48
+#: /src/trubbel/settings/twilight/clips.js:18
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#: /src/trubbel/settings/twilight/custom-sidebar.js:2
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall"
+msgstr "整體"
+
+#: /src/trubbel/settings/twilight/ai-consent.js:48
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.ai"
+msgstr "AI"
+
+#: /src/trubbel/settings/twilight/ai-consent.js:48
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.ai.warning"
+msgstr "警告"
+
+#: /src/trubbel/settings/twilight/clips.js:18
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.clips.subdomain"
+msgstr "子網域"
+
+#: /src/trubbel/settings/twilight/custom-style.js:48
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.css"
+msgstr "CSS"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#: /src/trubbel/settings/twilight/cust
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar"
+msgstr "自訂側邊欄"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage"
+msgstr "資料夾"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage"
+msgstr "活動"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage"
+msgstr "已釘選頻道"
+
+#: /src/trubbel/settings/twilight/tooltips.js:12
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.tooltips"
+msgstr "提示工具"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.tooltip"
+msgstr "提示工具"
+
+#: /src/trubbel/settings/twilight/experiments.js:16
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.experiments"
+msgstr "實驗功能"
+
+#: /src/trubbel/settings/twilight/experiments.js:16
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.experiments.eppo"
+msgstr "Eppo"
+
+#: /src/trubbel/settings/twilight/icon-finder.js:89
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.icon_finder.icon_finder"
+msgstr "圖示搜尋器"
+
+#: /src/trubbel/settings/twilight/moderator.js:18
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.moderator"
+msgstr "管理員"
+
+#: /src/trubbel/settings/twilight/moderator.js:18
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.moderator.live"
+msgstr "直播中"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:170
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.prime"
+msgstr "Prime"
+
+#: /src/trubbel/settings/twilight/prime.js:14
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.prime.reminder"
+msgstr "提醒"
+
+#: /src/trubbel/settings/twilight/sidebar.js:321
+#: /src/trubbel/settings/twilight/sidebar.js:333
+#: /src/trubbel/settings/twilight/sidebar.js:348
+#: /src/trubbel/settings/twilight/sidebar.js:368
+#: /src/trubbel/settings/twilight/sidebar.js:382
+#: /src/trubbel/settings/twilight/sidebar.js:395
+#: /src/trubbel/settings/twilight/sidebar.js:412
+#: /src/trubbel/settings/twilight/sidebar.js:427
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar_extended"
+msgstr "側邊欄擴充"
+
+#: /src/trubbel/settings/twilight/sidebar.js:321
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.info"
+msgstr "關於"
+
+#: /src/trubbel/settings/twilight/sidebar.js:395
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar_extended.show_more"
+msgstr "顯示更多"
+
+#: /src/trubbel/settings/twilight/sidebar.js:412
+#: /src/trubbel/settings/twilight/sidebar.js:427
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar_extended.sidebar_expand"
+msgstr "側邊欄展開"
+
+#: /src/trubbel/settings/twilight/timestamp.js:28
+#: /src/trubbel/settings/twilight/timestamp.js:40
+#: /src/trubbel/settings/twilight/timestamp.js:70
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.timestamp.search"
+msgstr "搜尋"
+
+#: /src/trubbel/settings/twilight/tooltips.js:12
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.tooltips.behaviour"
+msgstr "行為"
+
+#: /src/trubbel/settings/twilight/whispers.js:16
+#: /src/trubbel/settings/twilight/whispers.js:34
+#: /src/trubbel/settings/twilight/whispers.js:50
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.whispers"
+msgstr "悄悄話"
+
+#: /src/trubbel/settings/twilight/whispers.js:16
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.whispers.drop_down"
+msgstr "下拉選單"
+
+#: /src/trubbel/settings/twilight/whispers.js:34
+#: /src/trubbel/settings/twilight/whispers.js:50
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.whispers.window"
+msgstr "視窗"
+
+#: /src/trubbel/settings/appearance/declutter.js:18
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.amazon.ads"
+msgstr "隱藏購物廣告"
+
+#: /src/trubbel/settings/appearance/declutter.js:36
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.channel.celebration"
+msgstr "隱藏慶祝覆蓋圖層"
+
+#: /src/trubbel/settings/appearance/declutter.js:50
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.chat.drops_button"
+msgstr "隱藏頻道掉寶按鈕"
+
+#: /src/trubbel/settings/appearance/declutter.js:50
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.chat.drops_button."
+"description"
+msgstr "呢個選項會隱藏聊天室輸入框下面嘅掉寶按鈕。"
+
+#: /src/trubbel/settings/appearance/declutter.js:63
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.chat.send_reply"
+msgstr "隱藏傳送／回覆按鈕"
+
+#: /src/trubbel/settings/appearance/declutter.js:63
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.appearance.declutter.chat.send_reply.description"
+msgstr "你依然可以撳 Enter 鍵傳送訊息"
+
+#: /src/trubbel/settings/appearance/declutter.js:76
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.chat.shared_header.avatars"
+msgstr "隱藏共享聊天室頂部頭像"
+
+#: /src/trubbel/settings/appearance/declutter.js:76
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.chat.shared_header.avatars."
+"description"
+msgstr "咁樣可以防止頭像顯示喺聊天室頂部。"
+
+#: /src/trubbel/settings/appearance/declutter.js:89
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.chat.stream_header"
+msgstr "隱藏實況聊天室頂部"
+
+#: /src/trubbel/settings/appearance/declutter.js:89
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.chat.stream_header."
+"description"
+msgstr "**備註：** 呢個操作會將頂部按鈕移入聊天室設定選單入面。"
+
+#: /src/trubbel/settings/appearance/declutter.js:104
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.directory.following_title"
+msgstr "隱藏「追隨中」標題"
+
+#: /src/trubbel/settings/appearance/declutter.js:104
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.directory.following_title."
+"description"
+msgstr ""
+"隱藏[追隨中](https://twitch.tv/directory/following)頁面入面嗰個超大嘅「追隨中"
+"」標題。"
+
+#: /src/trubbel/settings/appearance/declutter.js:117
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.directory.promotional"
+msgstr "隱藏推廣活動卡片"
+
+#: /src/trubbel/settings/appearance/declutter.js:117
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.directory.promotional."
+"description"
+msgstr "隱藏 Twitch 混入分類目錄嘅特別推廣卡片。正常分類唔會受影響"
+
+#: /src/trubbel/settings/appearance/declutter.js:130
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.directory.recent_recaps"
+msgstr "隱藏近期回顧"
+
+#: /src/trubbel/settings/appearance/declutter.js:144
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.front-page.carousel"
+msgstr "隱藏首頁輪播區"
+
+#: /src/trubbel/settings/appearance/declutter.js:159
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.front-page.luna"
+msgstr "隱藏首頁嘅「Play on Luna」區塊"
+
+#: /src/trubbel/settings/appearance/declutter.js:458
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.player.bottom_gradient"
+msgstr "隱藏底部漸層陰影"
+
+#: /src/trubbel/settings/appearance/declutter.js:409
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.player.cc"
+msgstr "隱藏設定選單入面嘅「字幕」按鈕"
+
+#: /src/trubbel/settings/appearance/declutter.js:421
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.player.disclosure"
+msgstr "隱藏內容揭露覆蓋圖層"
+
+#: /src/trubbel/settings/appearance/declutter.js:421
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.player.disclosure."
+"description"
+msgstr "呢個選項會移除播放器上嘅「適合特定觀眾」、「包含付費推廣」等提示。"
+
+#: /src/trubbel/settings/appearance/declutter.js:434
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.player.most_recent_video"
+msgstr "隱藏「最新影片」覆蓋圖層"
+
+#: /src/trubbel/settings/appearance/declutter.js:446
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.player.top_gradient"
+msgstr "隱藏頂部漸層陰影"
+
+#: /src/trubbel/settings/appearance/declutter.js:226
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.all_time_high_train"
+msgstr "隱藏歷史新高列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:371
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.ap_anniversary"
+msgstr "隱藏實況盟友／合作夥伴週年紀念"
+
+#: /src/trubbel/settings/appearance/declutter.js:238
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.community_train"
+msgstr "隱藏社群列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:383
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.creator_badge_drop"
+msgstr "隱藏創作者徽章掉寶"
+
+#: /src/trubbel/settings/appearance/declutter.js:395
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.first_streamversary"
+msgstr "隱藏首次開台週年紀念！"
+
+#: /src/trubbel/settings/appearance/declutter.js:173
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.for_you"
+msgstr "隱藏「為你推薦」文字"
+
+#: /src/trubbel/settings/appearance/declutter.js:310
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.gift_discount"
+msgstr "隱藏贈送訂閱折扣"
+
+#: /src/trubbel/settings/appearance/declutter.js:250
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.golden_kappa_train"
+msgstr "隱藏黃金 Kappa 列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:200
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.guest_avatar"
+msgstr "隱藏嘉賓頭像"
+
+#: /src/trubbel/settings/appearance/declutter.js:212
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.guest_number"
+msgstr "隱藏嘉賓「+人數」文字"
+
+#: /src/trubbel/settings/appearance/declutter.js:298
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.hype_train"
+msgstr "隱藏發燒列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:262
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.mythic_train"
+msgstr "隱藏神話列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:568
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.play_luna"
+msgstr "隱藏「Play on Luna」"
+
+#: /src/trubbel/settings/appearance/declutter.js:322
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.save_streak"
+msgstr "隱藏「保留連續觀看紀錄」"
+
+#: /src/trubbel/settings/appearance/declutter.js:274
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.shared_hype_train"
+msgstr "隱藏共享發燒列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:346
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.sidebar."
+"SideNavPromotedFollowedCardComponent"
+msgstr "隱藏贊助內容"
+
+#: /src/trubbel/settings/appearance/declutter.js:346
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.sidebar."
+"SideNavPromotedFollowedCardComponent.description"
+msgstr "咁樣可以完全防止側邊欄顯示任何推廣直播。"
+
+#: /src/trubbel/settings/appearance/declutter.js:188
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.sort_paragraph"
+msgstr "隱藏「觀眾人數（由高至低）」文字"
+
+#: /src/trubbel/settings/appearance/declutter.js:286
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.treasure_train"
+msgstr "隱藏寶藏列車"
+
+#: /src/trubbel/settings/appearance/declutter.js:334
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.watch_streak"
+msgstr "隱藏連續觀看紀錄"
+
+#: /src/trubbel/settings/appearance/declutter.js:472
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.about_section"
+msgstr "隱藏「關於」區塊"
+
+#: /src/trubbel/settings/appearance/declutter.js:484
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.channel_panels"
+msgstr "隱藏頻道資訊面板"
+
+#: /src/trubbel/settings/appearance/declutter.js:520
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.ChannelSkinsBanner"
+msgstr "隱藏聊天室上方嘅贊助橫幅"
+
+#: /src/trubbel/settings/appearance/declutter.js:532
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.ChannelSkinsOverlay"
+msgstr "隱藏播放器入面嘅贊助標誌"
+
+#: /src/trubbel/settings/appearance/declutter.js:544
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.ChannelSkinsRibbon"
+msgstr "隱藏播放器下方嘅贊助橫幅"
+
+#: /src/trubbel/settings/appearance/declutter.js:568
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.stream.play_luna."
+"description"
+msgstr "呢個選項會移除 `追隨`／`取消追隨` 按鈕隔離嘅 Play on Luna 中繼資料按鈕。"
+
+#: /src/trubbel/settings/appearance/declutter.js:496
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.power_ups"
+msgstr "隱藏獎勵彈出視窗入面嘅強化功能（Power-ups）"
+
+#: /src/trubbel/settings/appearance/declutter.js:556
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.sponsored_gradient"
+msgstr "隱藏播放器贊助漸層效果"
+
+#: /src/trubbel/settings/appearance/declutter.js:508
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.stream.watch_streak"
+msgstr "隱藏獎勵彈出視窗入面嘅連續觀看紀錄"
+
+#: /src/trubbel/settings/appearance/declutter.js:583
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.top_nav."
+"CreatorMessagesNavButton"
+msgstr "隱藏喊話（Shouts）按鈕"
+
+#: /src/trubbel/settings/appearance/declutter.js:583
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.declutter.top_nav."
+"CreatorMessagesNavButton.description"
+msgstr "從頂部導覽列移除實況主喊話（Streamer Shouts）按鈕。"
+
+#: /src/trubbel/settings/appearance/declutter.js:598
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.user_menu.start_streaming"
+msgstr "隱藏「開始直播」按鈕"
+
+#: /src/trubbel/settings/appearance/declutter.js:612
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.vods.muted_segment_popup"
+msgstr "隱藏靜音片段提示彈出視窗"
+
+#: /src/trubbel/settings/appearance/notifications.js:65
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.notifications.custom.background_color"
+msgstr "背景顏色"
+
+#: /src/trubbel/settings/appearance/notifications.js:31
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.notifications.custom.font_size"
+msgstr "字體大小"
+
+#: /src/trubbel/settings/appearance/notifications.js:31
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.font_size."
+"description"
+msgstr "**最小：** `1`，**最大：** `25`。"
+
+#: /src/trubbel/settings/appearance/notifications.js:77
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.notifications.custom.padding"
+msgstr "減少內邊距"
+
+#: /src/trubbel/settings/channel/vods.js:51
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.progress_bar.position"
+msgstr "位置"
+
+#: /src/trubbel/settings/appearance/notifications.js:8
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position."
+"description"
+msgstr ""
+"揀選通知喺螢幕上出現嘅位置。播放器選項會喺可用時將通知顯示喺 Twitch 播放器入"
+"面。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:134
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime.values."
+"bottom-left"
+msgstr "左下"
+
+#: /src/trubbel/settings/twilight/sidebar.js:133
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime.values."
+"bottom-right"
+msgstr "右下"
+
+#: /src/trubbel/settings/appearance/notifications.js:21
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"player-bottom-left"
+msgstr "播放器左下"
+
+#: /src/trubbel/settings/appearance/notifications.js:22
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"player-bottom-right"
+msgstr "播放器右下"
+
+#: /src/trubbel/settings/appearance/notifications.js:23
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"player-top-left"
+msgstr "播放器左上"
+
+#: /src/trubbel/settings/appearance/notifications.js:24
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"player-top-right"
+msgstr "播放器右上"
+
+#: /src/trubbel/settings/twilight/sidebar.js:131
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime.values.top-"
+"left"
+msgstr "左上"
+
+#: /src/trubbel/settings/twilight/sidebar.js:132
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime.values.top-"
+"right"
+msgstr "右上"
+
+#: /src/trubbel/settings/appearance/notifications.js:53
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.notifications.custom.text_color"
+msgstr "文字顏色"
+
+#: /src/trubbel/settings/appearance/tweaks.js:45
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.chat.full_replies"
+msgstr "顯示完整回覆內容"
+
+#: /src/trubbel/settings/appearance/tweaks.js:58
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.chat.intl"
+msgstr "為國際化用戶名稱顯示相同嘅透明度同字體粗細"
+
+#: /src/trubbel/settings/appearance/tweaks.js:70
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.chat.viewer_list_padding"
+msgstr "減少觀眾名單嘅內邊距"
+
+#: /src/trubbel/settings/appearance/tweaks.js:84
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.directory.max_width"
+msgstr "目錄頁面使用全寬度"
+
+#: /src/trubbel/settings/appearance/tweaks.js:84
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.directory.max_width."
+"description"
+msgstr "移除目錄頁面嘅 `max-width` 限制，減少多餘空白位置。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:18
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.form_control.border-radius"
+msgstr "使用圓角較細嘅舊版按鈕"
+
+#: /src/trubbel/settings/appearance/tweaks.js:30
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.form_control.box-shadow"
+msgstr "為部分元素使用舊版陰影效果"
+
+#: /src/trubbel/settings/appearance/tweaks.js:30
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.form_control.box-shadow."
+"description"
+msgstr ""
+"將啟用／聚焦狀態嘅 `button`、`input`、`select`、`textarea` 元素改返做較幼身嘅"
+"陰影／外框。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:99
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.inventory.big_img"
+msgstr "喺庫存頁面顯示較大圖片"
+
+#: /src/trubbel/settings/appearance/tweaks.js:113
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.scrollbar.thin"
+msgstr "聊天室同側邊欄使用較幼捲軸"
+
+#: /src/trubbel/settings/appearance/tweaks.js:113
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.appearance.tweaks.scrollbar.thin.description"
+msgstr "呢個功能專為捲軸特別粗嘅瀏覽器而設。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:128
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.system_theme"
+msgstr "啟用系統主題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:128
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.appearance.tweaks.system_theme.description"
+msgstr "根據系統偏好設定自動切換 Twitch 主題。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:167
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.titles.full_clip_preview"
+msgstr "喺剪輯片段預覽顯示完整標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:191
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.titles.full_directory_preview"
+msgstr "喺目錄顯示完整分類標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:203
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.titles.full_most_recent_"
+"preview"
+msgstr "喺「最新影片」顯示完整標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:142
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.titles.full_sidebar_tooltip"
+msgstr "喺側邊欄提示工具顯示完整標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:142
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.titles.full_sidebar_tooltip."
+"description"
+msgstr "將滑鼠移到左側導覽列嘅直播上面時，顯示完整標題提示。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:155
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.titles.full_stream_preview"
+msgstr "喺直播預覽顯示完整標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:179
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.titles.full_vod_preview"
+msgstr "喺 VOD 預覽顯示完整標題"
+
+#: /src/trubbel/settings/appearance/tweaks.js:230
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.unban_requests.hide_line_"
+"through"
+msgstr "移除解除封鎖申請同觀眾名片入面嘅刪除線"
+
+#: /src/trubbel/settings/appearance/tweaks.js:230
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.unban_requests.hide_line_"
+"through.description"
+msgstr "移除解除封鎖申請以及觀眾名片受管理訊息入面嘅文字刪除線。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:217
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.unban_requests.hide_mod_"
+"actions"
+msgstr "隱藏解除封鎖申請入面嘅管理員操作紀錄"
+
+#: /src/trubbel/settings/appearance/tweaks.js:217
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.appearance.tweaks.unban_requests.hide_mod_"
+"actions.description"
+msgstr "隱藏喺**解除封鎖申請彈出視窗**入面進行嘅所有管理員操作紀錄。"
+
+#: /src/trubbel/settings/appearance/tweaks.js:245
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.tweaks.vods.time"
+msgstr "喺目前時間同總時長後面顯示黑色背景"
+
+#: /src/trubbel/settings/appearance/tweaks.js:245
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.appearance.tweaks.vods.time.description"
+msgstr "喺 VOD 進度條嘅目前時間同總時長後面顯示黑色背景，令白色文字更容易睇清楚。"
+
+#: /src/trubbel/settings/channel/chat.js:136
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.accessibility.stop_emote_animate"
+msgstr "啟用動態表情符號封鎖清單"
+
+#: /src/trubbel/settings/channel/chat.js:149
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.accessibility.stop_emote_animate."
+"list"
+msgstr "已封鎖嘅表情符號"
+
+#: /src/trubbel/settings/channel/chat.js:164
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.commands.custom"
+msgstr "啟用自訂指令"
+
+#: /src/trubbel/settings/channel/chat.js:209
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.ftc"
+msgstr "顯示首次發言者指示框"
+
+#: /src/trubbel/settings/channel/chat.js:241
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.header.info"
+msgstr "喺聊天室頂部顯示直播資訊"
+
+#: /src/trubbel/settings/channel/chat.js:241
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.header.info.description"
+msgstr ""
+"用即時直播資訊取代「實況聊天室」標題——可選擇延遲、開台時間，或者兩者同時顯示"
+"。"
+
+#: /src/trubbel/settings/channel/chat.js:253
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.header.info.values.both"
+msgstr "兩者皆顯示（開台時間同延遲）"
+
+#: /src/trubbel/settings/channel/chat.js:251
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.header.info.values.latency"
+msgstr "直播延遲"
+
+#: /src/trubbel/settings/twilight/sidebar.js:236
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers."
+"values.0"
+msgstr "關閉"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:84
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.uptime"
+msgstr "開台時間"
+
+#: /src/trubbel/settings/channel/chat.js:703
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.hide_pinned_message"
+msgstr "自動隱藏置頂訊息"
+
+#: /src/trubbel/settings/channel/chat.js:262
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.input.character_counter"
+msgstr "字數統計"
+
+#: /src/trubbel/settings/channel/chat.js:280
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.input.character_counter.size"
+msgstr "字數統計字體大小"
+
+#: /src/trubbel/settings/twilight/sidebar.js:130
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime.values."
+"disabled"
+msgstr "停用"
+
+#: /src/trubbel/settings/channel/chat.js:226
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.input.latency_placeholder"
+msgstr "喺聊天室輸入框顯示直播延遲"
+
+#: /src/trubbel/settings/channel/chat.js:226
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.input.latency_placeholder."
+"description"
+msgstr "當聊天室輸入框係空嘅時候，用目前直播延遲取代「傳送訊息」提示文字。"
+
+#: /src/trubbel/settings/channel/chat.js:1076
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.leaderboard.shouldAutoRotate"
+msgstr "停用排行榜自動輪播（實驗性）"
+
+#: /src/trubbel/settings/channel/chat.js:1076
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.leaderboard.shouldAutoRotate."
+"description"
+msgstr "防止排行榜（贈禮／歡呼／剪輯等）自動輪流切換頁面。"
+
+#: /src/trubbel/settings/channel/chat.js:295
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.links.clip_replace"
+msgstr "取代剪輯片段網址"
+
+#: /src/trubbel/settings/channel/chat.js:295
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.links.clip_replace.description"
+msgstr "將聊天室入面嘅 `/clip/` 連結取代成 `clips.twitch.tv` 格式。"
+
+#: /src/trubbel/settings/channel/chat.js:308
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.links.steam_inspect"
+msgstr "可點擊嘅 Steam 檢視連結"
+
+#: /src/trubbel/settings/channel/chat.js:308
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.links.steam_inspect.description"
+msgstr ""
+"啟用後，聊天室入面嘅 [Steam 檢視連結](https://developer.valvesoftware.com/"
+"wiki/Steam_browser_protocol) 會變成可以直接點擊。"
+
+#: /src/trubbel/settings/channel/chat.js:335
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.markdown"
+msgstr "啟用 Markdown"
+
+#: /src/trubbel/settings/channel/chat.js:323
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.markdown.info.description"
+msgstr "⚠️ 請注意，只有同樣啟用咗呢啲設定嘅用戶先至睇到呢啲效果。"
+
+#: /src/trubbel/settings/channel/chat.js:350
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.messages.highlight"
+msgstr "滑鼠懸停時醒目提示訊息"
+
+#: /src/trubbel/settings/channel/chat.js:367
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.messages.highlight.color"
+msgstr "懸停醒目提示顏色"
+
+#: /src/trubbel/settings/channel/chat.js:367
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.messages.highlight.color."
+"description"
+msgstr "醒目提示訊息嘅背景顏色。"
+
+#: /src/trubbel/settings/channel/chat.js:350
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.messages.highlight.description"
+msgstr "醒目提示同一位用戶嘅所有訊息。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:146
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.2"
+msgstr "用戶名稱"
+
+#: /src/trubbel/settings/channel/chat.js:360
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.messages.highlight.values.2"
+msgstr "整條訊息"
+
+#: /src/trubbel/settings/channel/chat.js:452
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator"
+msgstr "鍵盤管理"
+
+#: /src/trubbel/settings/channel/chat.js:481
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.ban_key"
+msgstr "封鎖按鍵"
+
+#: /src/trubbel/settings/channel/chat.js:1240
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.highlight-color"
+msgstr "醒目提示顏色"
+
+#: /src/trubbel/settings/channel/chat.js:545
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.color.description"
+msgstr "已選取訊息嘅顏色。"
+
+#: /src/trubbel/settings/channel/chat.js:528
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.confirm"
+msgstr "需要確認"
+
+#: /src/trubbel/settings/channel/chat.js:528
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.confirm.description"
+msgstr "喺 3 秒內再撳多一次按鍵嚟確認操作。"
+
+#: /src/trubbel/settings/channel/chat.js:537
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.confirm.values.0"
+msgstr "永不"
+
+#: /src/trubbel/settings/channel/chat.js:538
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.confirm.values.1"
+msgstr "僅限封鎖"
+
+#: /src/trubbel/settings/channel/chat.js:539
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.confirm.values.2"
+msgstr "封鎖同停權"
+
+#: /src/trubbel/settings/channel/chat.js:503
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.delete_key"
+msgstr "刪除按鍵"
+
+#: /src/trubbel/settings/channel/chat.js:452
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.description"
+msgstr ""
+"按住 `CTRL` + `SHIFT` 再撳 `↑`／`↓` 瀏覽訊息，然後使用以下按鍵操作。撳 `ESC` "
+"取消。"
+
+#: /src/trubbel/settings/channel/chat.js:469
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.key"
+msgstr "導航快捷鍵"
+
+#: /src/trubbel/settings/channel/chat.js:469
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.key.description"
+msgstr ""
+"錄製**向上**移動嘅快捷鍵（例如 `Ctrl` + `Shift` + `↑`）。向下移動會使用相同修"
+"飾鍵配 `↓`。必須包含至少一個修飾鍵，而且唔可以同[快速回覆]"
+"(~add_ons.trubbel_s_utilities.channel.chat.messages.reply_navigator)用相同嘅"
+"修飾鍵。"
+
+#: /src/trubbel/settings/channel/chat.js:559
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.stay"
+msgstr "操作後停留在訊息上"
+
+#: /src/trubbel/settings/channel/chat.js:559
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.stay.description"
+msgstr ""
+"封鎖、停權或刪除之後，保持選取該訊息（顯示為灰色），方便你繼續由嗰度向上或向"
+"下導航。撳 `ESC` 退出。"
+
+#: /src/trubbel/settings/channel/chat.js:659
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_shortcuts.timeout_duration"
+msgstr "停權時長"
+
+#: /src/trubbel/settings/channel/chat.js:659
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.mod_shortcuts.timeout_duration."
+"description"
+msgstr "停權秒數。有效範圍：1 - 1209600（14 日）。"
+
+#: /src/trubbel/settings/channel/chat.js:492
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.timeout_key"
+msgstr "停權按鍵"
+
+#: /src/trubbel/settings/channel/chat.js:606
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_shortcuts"
+msgstr "啟用管理員快捷鍵"
+
+#: /src/trubbel/settings/channel/chat.js:647
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_shortcuts.ban"
+msgstr "封鎖用戶"
+
+#: /src/trubbel/settings/channel/chat.js:623
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_shortcuts.delete"
+msgstr "刪除訊息"
+
+#: /src/trubbel/settings/channel/chat.js:606
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.mod_shortcuts.description"
+msgstr "點擊用戶名稱時，搭配以下修飾鍵使用："
+
+#: /src/trubbel/settings/channel/chat.js:635
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_shortcuts.timeout"
+msgstr "停權用戶"
+
+#: /src/trubbel/settings/channel/chat.js:391
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.moderation.context"
+msgstr "啟用右鍵功能選單"
+
+#: /src/trubbel/settings/channel/chat.js:391
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.moderation.context.description"
+msgstr ""
+"咁樣你就可以用*類似 BetterTTV (BTTV)* 嘅右鍵選單嚟管理聊天室，包括封鎖、停權"
+"、清除、刪除。"
+
+#: /src/trubbel/settings/channel/chat.js:408
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.moderation.context.highlight"
+msgstr "訊息醒目提示"
+
+#: /src/trubbel/settings/channel/chat.js:408
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.moderation.context.highlight."
+"description"
+msgstr "醒目提示你右鍵點擊嘅訊息。"
+
+#: /src/trubbel/settings/channel/chat.js:434
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.moderation.context.options"
+msgstr "右鍵點擊範圍"
+
+#: /src/trubbel/settings/channel/chat.js:443
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.moderation.context.options.values."
+"messages1"
+msgstr "整條訊息"
+
+#: /src/trubbel/settings/channel/chat.js:444
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.moderation.context.options.values."
+"messages2"
+msgstr "整條訊息（嵌入內容同連結除外）"
+
+#: /src/trubbel/settings/channel/chat.js:442
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.moderation.context.options.values."
+"usernames"
+msgstr "僅限用戶名稱"
+
+#: /src/trubbel/settings/channel/chat.js:420
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.moderation.context.priority"
+msgstr "醒目提示優先順序"
+
+#: /src/trubbel/settings/channel/chat.js:420
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.moderation.context.priority."
+"description"
+msgstr ""
+"訊息醒目提示嘅優先順序。詳情請參閱 [聊天室 > 篩選 > 醒目提示]"
+"(~chat.filtering.highlight)。"
+
+#: /src/trubbel/settings/channel/chat.js:757
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.popout.title_name"
+msgstr "喺彈出聊天室顯示頻道名稱"
+
+#: /src/trubbel/settings/channel/chat.js:757
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.popout.title_name.description"
+msgstr "啟用後，聊天室上方嘅「實況聊天室」文字會改為顯示實況主嘅用戶名稱。"
+
+#: /src/trubbel/settings/channel/chat.js:772
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.prediction.notifications"
+msgstr "預測開始通知"
+
+#: /src/trubbel/settings/channel/chat.js:787
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.prediction.notifications.only_"
+"unfocused"
+msgstr "只有分頁未喺前景時先通知"
+
+#: /src/trubbel/settings/channel/chat.js:787
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.prediction.notifications.only_"
+"unfocused.description"
+msgstr "如果你已經睇緊呢個 Twitch 分頁，就跳過通知。"
+
+#: /src/trubbel/settings/channel/chat.js:804
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.prediction.notifications.require_"
+"interaction"
+msgstr "保留通知直到手動關閉"
+
+#: /src/trubbel/settings/channel/chat.js:823
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews"
+msgstr "顯示揪團預覽"
+
+#: /src/trubbel/settings/channel/chat.js:859
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.chat_settings"
+msgstr "喺揪團預覽顯示聊天室限制"
+
+#: /src/trubbel/settings/channel/chat.js:859
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.raids.previews.chat_settings."
+"description"
+msgstr "喺預覽下方顯示聊天室限制（訂閱者專屬、追隨者專屬、慢速模式等）。"
+
+#: /src/trubbel/settings/channel/chat.js:823
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.description"
+msgstr "進行揪團時顯示目標直播嘅圖片或影片預覽。"
+
+#: /src/trubbel/settings/channel/chat.js:841
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.uptime"
+msgstr "喺揪團預覽顯示開台時間"
+
+#: /src/trubbel/settings/channel/chat.js:841
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.uptime.description"
+msgstr "喺預覽上顯示直播開台時間（如果喺 FFZ 設定啟用咗，亦會顯示內容標籤）。"
+
+#: /src/trubbel/settings/channel/chat.js:833
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.values.1"
+msgstr "圖片預覽"
+
+#: /src/trubbel/settings/channel/chat.js:834
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.values.2"
+msgstr "影片預覽"
+
+#: /src/trubbel/settings/channel/chat.js:717
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.reply_navigator"
+msgstr "快速回覆"
+
+#: /src/trubbel/settings/channel/chat.js:742
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.reply_navigator.color.description"
+msgstr "你回覆緊嗰條訊息嘅顏色。"
+
+#: /src/trubbel/settings/channel/chat.js:717
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.reply_navigator.description"
+msgstr "按住 `CTRL` 再撳 `↑`／`↓` 瀏覽要回覆嘅訊息。撳 `ESC` 取消。"
+
+#: /src/trubbel/settings/channel/chat.js:730
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.reply_navigator.key"
+msgstr "回覆快捷鍵"
+
+#: /src/trubbel/settings/channel/chat.js:730
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.reply_navigator.key.description"
+msgstr ""
+"錄製**向上**移動嘅快捷鍵（例如 `Ctrl` + `↑`）。向下移動會使用相同修飾鍵配 "
+"`↓`。必須包含至少一個修飾鍵，而且唔可以同[鍵盤管理]"
+"(~add_ons.trubbel_s_utilities.channel.chat.moderation.mod_navigator)用相同嘅"
+"修飾鍵。"
+
+#: /src/trubbel/settings/channel/chat.js:879
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.shared_chat.hide-message"
+msgstr "隱藏共享訊息"
+
+#: /src/trubbel/settings/channel/chat.js:893
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.text_replace"
+msgstr "為發出嘅訊息啟用文字取代功能。"
+
+#: /src/trubbel/settings/channel/chat.js:1006
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.timestamps.add_missing"
+msgstr "顯示遺漏嘅時間戳記（實驗性）"
+
+#: /src/trubbel/settings/channel/chat.js:1006
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.timestamps.add_missing.description"
+msgstr "適用於部分本身冇時間戳記嘅聊天室事件。"
+
+#: /src/trubbel/settings/channel/chat.js:1021
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation"
+msgstr "啟用簡易翻譯"
+
+#: /src/trubbel/settings/channel/chat.js:1034
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang"
+msgstr "目標語言"
+
+#: /src/trubbel/settings/channel/chat.js:1034
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.description"
+msgstr "將訊息翻譯成邊種語言。"
+
+#: /src/trubbel/settings/channel/chat.js:1060
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.ar"
+msgstr "阿拉伯文"
+
+#: /src/trubbel/settings/channel/chat.js:1063
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.da"
+msgstr "丹麥文"
+
+#: /src/trubbel/settings/channel/chat.js:1052
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.de"
+msgstr "德文"
+
+#: /src/trubbel/settings/channel/chat.js:1049
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.en"
+msgstr "英文"
+
+#: /src/trubbel/settings/channel/chat.js:1050
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.es"
+msgstr "西班牙文"
+
+#: /src/trubbel/settings/channel/chat.js:1065
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.fi"
+msgstr "芬蘭文"
+
+#: /src/trubbel/settings/channel/chat.js:1051
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.fr"
+msgstr "法文"
+
+#: /src/trubbel/settings/channel/chat.js:1061
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.hi"
+msgstr "印地文"
+
+#: /src/trubbel/settings/channel/chat.js:1053
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.it"
+msgstr "意大利文"
+
+#: /src/trubbel/settings/channel/chat.js:1056
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.ja"
+msgstr "日文"
+
+#: /src/trubbel/settings/channel/chat.js:1057
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.ko"
+msgstr "韓文"
+
+#: /src/trubbel/settings/channel/chat.js:1066
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.nl"
+msgstr "荷蘭文"
+
+#: /src/trubbel/settings/channel/chat.js:1064
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.no"
+msgstr "挪威文"
+
+#: /src/trubbel/settings/channel/chat.js:1067
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.pl"
+msgstr "波蘭文"
+
+#: /src/trubbel/settings/channel/chat.js:1054
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.pt"
+msgstr "葡萄牙文"
+
+#: /src/trubbel/settings/channel/chat.js:1055
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.ru"
+msgstr "俄文"
+
+#: /src/trubbel/settings/channel/chat.js:1062
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.sv"
+msgstr "瑞典文"
+
+#: /src/trubbel/settings/channel/chat.js:1068
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.tr"
+msgstr "土耳其文"
+
+#: /src/trubbel/settings/channel/chat.js:1058
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.zh-"
+"CN"
+msgstr "簡體中文"
+
+#: /src/trubbel/settings/channel/chat.js:1059
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.translation.target_lang.values.zh-"
+"TW"
+msgstr "繁體中文"
+
+#: /src/trubbel/settings/channel/chat.js:917
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.tts"
+msgstr "啟用文字轉語音"
+
+#: /src/trubbel/settings/channel/chat.js:930
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.tts.announce_user"
+msgstr "讀出用戶名稱"
+
+#: /src/trubbel/settings/channel/chat.js:930
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.tts.announce_user.description"
+msgstr "喺訊息前面加上發送者名稱，例如「Alice 話：hello」。"
+
+#: /src/trubbel/settings/channel/chat.js:917
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.tts.description"
+msgstr ""
+"啟用之後，你需要喺 [聊天室 > 動作](~chat.actions) 入面設定，然後揀選 [行內]"
+"(~chat.actions.in_line)、[訊息懸停](~chat.actions.message_hover) 或者 [用戶右"
+"鍵選單](~chat.actions.user_context)。"
+
+#: /src/trubbel/settings/channel/chat.js:990
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.tts.pitch"
+msgstr "音調"
+
+#: /src/trubbel/settings/channel/chat.js:990
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.tts.pitch.description"
+msgstr "語音音調。1 為正常音調。範圍：0 - 2。"
+
+#: /src/trubbel/settings/channel/chat.js:976
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.tts.rate"
+msgstr "語速"
+
+#: /src/trubbel/settings/channel/chat.js:976
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.tts.rate.description"
+msgstr "語音速度。1 為正常速度。範圍：0.1 - 10。"
+
+#: /src/trubbel/settings/channel/chat.js:942
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.tts.voice"
+msgstr "語音"
+
+#: /src/trubbel/settings/channel/chat.js:942
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.tts.voice.description"
+msgstr "語音合成使用嘅聲音。"
+
+#: /src/trubbel/settings/channel/chat.js:962
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.tts.volume"
+msgstr "音量"
+
+#: /src/trubbel/settings/channel/chat.js:962
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.tts.volume.description"
+msgstr "語音音量。1 為最大音量。範圍：0 - 1。"
+
+#: /src/trubbel/settings/channel/chat.js:1091
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.ui.old_viewer_list"
+msgstr "顯示舊版觀眾名單"
+
+#: /src/trubbel/settings/channel/chat.js:1091
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.ui.old_viewer_list.description"
+msgstr "啟用後，點擊聊天室觀眾名單按鈕會改為顯示舊版觀眾清單。"
+
+#: /src/trubbel/settings/channel/chat.js:1106
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer_cards.clickable_mods_vips"
+msgstr "/mods 同 /vips 指令入面嘅用戶名稱可點擊"
+
+#: /src/trubbel/settings/channel/chat.js:1119
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer_cards.clickable_raid"
+msgstr "可點擊嘅揪團訊息"
+
+#: /src/trubbel/settings/channel/chat.js:1119
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer_cards.clickable_raid."
+"description"
+msgstr "令你可以點擊揪團訊息入面嘅用戶名稱嚟打開佢哋嘅觀眾名片。"
+
+#: /src/trubbel/settings/channel/chat.js:1132
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer_cards.recent_messages"
+msgstr "喺觀眾名片顯示近期訊息"
+
+#: /src/trubbel/settings/channel/chat.js:1145
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer_cards.recent_messages.order"
+msgstr "最新訊息位置"
+
+#: /src/trubbel/settings/channel/chat.js:1145
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer_cards.recent_messages.order."
+"description"
+msgstr "揀選最新訊息顯示喺近期訊息清單嘅頂部定底部。"
+
+#: /src/trubbel/settings/channel/vods.js:66
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.progress_bar.position.values.bottom"
+msgstr "底部"
+
+#: /src/trubbel/settings/channel/vods.js:67
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.progress_bar.position.values.top"
+msgstr "頂部"
+
+#: /src/trubbel/settings/channel/chat.js:1164
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.enabled"
+msgstr "啟用自訂觀眾名片"
+
+#: /src/trubbel/settings/channel/chat.js:1180
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.handle-mentions"
+msgstr "處理 @提及點擊"
+
+#: /src/trubbel/settings/channel/chat.js:1180
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.handle-mentions."
+"description"
+msgstr "喺聊天室點擊 @提及時打開自訂觀眾名片。"
+
+#: /src/trubbel/settings/channel/chat.js:1196
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.handle-pinned-messages"
+msgstr "處理置頂訊息點擊"
+
+#: /src/trubbel/settings/channel/chat.js:1196
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.handle-pinned-"
+"messages.description"
+msgstr "喺聊天室置頂訊息點擊用戶名稱時打開自訂觀眾名片。"
+
+#: /src/trubbel/settings/channel/chat.js:1212
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.handle-viewer-list"
+msgstr "處理觀眾名單點擊"
+
+#: /src/trubbel/settings/channel/chat.js:1212
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.handle-viewer-list."
+"description"
+msgstr "喺觀眾名單點擊用戶名稱時打開自訂觀眾名片。"
+
+#: /src/trubbel/settings/channel/chat.js:1228
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.highlight-chat"
+msgstr "打開觀眾名片時醒目提示訊息"
+
+#: /src/trubbel/settings/channel/chat.js:1401
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.mod-tabs"
+msgstr "管理分頁"
+
+#: /src/trubbel/settings/channel/chat.js:1401
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.mod-tabs.description"
+msgstr "揀選自訂觀眾名片上面顯示邊啲分頁。拖曳可以更改排列順序。"
+
+#: /src/trubbel/settings/channel/chat.js:1337
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.more-options"
+msgstr "更多選項選單"
+
+#: /src/trubbel/settings/channel/chat.js:1337
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.more-options."
+"description"
+msgstr "揀選自訂觀眾名片「更多選項」選單入面顯示邊啲操作。拖曳可以更改排列順序。"
+
+#: /src/trubbel/settings/channel/chat.js:1418
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.notes.description"
+msgstr ""
+"你喺自訂觀眾名片為用戶寫低嘅私人備註。備註會儲存在本機，並包含喺 FFZ 設定備份"
+"入面。"
+
+#: /src/trubbel/settings/channel/chat.js:1313
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.show-avatar-tooltip"
+msgstr "顯示頭像懸停預覽"
+
+#: /src/trubbel/settings/channel/chat.js:1313
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.show-avatar-tooltip."
+"description"
+msgstr ""
+"喺自訂觀眾名片將滑鼠移到用戶頭像或「發言自」頻道頭像上時，顯示較大尺寸嘅頭像"
+"。"
+
+#: /src/trubbel/settings/channel/chat.js:1301
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.show-badges"
+msgstr "顯示用戶徽章"
+
+#: /src/trubbel/settings/channel/chat.js:1301
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.show-badges."
+"description"
+msgstr "喺自訂觀眾名片顯示用戶已獲得嘅徽章。"
+
+#: /src/trubbel/settings/channel/chat.js:1289
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.show-banner"
+msgstr "顯示用戶橫幅"
+
+#: /src/trubbel/settings/channel/chat.js:1289
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.show-banner."
+"description"
+msgstr "喺名片頂部背景顯示用戶嘅個人檔案橫幅圖片。"
+
+#: /src/trubbel/settings/channel/chat.js:1265
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.show-native-button"
+msgstr "顯示原生名片按鈕"
+
+#: /src/trubbel/settings/channel/chat.js:1265
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.show-native-button."
+"description"
+msgstr "顯示用嚟打開 Twitch 原生觀眾名片嘅按鈕。"
+
+#: /src/trubbel/settings/channel/chat.js:1325
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.show-paints"
+msgstr "顯示 7TV 名稱塗裝"
+
+#: /src/trubbel/settings/channel/chat.js:1325
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.show-paints."
+"description"
+msgstr ""
+"喺自訂觀眾名片、「訊息」分頁以及即時聊天訊息入面，為用戶名稱顯示 7TV 名稱塗裝"
+"。"
+
+#: /src/trubbel/settings/channel/chat.js:1277
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.show-popout-button"
+msgstr "顯示彈出按鈕"
+
+#: /src/trubbel/settings/channel/chat.js:1277
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.show-popout-button."
+"description"
+msgstr "顯示用嚟喺彈出視窗打開 Twitch 觀眾名片嘅按鈕。"
+
+#: /src/trubbel/settings/channel/chat.js:1252
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.temp-highlight-color"
+msgstr "暫時醒目提示顏色"
+
+#: /src/trubbel/settings/channel/chat.js:1355
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.viewer-cards.timeout-buttons"
+msgstr "停權按鈕"
+
+#: /src/trubbel/settings/channel/chat.js:1355
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.timeout-buttons."
+"description"
+msgstr "設定會喺自訂觀眾名片出現嘅自訂停權按鈕。"
+
+#: /src/trubbel/settings/channel/mod-view.js:27
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.mod_view.activity_feed.context"
+msgstr "啟用右鍵功能選單"
+
+#: /src/trubbel/settings/channel/mod-view.js:27
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.mod_view.activity_feed.context."
+"description"
+msgstr "令你可以直接透過活動動態進行管理，喺動態入面任何位置右鍵點擊都會彈出選單。"
+
+#: /src/trubbel/settings/channel/mod-view.js:44
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.mod_view.activity_feed.tooltips"
+msgstr "滑鼠懸停時顯示表情符號同歡呼提示"
+
+#: /src/trubbel/settings/channel/mod-view.js:62
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.mod_view.auto"
+msgstr "啟用自動進入管理檢視"
+
+#: /src/trubbel/settings/channel/mod-view.js:62
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.mod_view.auto.description"
+msgstr "如果你係目前頻道嘅管理員，會自動切換至管理檢視。"
+
+#: /src/trubbel/settings/channel/mod-view.js:81
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.mod_view.landing"
+msgstr "更佳起始頁"
+
+#: /src/trubbel/settings/channel/mod-view.js:81
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.mod_view.landing.description"
+msgstr ""
+"取代 Twitch 原生嘅 [twitch.tv/moderator](https://www.twitch.tv/moderator) 起"
+"始頁——即係你管理嘅頻道清單。"
+
+#: /src/trubbel/settings/channel/player.js:26
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.ads.mute"
+msgstr "廣告期間靜音"
+
+#: /src/trubbel/settings/channel/player.js:154
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.auto_reset"
+msgstr "發生錯誤時自動重設"
+
+#: /src/trubbel/settings/channel/player.js:154
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.player.auto_reset.description"
+msgstr ""
+"當播放器回報播放錯誤（例如 `#1000`、`#2000`、`#3000`、`#4000` 或 `#5000`）時"
+"，自動重設播放器。"
+
+#: /src/trubbel/settings/channel/player.js:41
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.channel_specific.enabled"
+msgstr "啟用特定頻道設定"
+
+#: /src/trubbel/settings/channel/player.js:54
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.channel_specific.manage"
+msgstr "管理特定頻道設定"
+
+#: /src/trubbel/settings/twilight/clips.js:33
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.clip.download"
+msgstr "喺剪輯片段顯示下載按鈕"
+
+#: /src/trubbel/settings/channel/player.js:69
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.disable_hotkeys"
+msgstr "停用播放器鍵盤快捷鍵"
+
+#: /src/trubbel/settings/channel/player.js:167
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.latency_reset"
+msgstr "啟用延遲自動重設"
+
+#: /src/trubbel/settings/channel/player.js:167
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.player.latency_reset.description"
+msgstr ""
+"當你落後直播進度太多時自動重設播放器：低延遲直播超過 **10 秒**，或一般延遲直"
+"播超過 **15 秒**。"
+
+#: /src/trubbel/settings/channel/player.js:84
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute"
+msgstr "啟用自動靜音或暫停直播"
+
+#: /src/trubbel/settings/channel/player.js:97
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute_"
+"option1"
+msgstr "選項"
+
+#: /src/trubbel/settings/channel/player.js:105
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute_"
+"option1.values.mute"
+msgstr "自動靜音"
+
+#: /src/trubbel/settings/channel/player.js:106
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute_"
+"option1.values.pause"
+msgstr "自動暫停"
+
+#: /src/trubbel/settings/channel/player.js:112
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute_"
+"option2"
+msgstr "自動恢復播放／取消靜音"
+
+#: /src/trubbel/settings/channel/player.js:112
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute_"
+"option2.description"
+msgstr "當你返轉頭時，會自動恢復播放或取消直播靜音。"
+
+#: /src/trubbel/settings/channel/player.js:84
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.player.livestream.auto_pause_mute."
+"description"
+msgstr "瀏覽**首頁**、**關於**、**時間表**或**影片**分頁時，自動將直播靜音或暫停。"
+
+#: /src/trubbel/settings/channel/player.js:126
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.quality.always_best"
+msgstr "永遠使用最高畫質"
+
+#: /src/trubbel/settings/channel/player.js:139
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.player.quality.keep_visible"
+msgstr "喺背景分頁保持畫質（實驗性）"
+
+#: /src/trubbel/settings/channel/player.js:139
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.player.quality.keep_visible.description"
+msgstr "防止 Twitch 喺分頁或視窗唔係前景時自動降低直播畫質。"
+
+#: /src/trubbel/settings/channel/vods.js:24
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.playback.pause"
+msgstr "停用 VOD 點擊畫面暫停功能"
+
+#: /src/trubbel/settings/channel/vods.js:38
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.progress_bar"
+msgstr "啟用自訂進度條"
+
+#: /src/trubbel/settings/channel/vods.js:38
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.vods.progress_bar.description"
+msgstr "當播放器控制列隱藏時，喺 VOD 底部顯示自訂進度條，支援全螢幕同一般檢視模式。"
+
+#: /src/trubbel/settings/channel/vods.js:51
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.vods.progress_bar.position.description"
+msgstr "揀選進度條顯示嘅位置。"
+
+#: /src/trubbel/settings/channel/vods.js:76
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.seeking"
+msgstr "啟用自訂快轉／倒轉"
+
+#: /src/trubbel/settings/channel/vods.js:89
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.seeking.amount"
+msgstr "自訂快轉／倒轉秒數"
+
+#: /src/trubbel/settings/channel/vods.js:89
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.vods.seeking.amount.description"
+msgstr "使用方向鍵時快轉／倒轉嘅秒數。"
+
+#: /src/trubbel/settings/channel/vods.js:76
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.vods.seeking.description"
+msgstr "Twitch 預設快轉／倒轉為 `10` 秒。啟用後可以喺下面自訂秒數。"
+
+#: /src/trubbel/settings/channel/vods.js:105
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.seeking.fbf"
+msgstr "啟用逐格快轉／倒轉"
+
+#: /src/trubbel/settings/channel/vods.js:120
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted"
+msgstr "自動跳過靜音片段"
+
+#: /src/trubbel/settings/channel/vods.js:203
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek"
+msgstr "唔好跳過手動拉進度條進入嘅靜音片段"
+
+#: /src/trubbel/settings/channel/vods.js:203
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.manual_seek."
+"description"
+msgstr "只喺正常播放到達靜音片段時先跳過。直接拉進度條跳入靜音片段時會繼續播放。"
+
+#: /src/trubbel/settings/channel/vods.js:184
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_position"
+msgstr "提示位置"
+
+#: /src/trubbel/settings/channel/vods.js:184
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.description"
+msgstr "揀選靜音片段提示喺播放器入面出現嘅位置。"
+
+#: /src/trubbel/settings/channel/vods.js:159
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification"
+msgstr "跳過靜音片段時顯示提示"
+
+#: /src/trubbel/settings/channel/vods.js:170
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification."
+"duration"
+msgstr "已跳過提示顯示時間"
+
+#: /src/trubbel/settings/channel/vods.js:170
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notification."
+"duration.description"
+msgstr "跳過靜音片段後提示維持顯示嘅秒數。有效範圍：1 - 60。"
+
+#: /src/trubbel/settings/channel/vods.js:133
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming"
+msgstr "靜音片段開始前顯示提示"
+
+#: /src/trubbel/settings/channel/vods.js:133
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming."
+"description"
+msgstr "喺跳過靜音片段之前，於播放器入面顯示提示，並包含靜音片段嘅長度。"
+
+#: /src/trubbel/settings/channel/vods.js:145
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming."
+"duration"
+msgstr "預告提示時間"
+
+#: /src/trubbel/settings/channel/vods.js:145
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.upcoming."
+"duration.description"
+msgstr "喺靜音片段開始前幾多秒顯示提示。有效範圍：1 - 60。"
+
+#: /src/trubbel/settings/dashboard/dashboard.js:16
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.dashboard.video_producer.deletion_date"
+msgstr "顯示影片刪除日期"
+
+#: /src/trubbel/settings/dashboard/dashboard.js:16
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.dashboard.video_producer.deletion_date."
+"description"
+msgstr "永遠顯示過往直播預定被刪除嘅日期。"
+
+#: /src/trubbel/settings/directory/following.js:19
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.following.followed_channels"
+msgstr "顯示頻道追隨日期"
+
+#: /src/trubbel/settings/directory/following.js:19
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.directory.following.followed_channels."
+"description"
+msgstr ""
+"呢個選項會喺[已追隨頻道](https://twitch.tv/directory/following/channels)頁面"
+"顯示你追隨該頻道嘅日期。"
+
+#: /src/trubbel/settings/directory/following.js:37
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.following.tabs"
+msgstr "啟用追隨統計"
+
+#: /src/trubbel/settings/directory/following.js:53
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.following.tabs.channels"
+msgstr "顯示已追隨頻道總數"
+
+#: /src/trubbel/settings/directory/following.js:53
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.directory.following.tabs.channels.description"
+msgstr "喺 `頻道` 分頁顯示你追隨緊嘅頻道總數。"
+
+#: /src/trubbel/settings/directory/thumbnails.js:13
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.thumbnails.preview"
+msgstr "啟用縮圖預覽"
+
+#: /src/trubbel/settings/twilight/sidebar.js:88
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.audio"
+msgstr "為預覽啟用聲音"
+
+#: /src/trubbel/settings/twilight/sidebar.js:88
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.audio.description"
+msgstr "請留意，呢個功能會使用你觀看直播嘅預設音量，部分直播可能會比較大聲。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:100
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality"
+msgstr "預覽畫質"
+
+#: /src/trubbel/settings/twilight/sidebar.js:110
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.1080p60"
+msgstr "1080p60"
+
+#: /src/trubbel/settings/twilight/sidebar.js:115
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.160p30"
+msgstr "160p"
+
+#: /src/trubbel/settings/twilight/sidebar.js:114
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.360p30"
+msgstr "360p"
+
+#: /src/trubbel/settings/twilight/sidebar.js:113
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.480p30"
+msgstr "480p"
+
+#: /src/trubbel/settings/twilight/sidebar.js:112
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.720p30"
+msgstr "720p"
+
+#: /src/trubbel/settings/twilight/sidebar.js:111
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.720p60"
+msgstr "720p60"
+
+#: /src/trubbel/settings/twilight/sidebar.js:109
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.quality.values.chunked"
+msgstr "來源畫質"
+
+#: /src/trubbel/settings/inventory/drops.js:26
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.inventory.drops.channel"
+msgstr "可用時顯示掉寶資訊"
+
+#: /src/trubbel/settings/inventory/drops.js:26
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.inventory.drops.channel.description"
+msgstr "喺播放器下方顯示目前直播更準確嘅掉寶詳情。"
+
+#: /src/trubbel/settings/inventory/drops.js:45
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.inventory.drops.claim"
+msgstr "啟用自動領取"
+
+#: /src/trubbel/settings/inventory/drops.js:45
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.inventory.drops.claim.description"
+msgstr "每 30 分鐘檢查一次有冇可領取嘅掉寶，並自動幫你領取。"
+
+#: /src/trubbel/settings/inventory/drops.js:62
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.inventory.drops.claim.notification"
+msgstr "領取掉寶時顯示通知"
+
+#: /src/trubbel/settings/inventory/drops.js:81
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.inventory.drops.collapsible"
+msgstr "啟用可摺疊掉寶"
+
+#: /src/trubbel/settings/inventory/drops.js:81
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.inventory.drops.collapsible.description"
+msgstr "令你可以切換顯示或隱藏掉寶同獎勵，幫你保持頁面整潔。"
+
+#: /src/trubbel/settings/inventory/drops.js:96
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.inventory.drops.detailed"
+msgstr "顯示詳細掉寶資訊"
+
+#: /src/trubbel/settings/inventory/drops.js:96
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.inventory.drops.detailed.description"
+msgstr "顯示更準確嘅掉寶資訊同進度。"
+
+#: /src/trubbel/settings/twilight/ai-consent.js:48
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.ai_consent.warning"
+msgstr "允許顯示 AI 警告"
+
+#: /src/trubbel/settings/twilight/clips.js:18
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.clips.subdomain"
+msgstr "停留喺 clips 子網域"
+
+#: /src/trubbel/settings/twilight/clips.js:18
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.clips.subdomain.description"
+msgstr ""
+"防止 Twitch 喺你瀏覽剪輯片段時，將你由 `clips.twitch.tv` 重新導向去 "
+"`www.twitch.tv/channel/clip/`。"
+
+#: /src/trubbel/settings/twilight/custom-style.js:48
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.css.custom"
+msgstr "自訂 CSS"
+
+#: /src/trubbel/settings/twilight/custom-style.js:48
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.css.custom.description"
+msgstr "純 CSS 樣式，輸入時會即時套用到 Twitch。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline"
+msgstr "顯示頭像邊框"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.avatar_outline."
+"description"
+msgstr "喺側邊欄頭像周圍顯示彩色邊框。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories"
+msgstr "可點擊分類"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.clickable_categories."
+"description"
+msgstr "點擊直播嘅分類會打開該分類目錄，而唔係進入頻道。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events"
+msgstr "精簡活動顯示"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.compact_events."
+"description"
+msgstr ""
+"當頻道有多於一個活動時，喺直播項目上以單行圖示一次過顯示晒所有活動（連同發燒"
+"列車等級同連續觀看次數），而唔係只顯示最重要嗰個。提示工具會一直完整顯示每個"
+"活動。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.enabled"
+msgstr "啟用自訂側邊欄"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.events.manage."
+"description"
+msgstr "揀選要喺直播項目同提示工具上顯示邊啲活動。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled"
+msgstr "啟用資料夾"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.enabled."
+"description"
+msgstr ""
+"將頻道分組放入資料夾，喺側邊欄以可摺疊區塊顯示。已釘選頻道會留喺最頂部，唔會"
+"喺資料夾入面顯示。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_empty"
+msgstr "當資料夾入面所有頻道都離線時隱藏該資料夾"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:234
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.folders.hide_offline"
+msgstr "資料夾入面只顯示開緊台嘅頻道"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format"
+msgstr "國際化名稱"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.description"
+msgstr "顯示國際化顯示名稱。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:144
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.0"
+msgstr "國際化名稱 (用戶名稱)"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:145
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.name_format.values.1"
+msgstr "國際化名稱"
+
+#: /src/trubbel/settings/twilight/sidebar.js:37
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.type"
+msgstr "預覽類型"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:307
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.audio"
+msgstr "預覽聲音"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay"
+msgstr "提示工具延遲"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.delay."
+"description"
+msgstr "滑鼠懸停幾耐先顯示提示工具（以毫秒計算）。輸入 `0` 代表無延遲。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.description"
+msgstr ""
+"**備註：** 帶有內容警告（例如成人分級遊戲）嘅直播影片預覽，可能會顯示「適合特"
+"定觀眾」覆蓋圖層。喺提示工具打開時按住 **Shift** 鍵固定佢，然後點擊預覽入面"
+"嘅**開始觀看**。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size"
+msgstr "提示工具大小"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.size.description"
+msgstr "調整提示工具同佢入面預覽嘅大小。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:282
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.0"
+msgstr "無預覽"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:283
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.1"
+msgstr "縮圖"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:284
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.values.2"
+msgstr "影片"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:56
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_all"
+msgstr "永遠顯示所有頻道"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:56
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_all.description"
+msgstr "一次過列出所有頻道，唔顯示**顯示更多**／**顯示較少**按鈕。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:95
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars"
+msgstr "顯示頭像"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:95
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_avatars.description"
+msgstr "當側邊欄摺疊時，頭像會一直顯示。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:368
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.show_"
+"offline_channels"
+msgstr "顯示離線頻道"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:68
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.sort"
+msgstr "排序方式"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:68
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.sort.description"
+msgstr ""
+"已追隨頻道嘅排序方式。你亦都可以點擊側邊欄頂部嘅「已追隨頻道」嚟更改。開緊台"
+"嘅頻道永遠會排喺離線頻道前面。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback"
+msgstr "無分類時顯示標題"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.title_fallback."
+"description"
+msgstr "當直播冇設定分類時，喺嗰個位置顯示直播標題。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count"
+msgstr "觀眾人數"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:127
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.0"
+msgstr "隱藏"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:128
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.1"
+msgstr "完整"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:129
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.viewer_count.values.2"
+msgstr "簡短"
+
+#: /src/trubbel/settings/twilight/moderator.js:18
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.moderator.channels"
+msgstr "顯示開緊台嘅已管理頻道"
+
+#: /src/trubbel/settings/twilight/prime.js:14
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.prime.yapr"
+msgstr "又一個 Prime 提醒"
+
+#: /src/trubbel/settings/twilight/sidebar.js:412
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.expand"
+msgstr "滑鼠懸停時自動展開側邊欄"
+
+#: /src/trubbel/settings/twilight/sidebar.js:427
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.expand.delay"
+msgstr "懸停延遲"
+
+#: /src/trubbel/settings/twilight/sidebar.js:427
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.expand.delay."
+"description"
+msgstr "滑鼠懸停幾耐先展開側邊欄（以毫秒計算）。輸入 `0` 代表無延遲。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:412
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.expand.description"
+msgstr "同上面嘅設定一齊用時，_可能_會互相干擾。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:333
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels"
+msgstr "啟用已釘選頻道"
+
+#: /src/trubbel/settings/twilight/sidebar.js:382
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.manage"
+msgstr "管理已釘選頻道"
+
+#: /src/trubbel/settings/twilight/sidebar.js:382
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels."
+"manage.description"
+msgstr "新增、移除同重新排列你嘅已釘選頻道。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:348
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.sort"
+msgstr "排序依據"
+
+#: /src/trubbel/settings/twilight/sidebar.js:238
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers."
+"values.2"
+msgstr "字母順序"
+
+#: /src/trubbel/settings/twilight/sidebar.js:356
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.sort."
+"values.manual"
+msgstr "手動（新增順序）"
+
+#: /src/trubbel/settings/twilight/sidebar.js:240
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers."
+"values.4"
+msgstr "觀眾人數（由低至高）"
+
+#: /src/trubbel/settings/twilight/sidebar.js:239
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers."
+"values.3"
+msgstr "觀眾人數（由高至低）"
+
+#: /src/trubbel/settings/twilight/sidebar.js:395
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.show_more.expand"
+msgstr "自動展開頻道"
+
+#: /src/trubbel/settings/twilight/sidebar.js:21
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview"
+msgstr "啟用側邊欄預覽"
+
+#: /src/trubbel/settings/twilight/sidebar.js:53
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.delay"
+msgstr "預覽延遲"
+
+#: /src/trubbel/settings/twilight/sidebar.js:53
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.delay.description"
+msgstr "滑鼠懸停幾耐先顯示預覽（以毫秒計算）。輸入 `0` 代表無延遲。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:306
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.hide_native_tooltips"
+msgstr "隱藏原生側邊欄提示工具"
+
+#: /src/trubbel/settings/twilight/sidebar.js:306
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.hide_native_tooltips."
+"description"
+msgstr "建議啟用呢個選項。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:155
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_category"
+msgstr "顯示直播分類"
+
+#: /src/trubbel/settings/twilight/sidebar.js:155
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_category."
+"description"
+msgstr "喺預覽下方顯示直播分類。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:227
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers"
+msgstr "顯示共同實況主"
+
+#: /src/trubbel/settings/twilight/sidebar.js:227
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers."
+"description"
+msgstr "可用時顯示共同實況（Watch Party）嘅參與者。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:237
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_costreamers."
+"values.1"
+msgstr "預設"
+
+#: /src/trubbel/settings/twilight/sidebar.js:191
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_gift_discount"
+msgstr "顯示贈送訂閱折扣"
+
+#: /src/trubbel/settings/twilight/sidebar.js:191
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_gift_discount."
+"description"
+msgstr "可用時顯示贈送訂閱折扣資訊。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:203
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_guests"
+msgstr "顯示直播嘉賓"
+
+#: /src/trubbel/settings/twilight/sidebar.js:203
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_guests.description"
+msgstr "可用時顯示嘉賓資訊。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:179
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_hype_train"
+msgstr "顯示發燒列車"
+
+#: /src/trubbel/settings/twilight/sidebar.js:179
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_hype_train."
+"description"
+msgstr "可用時顯示發燒列車資訊。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:215
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_sponsorship"
+msgstr "顯示贊助資訊"
+
+#: /src/trubbel/settings/twilight/sidebar.js:215
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_sponsorship."
+"description"
+msgstr "可用時顯示贊助資訊。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:143
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_title"
+msgstr "顯示直播標題"
+
+#: /src/trubbel/settings/twilight/sidebar.js:143
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_title.description"
+msgstr "喺預覽下方顯示直播標題。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:121
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime"
+msgstr "顯示開台時間"
+
+#: /src/trubbel/settings/twilight/sidebar.js:121
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_uptime.description"
+msgstr "喺預覽上邊度顯示開台時間。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:167
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_viewer_count"
+msgstr "顯示觀眾人數"
+
+#: /src/trubbel/settings/twilight/sidebar.js:167
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_viewer_count."
+"description"
+msgstr "喺預覽下方顯示觀眾人數。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:246
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.show_watch_streak"
+msgstr "顯示連續觀看紀錄"
+
+#: /src/trubbel/settings/twilight/sidebar.js:246
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar.preview.show_watch_streak."
+"description"
+msgstr "可用時顯示你喺該頻道嘅連續觀看紀錄。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:71
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.size"
+msgstr "預覽大小"
+
+#: /src/trubbel/settings/twilight/sidebar.js:71
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.size.description"
+msgstr "調整預覽彈出視窗嘅大小。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:258
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.tooltip_background"
+msgstr "提示工具背景"
+
+#: /src/trubbel/settings/twilight/sidebar.js:294
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.tooltip_border"
+msgstr "提示工具邊框"
+
+#: /src/trubbel/settings/twilight/sidebar.js:282
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.tooltip_text"
+msgstr "提示工具文字"
+
+#: /src/trubbel/settings/twilight/sidebar.js:270
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.tooltip_title"
+msgstr "提示工具標題"
+
+#: /src/trubbel/settings/twilight/sidebar.js:47
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.type.values.image"
+msgstr "圖片（縮圖）"
+
+#: /src/trubbel/settings/twilight/sidebar.js:46
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.type.values.video"
+msgstr "影片（即時播放器）"
+
+#: /src/trubbel/settings/twilight/timestamp.js:17
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.timestamp.info.description"
+msgstr ""
+"自訂時間格式係使用 [Day.js](https://day.js.org/docs/en/display/format) 函式庫"
+"嚟格式化。"
+
+#: /src/trubbel/settings/twilight/timestamp.js:28
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.timestamp.search"
+msgstr "喺搜尋頁面顯示準確時間戳記"
+
+#: /src/trubbel/settings/twilight/timestamp.js:40
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.timestamp.search.format"
+msgstr "時間戳記格式"
+
+#: /src/trubbel/settings/twilight/timestamp.js:70
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.timestamp.search.relative"
+msgstr "包含相對時間戳記"
+
+#: /src/trubbel/settings/twilight/timestamp.js:70
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.timestamp.search.relative.description"
+msgstr "喺結尾顯示相對時間戳記，例如 `(2 日前)`、`(2 個月前)`、`(2 年前)`。"
+
+#: /src/trubbel/settings/twilight/tooltips.js:12
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.tooltips.behaviour.instant"
+msgstr "即時顯示 Twitch 提示工具"
+
+#: /src/trubbel/settings/twilight/tooltips.js:12
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.tooltips.behaviour.instant.description"
+msgstr ""
+"Twitch 為佢哋嘅提示工具加咗好煩人嘅延遲，而且游標移過去時又唔會消失。呢個功能"
+"會修復呢個問題。"
+
+#: /src/trubbel/settings/twilight/whispers.js:34
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.whispers.window.height"
+msgstr "視窗高度"
+
+#: /src/trubbel/settings/twilight/whispers.js:50
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.whispers.window.width"
+msgstr "視窗寬度"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:123
+#, icu-message-format
+msgid "social.button"
+msgstr "贏取你嘅徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:116
+#, icu-message-format
+msgid "social.description.1"
+msgstr "{userName} 因為社交貼文達到 100 次觀看而獲得 Icon 徽章。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:117
+#, icu-message-format
+msgid "social.description.2"
+msgstr "{userName} 因為社交貼文達到 10"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:118
+#, icu-message-format
+msgid "social.description.3"
+msgstr "{userName} 因為社交貼文達到 100"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:121
+#, icu-message-format
+msgid "social.header"
+msgstr "社交媒體徽章"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:173
+#, icu-message-format
+msgid "sub.description"
+msgstr "{userName} 喺 {channelName} 嘅頻道訂閱滿 {durationLabel}。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:182
+#, icu-message-format
+msgid "sub.description-plain"
+msgstr "{userName} 已訂閱 {channelName} 嘅頻道。"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:192
+#, icu-message-format
+msgid "sub.follow"
+msgstr "追隨"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:168
+#, icu-message-format
+msgid "sub.header"
+msgstr "{channelName} 嘅訂閱者徽章（{tierLabel}{durationLabel}）"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:178
+#, icu-message-format
+msgid "sub.header-plain"
+msgstr "{channelName} 嘅訂閱者徽章{tierLabel}"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:166
+#, icu-message-format
+msgid "sub.months"
+msgstr "{months, number} 個月"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:190
+#, icu-message-format
+msgid "sub.subscribe"
+msgstr "訂閱"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:171
+#, icu-message-format
+msgid "sub.tier-prefix"
+msgstr "第 {tier} 級， "
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:165
+#, icu-message-format
+msgid "sub.years"
+msgstr "{years, number} 年"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:42
+#, icu-message-format
+msgid "thumbnail"
+msgstr "剪輯片段縮圖"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:16
+#, icu-message-format
+msgid "trubbel.mod-landing.badge.editor"
+msgstr "編輯"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:31
+#, icu-message-format
+msgid "trubbel.mod-landing.badge.founder"
+msgstr "創始者"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:79
+#, icu-message-format
+msgid "trubbel.mod-landing.badge.ftc"
+msgstr "首次發言者"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:66
+#, icu-message-format
+msgid "trubbel.mod-landing.badge.gifts"
+msgstr "{n} 份贈送訂閱"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:66
+#, icu-message-format
+msgid "trubbel.mod-landing.badge.gifts.one"
+msgstr "1 份贈送訂閱"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:25
+#, icu-message-format
+msgid "trubbel.mod-landing.badge.lead"
+msgstr "首席管理員"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:145
+#, icu-message-format
+msgid "trubbel.mod-landing.count"
+msgstr "你管理緊 {total} 個頻道"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:139
+#, icu-message-format
+msgid "trubbel.mod-landing.count-filtered"
+msgstr "顯示 {filtered} / {total} 個頻道"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:138
+#, icu-message-format
+msgid "trubbel.mod-landing.count-filtered-live"
+msgstr "顯示 {filtered} / {total} 個頻道 - {live} 個開緊台"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:143
+#, icu-message-format
+msgid "trubbel.mod-landing.count-live"
+msgstr "你管理緊 {total} 個頻道 - {live} 個開緊台"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:22
+#, icu-message-format
+msgid "trubbel.mod-landing.error"
+msgstr "無法載入已管理嘅頻道。"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:222
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live"
+msgstr "上次開台：{when}"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:278
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.day"
+msgstr "1 日前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:279
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.days"
+msgstr "{n} 日前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:264
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.hour"
+msgstr "1 小時前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:265
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.hours"
+msgstr "{n} 小時前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:258
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.minute"
+msgstr "1 分鐘前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:259
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.minutes"
+msgstr "{n} 分鐘前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:274
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.month"
+msgstr "1 個月前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:274
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.months"
+msgstr "{n} 個月前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:254
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.now"
+msgstr "唔夠 1 分鐘前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:275
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.week"
+msgstr "1 星期前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:275
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.weeks"
+msgstr "{n} 星期前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:273
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.year"
+msgstr "1 年前"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:273
+#, icu-message-format
+msgid "trubbel.mod-landing.last-live.years"
+msgstr "{n} 年前"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:130
+#: /src/trubbel/components/mod_view/landing-page.vue:18
+#, icu-message-format
+msgid "trubbel.mod-landing.loading"
+msgstr "載入頻道中…"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:26
+#, icu-message-format
+msgid "trubbel.mod-landing.no-results"
+msgstr "冇符合搜尋條件嘅頻道。"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:224
+#, icu-message-format
+msgid "trubbel.mod-landing.offline"
+msgstr "離線"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:8
+#, icu-message-format
+msgid "trubbel.mod-landing.search-placeholder"
+msgstr "篩選…"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:33
+#, icu-message-format
+msgid "trubbel.mod-landing.section.live"
+msgstr "直播中（{count}）"
+
+#: /src/trubbel/components/mod_view/landing-page.vue:42
+#, icu-message-format
+msgid "trubbel.mod-landing.section.offline"
+msgstr "離線（{count}）"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:178
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.active"
+msgstr "{tier} - 已訂閱 {months}"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:187
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.gift.anonymous"
+msgstr "匿名"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:189
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.gift.gifted-by"
+msgstr "由 {gifter} 贈送"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:191
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.gift.on-date"
+msgstr "於 {date}"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:176
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.hidden"
+msgstr "{tier} - 訂閱狀態已隱藏"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:200
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.lapsed"
+msgstr "過往曾訂閱 {months}"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:165
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.month"
+msgstr "1 個月"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:166
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.months"
+msgstr "{n} 個月"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:169
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.tier1"
+msgstr "第 1 級"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:171
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.tier2"
+msgstr "第 2 級"
+
+#: /src/trubbel/components/mod_view/landing-card.vue:172
+#, icu-message-format
+msgid "trubbel.mod-landing.sub.tier3"
+msgstr "第 3 級"
+
+#: /src/trubbel/components/viewer_card/moments-carousel.vue:72
+#, icu-message-format
+msgid "view"
+msgstr "查看精彩時刻"
+
+#: /src/trubbel/settings/appearance/declutter.js:104
+#: /src/trubbel/settings/appearance/declutter.js:117
+#: /src/trubbel/settings/appearance/declutter.js:130
+#: /src/trubbel/settings/appearance/declutter.js:144
+#: /src/trubbel/settings/appearance/declutter.js:159
+#: /src/trubbel/settings/appearance/declutter.js:173
+#: /src/trubbel/settings/appearance/declutter.js:18
+#: /src/trubbel/settings/appearance/declutter.js:188
+#: /src/trubbel/settings/appearance/declutter.js:200
+#: /src/trubbel/settings/appearance/declutter.js:212
+#: /src/trubbel/
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance"
+msgstr "外觀"
+
+#: /src/trubbel/settings/appearance/declutter.js:36
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.channel"
+msgstr "頻道"
+
+#: /src/trubbel/settings/appearance/declutter.js:50
+#: /src/trubbel/settings/appearance/declutter.js:63
+#: /src/trubbel/settings/appearance/declutter.js:76
+#: /src/trubbel/settings/appearance/declutter.js:89
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.chat"
+msgstr "聊天室"
+
+#: /src/trubbel/settings/appearance/declutter.js:104
+#: /src/trubbel/settings/appearance/declutter.js:117
+#: /src/trubbel/settings/appearance/declutter.js:130
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.directory"
+msgstr "目錄"
+
+#: /src/trubbel/settings/appearance/declutter.js:409
+#: /src/trubbel/settings/appearance/declutter.js:421
+#: /src/trubbel/settings/appearance/declutter.js:434
+#: /src/trubbel/settings/appearance/declutter.js:446
+#: /src/trubbel/settings/appearance/declutter.js:458
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.player"
+msgstr "播放器"
+
+#: /src/trubbel/settings/appearance/declutter.js:173
+#: /src/trubbel/settings/appearance/declutter.js:188
+#: /src/trubbel/settings/appearance/declutter.js:200
+#: /src/trubbel/settings/appearance/declutter.js:212
+#: /src/trubbel/settings/appearance/declutter.js:226
+#: /src/trubbel/settings/appearance/declutter.js:238
+#: /src/trubbel/settings/appearance/declutter.js:250
+#: /src/trubbel/settings/appearance/declutter.js:262
+#: /src/trubbel/settings/appearance/declutter.js:274
+#: /src/trubbel/settings/appearance/declutter.js:286
+#: /src/trubbel
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.sidebar"
+msgstr "側邊欄"
+
+#: /src/trubbel/settings/appearance/declutter.js:612
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.declutter.vods"
+msgstr "VOD"
+
+#: /src/trubbel/settings/appearance/notifications.js:31
+#: /src/trubbel/settings/appearance/notifications.js:53
+#: /src/trubbel/settings/appearance/notifications.js:65
+#: /src/trubbel/settings/appearance/notifications.js:77
+#: /src/trubbel/settings/appearance/notifications.js:8
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.notifications"
+msgstr "通知"
+
+#: /src/trubbel/settings/appearance/notifications.js:31
+#: /src/trubbel/settings/appearance/notifications.js:53
+#: /src/trubbel/settings/appearance/notifications.js:65
+#: /src/trubbel/settings/appearance/notifications.js:77
+#: /src/trubbel/settings/appearance/notifications.js:8
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.notifications.custom"
+msgstr "自訂"
+
+#: /src/trubbel/settings/appearance/tweaks.js:45
+#: /src/trubbel/settings/appearance/tweaks.js:58
+#: /src/trubbel/settings/appearance/tweaks.js:70
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.chat"
+msgstr "聊天室"
+
+#: /src/trubbel/settings/appearance/tweaks.js:84
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.directory"
+msgstr "目錄"
+
+#: /src/trubbel/settings/appearance/tweaks.js:99
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.inventory"
+msgstr "庫存"
+
+#: /src/trubbel/settings/appearance/tweaks.js:245
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.appearance.tweaks.vods"
+msgstr "VOD"
+
+#: /src/trubbel/settings/channel/chat.js:1006
+#: /src/trubbel/settings/channel/chat.js:1021
+#: /src/trubbel/settings/channel/chat.js:1034
+#: /src/trubbel/settings/channel/chat.js:1076
+#: /src/trubbel/settings/channel/chat.js:1091
+#: /src/trubbel/settings/channel/chat.js:1106
+#: /src/trubbel/settings/channel/chat.js:1119
+#: /src/trubbel/settings/channel/chat.js:1132
+#: /src/trubbel/settings/channel/chat.js:1145
+#: /src/trubbel/settings/channel/chat.js:1164
+#: /src/trubbel/settings/channel/chat.js:1180
+#: /src/trubbel/settings/channel/chat.js:1
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel"
+msgstr "頻道"
+
+#: /src/trubbel/settings/channel/chat.js:164
+#: /src/trubbel/settings/channel/chat.js:187
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.commands.custom"
+msgstr "自訂"
+
+#: /src/trubbel/settings/channel/chat.js:241
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.header.info"
+msgstr "資訊"
+
+#: /src/trubbel/settings/channel/chat.js:1006
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.timestamp"
+msgstr "時間戳記"
+
+#: /src/trubbel/settings/channel/chat.js:1106
+#: /src/trubbel/settings/channel/chat.js:1119
+#: /src/trubbel/settings/channel/chat.js:1132
+#: /src/trubbel/settings/channel/chat.js:1145
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.messages.viewer_cards"
+msgstr "觀眾資料卡"
+
+#: /src/trubbel/settings/channel/chat.js:391
+#: /src/trubbel/settings/channel/chat.js:408
+#: /src/trubbel/settings/channel/chat.js:420
+#: /src/trubbel/settings/channel/chat.js:434
+#: /src/trubbel/settings/channel/chat.js:452
+#: /src/trubbel/settings/channel/chat.js:469
+#: /src/trubbel/settings/channel/chat.js:481
+#: /src/trubbel/settings/channel/chat.js:492
+#: /src/trubbel/settings/channel/chat.js:503
+#: /src/trubbel/settings/channel/chat.js:514
+#: /src/trubbel/settings/channel/chat.js:528
+#: /src/trubbel/settings/channel/chat.js:545
+#: /src/tru
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.moderation"
+msgstr "審核管理"
+
+#: /src/trubbel/settings/channel/chat.js:823
+#: /src/trubbel/settings/channel/chat.js:841
+#: /src/trubbel/settings/channel/chat.js:859
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.raids.preview"
+msgstr "預覽"
+
+#: /src/trubbel/settings/channel/chat.js:1265
+#: /src/trubbel/settings/channel/chat.js:1277
+#: /src/trubbel/settings/channel/chat.js:1289
+#: /src/trubbel/settings/channel/chat.js:1301
+#: /src/trubbel/settings/channel/chat.js:1313
+#: /src/trubbel/settings/channel/chat.js:1325
+#: /src/trubbel/settings/channel/chat.js:1337
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.viewer_cards.appearance"
+msgstr "外觀"
+
+#: /src/trubbel/settings/channel/chat.js:1164
+#: /src/trubbel/settings/channel/chat.js:1180
+#: /src/trubbel/settings/channel/chat.js:1196
+#: /src/trubbel/settings/channel/chat.js:1212
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.chat.viewer_cards.general"
+msgstr "一般"
+
+#: /src/trubbel/settings/channel/mod-view.js:62
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.mod_view.auto"
+msgstr "自動"
+
+#: /src/trubbel/settings/twilight/clips.js:33
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.channel.player.clips"
+msgstr "剪輯"
+
+#: /src/trubbel/settings/directory/thumbnails.js:13
+#: /src/trubbel/settings/directory/thumbnails.js:30
+#: /src/trubbel/settings/directory/thumbnails.js:58
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory.thumbnails.preview"
+msgstr "預覽"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#: /src/trubbel/settings/twilight/custom-sidebar.js:234
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders"
+msgstr "資料夾"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.folders"
+msgstr "資料夾"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:211
+#: /src/trubbel/settings/twilight/custom-sidebar.js:223
+#: /src/trubbel/settings/twilight/custom-sidebar.js:234
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.folders.general"
+msgstr "一般"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:107
+#: /src/trubbel/settings/twilight/custom-sidebar.js:119
+#: /src/trubbel/settings/twilight/custom-sidebar.js:135
+#: /src/trubbel/settings/twilight/custom-sidebar.js:152
+#: /src/trubbel/settings/twilight/custom-sidebar.js:164
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#: /src/trubbel/settings/twilight/custom-sidebar.js:42
+#: /src/trubbel/settings/twilight/custom
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general"
+msgstr "一般"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:176
+#: /src/trubbel/settings/twilight/custom-sidebar.js:196
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.general.events"
+msgstr "活動"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels"
+msgstr "釘選頻道"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format
+msgid ""
+"setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.pinned_channels."
+"pinned_channels"
+msgstr "釘選頻道"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#: /src/trubbel/settings/twilight/custom-sidebar.js:290
+#: /src/trubbel/settings/twilight/custom-sidebar.js:307
+#: /src/trubbel/settings/twilight/custom-sidebar.js:318
+#: /src/trubbel/settings/twilight/custom-sidebar.js:335
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips"
+msgstr "工具提示"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#: /src/trubbel/settings/twilight/custom-sidebar.js:290
+#: /src/trubbel/settings/twilight/custom-sidebar.js:307
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.custom_sidebar.tooltips.preview"
+msgstr "預覽"
+
+#: /src/trubbel/settings/twilight/icon-finder.js:89
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.icon_finder"
+msgstr "圖示搜尋器"
+
+#: /src/trubbel/settings/twilight/prime.js:14
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.prime"
+msgstr "Prime"
+
+#: /src/trubbel/settings/twilight/sidebar.js:321
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar_extended.about"
+msgstr "關於"
+
+#: /src/trubbel/settings/twilight/sidebar.js:333
+#: /src/trubbel/settings/twilight/sidebar.js:348
+#: /src/trubbel/settings/twilight/sidebar.js:368
+#: /src/trubbel/settings/twilight/sidebar.js:382
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.sidebar_extended.pinned_channels"
+msgstr "釘選頻道"
+
+#: /src/trubbel/settings/twilight/timestamp.js:17
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.overall.timestamp.info"
+msgstr "資訊"
+
+#: /src/trubbel/settings/appearance/declutter.js:18
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.appearance.declutter.amazon.ads.description"
+msgstr ""
+"隱藏大部分同購物相關嘅內容。\n"
+"\n"
+"**備註：**\n"
+"\n"
+"· 要喺目錄中隱藏「購物」活動卡片，請使用 **隱藏推廣活動卡片**。\n"
+"\n"
+"· 使用 **隱藏贊助內容…** 相關設定嚟隱藏額外內容。"
+
+#: /src/trubbel/settings/appearance/declutter.js:359
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.declutter.sidebar.play_luna"
+msgstr "隱藏「喺 Luna 上遊玩」"
+
+#: /src/trubbel/settings/appearance/notifications.js:8
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.appearance.notifications.custom.position"
+msgstr "位置"
+
+#: /src/trubbel/settings/appearance/notifications.js:17
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"bottom-left"
+msgstr "左下角"
+
+#: /src/trubbel/settings/appearance/notifications.js:18
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"bottom-right"
+msgstr "右下角"
+
+#: /src/trubbel/settings/appearance/notifications.js:19
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"top-left"
+msgstr "左上角"
+
+#: /src/trubbel/settings/appearance/notifications.js:20
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.appearance.notifications.custom.position.values."
+"top-right"
+msgstr "右上角"
+
+#: /src/trubbel/settings/appearance/tweaks.js:45
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.appearance.tweaks.chat.full_replies.description"
+msgstr ""
+"令你可以喺聊天室入面睇到人哋回覆緊嘅完整訊息，而唔會被截斷。\n"
+"\n"
+"**備註：** Twitch 設定需要喺 `聊天室設定 > 聊天室外觀 > 聊天室中的回覆 > 展"
+"開` 設為「**展開**」，\n"
+"\n"
+"而且 FFZ 設定需要喺 [聊天室 > 外觀 > 回覆](~chat.appearance.replies) 設為"
+"「**Twitch (預設)**」。"
+
+#: /src/trubbel/settings/channel/chat.js:136
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.accessibility.stop_emote_animate."
+"description"
+msgstr ""
+"你可以喺動態表情符號上面撳右鍵，然後揀「停用動畫」，選擇性停用個別動態表情符"
+"號。\n"
+"\n"
+"**備註：** 如果你想停用**所有**表情符號嘅動畫效果，請改用 [聊天室 > 外觀 > 動"
+"態表情符號](~chat.appearance.emotes)。"
+
+#: /src/trubbel/settings/channel/chat.js:209
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.ftc.description"
+msgstr ""
+"如果你係首次喺呢個頻道發言，聊天室輸入框周圍會顯示粉紅色邊框。\n"
+"\n"
+"**備註：** 當你發送任何聊天訊息之後，邊框就會自動移除。"
+
+#: /src/trubbel/settings/channel/chat.js:250
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.header.info.values.off"
+msgstr "關閉"
+
+#: /src/trubbel/settings/channel/chat.js:252
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.header.info.values.uptime"
+msgstr "直播持續時間"
+
+#: /src/trubbel/settings/channel/chat.js:272
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.input.character_counter.values."
+"bottom-left"
+msgstr "左下角"
+
+#: /src/trubbel/settings/channel/chat.js:273
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.input.character_counter.values."
+"bottom-right"
+msgstr "右下角"
+
+#: /src/trubbel/settings/channel/chat.js:269
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.input.character_counter.values."
+"disabled"
+msgstr "停用"
+
+#: /src/trubbel/settings/channel/chat.js:270
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.input.character_counter.values.top-"
+"left"
+msgstr "左上角"
+
+#: /src/trubbel/settings/channel/chat.js:271
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.input.character_counter.values.top-"
+"right"
+msgstr "右上角"
+
+#: /src/trubbel/settings/channel/chat.js:335
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.markdown.description"
+msgstr ""
+"支援 Markdown 語法 —— 粗體、斜體、底線、刪除線、劇透隱藏同埋時間戳記。\n"
+"\n"
+"**備註：** 時間戳記採用同 Discord 時間戳記相同嘅格式。"
+
+#: /src/trubbel/settings/channel/chat.js:323
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.markdown.info"
+msgstr "資訊"
+
+#: /src/trubbel/settings/channel/chat.js:358
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.messages.highlight.values.0"
+msgstr "關閉"
+
+#: /src/trubbel/settings/channel/chat.js:359
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.messages.highlight.values.1"
+msgstr "用戶名稱"
+
+#: /src/trubbel/settings/channel/chat.js:545
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.color"
+msgstr "醒目提示顏色"
+
+#: /src/trubbel/settings/channel/chat.js:514
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.mod_navigator.timeout_duration"
+msgstr "暫時禁言時長"
+
+#: /src/trubbel/settings/channel/chat.js:514
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.mod_navigator.timeout_duration."
+"description"
+msgstr "暫時禁言嘅時間長度（以秒為單位）。有效範圍：1 - 1209600（14 日）。"
+
+#: /src/trubbel/settings/channel/chat.js:772
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.prediction.notifications."
+"description"
+msgstr ""
+"當目前頻道開始預測活動時發送瀏覽器通知。\n"
+"\n"
+"**備註：** 首次啟用呢個功能時，你嘅瀏覽器會要求授予通知權限。"
+
+#: /src/trubbel/settings/channel/chat.js:804
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.prediction.notifications.require_"
+"interaction.description"
+msgstr ""
+"防止通知自動消失，通知會一直留喺畫面上面，直到你手動關閉為止。\n"
+"\n"
+"**備註：** 實際表現可能會因應你嘅瀏覽器同作業系統而有所不同。"
+
+#: /src/trubbel/settings/channel/chat.js:832
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.raids.previews.values.0"
+msgstr "關閉"
+
+#: /src/trubbel/settings/channel/chat.js:742
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.channel.chat.reply_navigator.color"
+msgstr "醒目提示顏色"
+
+#: /src/trubbel/settings/channel/chat.js:1021
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.chat.translation.description"
+msgstr ""
+"啟用呢個功能之後，你需要去 [聊天室 > 動作](~chat.actions) 進行設定，然後揀選 "
+"[行內](~chat.actions.in_line)、[滑鼠懸停訊息](~chat.actions.message_hover) 或"
+"者 [用戶選單](~chat.actions.user_context)。\n"
+"\n"
+"**備註：** 呢個功能會使用 Google 翻譯。"
+
+#: /src/trubbel/settings/channel/chat.js:1106
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer_cards.clickable_mods_vips."
+"description"
+msgstr ""
+"啟用後，當你使用 `/mods` 同 `/vips` 指令時，可以直接點擊列表中嘅用戶名稱嚟開"
+"啟佢哋嘅觀眾資料卡。\n"
+"\n"
+"**備註：**\n"
+"\n"
+"• 未必適用於所有語言。\n"
+"\n"
+"• 某啲情況下可能會套用失敗。只要再輸入一次指令，通常就會正常運作。"
+
+#: /src/trubbel/settings/channel/chat.js:1132
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer_cards.recent_messages."
+"description"
+msgstr ""
+"當你開啟某位用戶嘅觀眾資料卡時，顯示佢最近最多 50 條訊息。\n"
+"\n"
+"**備註：** 呢個功能唔係用嚟作為審核管理工具。"
+
+#: /src/trubbel/settings/channel/chat.js:1155
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer_cards.recent_messages.order."
+"values.bottom"
+msgstr "底部"
+
+#: /src/trubbel/settings/channel/chat.js:1154
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer_cards.recent_messages.order."
+"values.top"
+msgstr "頂部"
+
+#: /src/trubbel/settings/channel/chat.js:1252
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.chat.viewer-cards.temp-highlight-color."
+"description"
+msgstr ""
+"自訂觀眾資料卡入面 **更多選項** 選單中 **醒目提示** 所使用嘅顏色。\n"
+"\n"
+"呢啲醒目提示屬於暫時性，當你重新整理或者跳轉到其他頁面時就會清除。\n"
+"\n"
+"如果需要永久醒目提示，請改用 [聊天室 > 過濾 > 醒目提示 >> 用戶]"
+"(~chat.filtering.highlight)。"
+
+#: /src/trubbel/settings/channel/player.js:26
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.player.ads.mute.description"
+msgstr ""
+"當廣告時段開始時自動將播放器靜音，並喺廣告結束後取消靜音。\n"
+"\n"
+"如果你本身已經靜音，或者喺廣告期間自己手動取消靜音，系統就唔會再干預。\n"
+"\n"
+"**備註：** 呢個功能依賴播放器嘅廣告事件觸發，未必適用於所有類型嘅廣告。"
+
+#: /src/trubbel/settings/channel/player.js:41
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.channel.player.channel_specific.enabled."
+"description"
+msgstr ""
+"為已揀選嘅頻道自動套用自訂音量、畫質、音訊壓縮器同聊天室顯示狀態。\n"
+"\n"
+"設定會喺頻道直播開始播放時套用；如果播放器重設，音量同畫質亦會再次套用。"
+
+#: /src/trubbel/settings/channel/player.js:69
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.player.disable_hotkeys.description"
+msgstr ""
+"當游標唔係停喺聊天室輸入框時，停用 Twitch 播放器喺直播中嘅鍵盤快捷鍵。\n"
+"\n"
+"包括 `Space`/`K`（播放/暫停）、`M`（靜音）、`F`（全螢幕）、`J`/`L`/`←`/`→`（"
+"快進/倒帶）、`Shift+↑`/`Shift+↓`（音量）、`,`/`.``（播放速度）、`Esc` 同 "
+"`?`（快捷鍵說明）。"
+
+#: /src/trubbel/settings/channel/player.js:126
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.player.quality.always_best.description"
+msgstr ""
+"令播放器一直保持喺最高可用畫質。\n"
+"\n"
+"如果頻道喺 **頻道專屬設定** 入面已經設定咗畫質，則會改用該畫質。"
+
+#: /src/trubbel/settings/channel/vods.js:105
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.vods.seeking.fbf.description"
+msgstr ""
+"使用 `,` 往後退，使用 `.` 往前進。\n"
+"\n"
+"**備註：** 如果喺使用呢啲快捷鍵時影片未暫停，系統會自動暫停影片。"
+
+#: /src/trubbel/settings/channel/vods.js:120
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.channel.vods.segments.skip_muted.description"
+msgstr ""
+"自動偵測並跳過靜音片段。\n"
+"\n"
+"當播放到靜音片段嘅開頭時，系統會自動跳轉到該靜音片段嘅結尾。"
+
+#: /src/trubbel/settings/channel/vods.js:195
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.bottom-left"
+msgstr "左下角"
+
+#: /src/trubbel/settings/channel/vods.js:196
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.bottom-right"
+msgstr "右下角"
+
+#: /src/trubbel/settings/channel/vods.js:193
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.top-left"
+msgstr "左上角"
+
+#: /src/trubbel/settings/channel/vods.js:194
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.channel.vods.segments.skip_muted.notice_"
+"position.values.top-right"
+msgstr "右上角"
+
+#: /src/trubbel/settings/directory/thumbnails.js:58
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.audio"
+msgstr "啟用預覽音效"
+
+#: /src/trubbel/settings/directory/thumbnails.js:58
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.audio.description"
+msgstr "請留意，呢個功能會使用你觀看直播嘅預設音量，部分直播可能會好大聲。"
+
+#: /src/trubbel/settings/directory/thumbnails.js:13
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.description"
+msgstr ""
+"當滑鼠游標停喺目錄嘅縮圖上面時顯示預覽。\n"
+"\n"
+"**備註：** 為確保功能正常運作，請確定你嘅瀏覽器已經為 `player.twitch.tv` 授"
+"予 **自動播放** 同 **聲音** 權限。"
+
+#: /src/trubbel/settings/directory/thumbnails.js:30
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.quality"
+msgstr "預覽畫質"
+
+#: /src/trubbel/settings/directory/thumbnails.js:46
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.1080"
+"p60"
+msgstr "1080p60"
+
+#: /src/trubbel/settings/directory/thumbnails.js:51
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.160"
+"p30"
+msgstr "160p"
+
+#: /src/trubbel/settings/directory/thumbnails.js:50
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.360"
+"p30"
+msgstr "360p"
+
+#: /src/trubbel/settings/directory/thumbnails.js:49
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.480"
+"p30"
+msgstr "480p"
+
+#: /src/trubbel/settings/directory/thumbnails.js:48
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720"
+"p30"
+msgstr "720p"
+
+#: /src/trubbel/settings/directory/thumbnails.js:47
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720"
+"p60"
+msgstr "720p60"
+
+#: /src/trubbel/settings/directory/thumbnails.js:44
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.auto"
+msgstr "自動"
+
+#: /src/trubbel/settings/directory/thumbnails.js:45
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values."
+"chunked"
+msgstr "來源畫質"
+
+#: /src/trubbel/settings/twilight/ai-consent.js:48
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.ai_consent.warning.description"
+msgstr ""
+"檢查你嘅 Twitch 帳號係咪已啟用 **生成式 AI 訓練**。\n"
+"\n"
+"**備註：** 停用時，系統唔會發送任何請求去檢查你嘅 AI 訓練狀態。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:27
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.enabled.description"
+msgstr ""
+"無論喺展開定收合狀態下，都用自訂側邊欄取代 Twitch 原有嘅側邊欄。\n"
+"\n"
+"**備註：** 你可以用滑鼠中鍵點擊 **顯示更多** 同 **顯示較少** 按鈕，嚟完全展開"
+"或收合列表。\n"
+"\n"
+"**備註：** Twitch 最多只會載入 100 個已追隨頻道，並且會優先載入直播中嘅頻道。"
+"如果你追隨超過 100 個頻道，部分離線頻道可能唔會被載入，因此喺佢哋開台之前，可"
+"能唔會顯示喺你嘅釘選頻道或資料夾入面。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:245
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.folders.manage."
+"description"
+msgstr ""
+"建立資料夾並揀選要放入去嘅頻道。每個頻道只可以屬於一個資料夾，所以將佢加到另"
+"一個資料夾就會移動佢嘅位置。\n"
+"\n"
+"資料夾會按以下順序顯示："
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:259
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.pinned.manage."
+"description"
+msgstr ""
+"呢啲頻道永遠會顯示喺側邊欄最頂端。（直播中頻道會排喺離線頻道之前）\n"
+"\n"
+"拖曳控點或使用箭咀嚟重新排序。你亦可以用每個直播項目上嘅釘選按鈕嚟釘選或取消"
+"釘選頻道。"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:273
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview"
+msgstr "預覽類型"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:290
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality"
+msgstr "預覽畫質"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:298
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.1"
+"60p30"
+msgstr "160p"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:299
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.3"
+"60p30"
+msgstr "360p"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:300
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values.4"
+"80p30"
+msgstr "480p"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:301
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.custom_sidebar.preview.quality.values."
+"chunked"
+msgstr "來源畫質"
+
+#: /src/trubbel/settings/twilight/custom-sidebar.js:42
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.custom_sidebar.show_offline"
+msgstr "顯示離線頻道"
+
+#: /src/trubbel/settings/twilight/moderator.js:18
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.moderator.channels.description"
+msgstr ""
+"呢個功能會喺頂部導覽列加入一個劍形圖示，用嚟顯示你擔任版主（Mod）而且正在直播"
+"嘅頻道。\n"
+"\n"
+"**備註：** 資訊每 5 分鐘更新一次。"
+
+#: /src/trubbel/settings/twilight/prime.js:14
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.prime.yapr.description"
+msgstr ""
+"呢個功能只適用於擁有 Prime 會員資格嘅用戶；否則系統會自動停用佢。\n"
+"\n"
+"**備註：**\n"
+"\n"
+"• 系統每小時會檢查一次你係咪擁有 Prime 同埋免費訂閱係咪可用。\n"
+"\n"
+"• 如果你嘅 Prime 訂閱可用，頁面頂部搜尋列隔離就會顯示一個皇冠圖示。\n"
+"\n"
+"• 即使你已經使用咗 Prime，皇冠圖示都要等到下一次檢查時先會消失。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:321
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar_extended.info.description"
+msgstr ""
+"⚠️ 請留意，呢啲功能屬於實驗性質。\n"
+"\n"
+"• 如果遇到問題，請嘗試停用可能會干擾側邊欄嘅其他擴充元件。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:357
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.sort."
+"values.alphabetical"
+msgstr "按字母順序"
+
+#: /src/trubbel/settings/twilight/sidebar.js:359
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.sort."
+"values.viewers_asc"
+msgstr "觀眾人數（由低至高）"
+
+#: /src/trubbel/settings/twilight/sidebar.js:358
+#, icu-message-format
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.pinned_channels.sort."
+"values.viewers_desc"
+msgstr "觀眾人數（由高至低）"
+
+#: /src/trubbel/settings/twilight/sidebar.js:395
+#, icu-message-format, md-text
+msgid ""
+"setting.entry.addon.trubbel.twilight.sidebar_extended.show_more.expand."
+"description"
+msgstr ""
+"你可以喺 [外觀 > 版面配置 > 側邊導覽列 > 「隱藏離線頻道」]"
+"(~appearance.layout) 設定隱藏離線頻道。\n"
+"\n"
+"**備註：** 請留意，如果關閉咗上述選項，釘選頻道設定入面嘅 **顯示離線頻道** 可"
+"能會無法正常運作。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:21
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.description"
+msgstr ""
+"當滑鼠游標停喺側邊欄嘅頻道上面時顯示預覽。\n"
+"\n"
+"**備註：** 為確保功能正常運作，請確定你嘅瀏覽器已經為 `player.twitch.tv` 授"
+"予 **自動播放** 同 **聲音** 權限。\n"
+"\n"
+"按住 **左邊 Shift 鍵** 可以鎖定開啟目前嘅預覽畫面，方便你移動游標去確認內容分"
+"級警告；放開 Shift 鍵就會關閉預覽。"
+
+#: /src/trubbel/settings/twilight/sidebar.js:37
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.twilight.sidebar.preview.type.description"
+msgstr ""
+"**影片** 會顯示即時播放器。\n"
+"\n"
+"**圖片** 會改為顯示直播縮圖，資源消耗較低，而且唔會有聲音或內容警告提示。"
+
+#: /src/trubbel/settings/twilight/whispers.js:16
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.twilight.whispers.drop_down"
+msgstr "視窗高度"
+
+#: /src/trubbel/components/viewer_card/badge-descriptions.js:180
+#, icu-message-format
+msgid "sub.tier-suffix"
+msgstr " （層級 {tier}）"
