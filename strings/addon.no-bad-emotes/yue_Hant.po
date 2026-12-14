@@ -1,2 +1,134 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-14 19:43+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonno-bad-emotes/yue_Hant/>"
+"\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/no-bad-emotes/index.js:100
+#: /src/no-bad-emotes/index.js:110
+#: /src/no-bad-emotes/index.js:167
+#: /src/no-bad-emotes/index.js:177
+#: /src/no-bad-emotes/index.js:35
+#: /src/no-bad-emotes/index.js:45
+#: /src/no-bad-emotes/index.js:70
+#: /src/no-bad-emotes/index.js:80
+#: /src/no-bad-emotes/index.js:90
+#, icu-message-format
+msgid "setting.add_ons.no_bad_emotes"
+msgstr "無不良表情符號"
+
+#: /src/no-bad-emotes/index.js:45
+#, icu-message-format
+msgid "setting.add_ons.no_bad_emotes.advanced"
+msgstr "進階"
+
+#: /src/no-bad-emotes/index.js:100
+#: /src/no-bad-emotes/index.js:90
+#, icu-message-format
+msgid "setting.add_ons.no_bad_emotes.basic"
+msgstr "基本"
+
+#: /src/no-bad-emotes/index.js:167
+#: /src/no-bad-emotes/index.js:177
+#, icu-message-format
+msgid "setting.add_ons.no_bad_emotes.common_words"
+msgstr "常見字詞"
+
+#: /src/no-bad-emotes/index.js:110
+#, icu-message-format
+msgid "setting.add_ons.no_bad_emotes.custom_words"
+msgstr "自訂字詞"
+
+#: /src/no-bad-emotes/index.js:110
+#, icu-message-format, md-text
+msgid "setting.add_ons.no_bad_emotes.custom_words.description"
+msgstr ""
+"根據表情符號嘅名稱靈活過濾並移除表情符號。想了解點樣使用，請參閱 [聊天室 > 過"
+"濾 > 語法說明](~)。"
+
+#: /src/no-bad-emotes/index.js:35
+#: /src/no-bad-emotes/index.js:70
+#: /src/no-bad-emotes/index.js:80
+#, icu-message-format
+msgid "setting.add_ons.no_bad_emotes.general"
+msgstr "一般"
+
+#: /src/no-bad-emotes/index.js:100
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.ban-short"
+msgstr "過濾名稱少於 3 個字元嘅表情符號。"
+
+#: /src/no-bad-emotes/index.js:177
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.capitalization-mode"
+msgstr "大小寫模式"
+
+#: /src/no-bad-emotes/index.js:177
+#, icu-message-format, md-text
+msgid "setting.entry.addon.nobademotes.capitalization-mode.description"
+msgstr ""
+"預設情況下，只有當表情符號名稱係全小寫時先會過濾常見字詞。你亦可以選擇包括首"
+"字母大寫嘅表情符號。"
+
+#: /src/no-bad-emotes/index.js:186
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.capitalization-mode.values.0"
+msgstr "只限小寫"
+
+#: /src/no-bad-emotes/index.js:187
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.capitalization-mode.values.1"
+msgstr "小寫或首字母大寫"
+
+#: /src/no-bad-emotes/index.js:80
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.no-filter-global"
+msgstr "唔過濾全域表情符號集入面嘅表情符號。"
+
+#: /src/no-bad-emotes/index.js:70
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.no-filter-personal"
+msgstr "唔過濾個人表情符號集入面嘅表情符號。"
+
+#: /src/no-bad-emotes/index.js:45
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.outgoing-escape"
+msgstr "跳脫字元"
+
+#: /src/no-bad-emotes/index.js:45
+#, icu-message-format, md-text
+msgid "setting.entry.addon.nobademotes.outgoing-escape.description"
+msgstr ""
+"喺發送嘅聊天室訊息入面為已過濾嘅表情符號進行跳脫處理時，加到表情符號名稱嘅字"
+"元。喺應該放入表情符號名稱嘅位置使用 `'{'NAME'}'`。支援標準跳脫序列。"
+
+#: /src/no-bad-emotes/index.js:35
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.process-outgoing"
+msgstr "喺發送嘅聊天室訊息入面，為已過濾嘅表情符號進行跳脫處理。"
+
+#: /src/no-bad-emotes/index.js:35
+#, icu-message-format, md-text
+msgid "setting.entry.addon.nobademotes.process-outgoing.description"
+msgstr ""
+"呢個附加元件所做嘅過濾只限於用戶端，所以正常情況下，你嘅過濾設定只會影響你睇"
+"到嘅內容。如果你啟用呢個功能，你發送嘅任何訊息都會根據你嘅過濾規則進行修改，"
+"以免你唔小心用到自己已經過濾咗嘅表情符號。"
+
+#: /src/no-bad-emotes/index.js:90
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.use-all-lower"
+msgstr "過濾名稱全部由小寫字母組成嘅表情符號。"
+
+#: /src/no-bad-emotes/index.js:167
+#, icu-message-format
+msgid "setting.entry.addon.nobademotes.use-common"
+msgstr "過濾名稱符合常見英文字詞清單嘅表情符號。"
