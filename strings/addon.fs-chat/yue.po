@@ -1,36 +1,36 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-05-21 15:32+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue <https://weblate.frankerfacez.com/projects/frankerfacez/"
-"addon-fullscreen-chat/yue/>\n"
+"PO-Revision-Date: 2026-12-14 14:11+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonfs-chat/yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/fs-chat/index.jsx:330
 #, icu-message-format
 msgid "addon.fs-chat.button.active"
-msgstr "禁用全屏聊天"
+msgstr "停用全螢幕聊天室"
 
 #: /src/fs-chat/index.jsx:331
 #, icu-message-format
 msgid "addon.fs-chat.button.inactive"
-msgstr "全屏聊天"
+msgstr "全螢幕聊天室"
 
 #: /src/settings/components/basic-toggle.vue:67
 #, icu-message-format
 msgid "addon.fs-chat.using"
-msgstr "使用緊全屏聊天"
+msgstr "使用緊全螢幕聊天室"
 
 #: /src/modules/main_menu/components/menu-tree.vue:82
 #: /src/modules/main_menu/components/menu-page.vue:12
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.fs_chat"
-msgstr "全屏聊天"
+msgstr "全螢幕聊天室"
 
 #: /src/modules/main_menu/components/menu-container.vue:14
 #, icu-message-format
@@ -53,24 +53,24 @@ msgstr "尺寸同位置"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.automatic"
-msgstr "進入全屏時自動打開全屏聊天。"
+msgstr "進入全螢幕時自動開啟全螢幕聊天室。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:19
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.bg.blur"
-msgstr "背景朦朧"
+msgstr "背景模糊"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:180
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.bg.blur.description"
-msgstr "**注意：** 朦朧可能會導致性能問題，具體取決於你嘅瀏覽器同PC規格。"
+msgstr "**注意：**模糊效果可能會影響效能，視乎你嘅瀏覽器同電腦規格而定。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
 msgid "setting.entry.addon.fs-chat.bg.blur.values.0"
-msgstr "禁用"
+msgstr "停用"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
@@ -80,7 +80,7 @@ msgstr "大（10px）"
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
 msgid "setting.entry.addon.fs-chat.bg.blur.values.2"
-msgstr "較小（2px）"
+msgstr "輕微（2px）"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
@@ -90,7 +90,7 @@ msgstr "正常（5px）"
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
 msgid "setting.entry.addon.fs-chat.bg.blur.values.50"
-msgstr "極端（50px）"
+msgstr "極大（50px）"
 
 #: /src/modules/main_menu/components/setting-color-box.vue:19
 #, icu-message-format
@@ -108,46 +108,46 @@ msgstr "高度"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.height.description"
-msgstr "全屏聊天嘅高度應該係幾多，請以像素為單位。 如果你熟悉CSS，亦可以輸入其他單位。"
+msgstr "設定全螢幕聊天室嘅高度（以像素為單位）。如果你熟悉 CSS，亦可以輸入其他單位。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:19
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.metadata"
-msgstr "元數據位置"
+msgstr "中繼資料位置"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
 msgid "setting.entry.addon.fs-chat.metadata.values.0"
-msgstr "禁用"
+msgstr "停用"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
 msgid "setting.entry.addon.fs-chat.metadata.values.1"
-msgstr "喺聊天上面"
+msgstr "聊天室上方"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:39
 #, icu-message-format
 msgid "setting.entry.addon.fs-chat.metadata.values.2"
-msgstr "喺聊天下面"
+msgstr "聊天室下方"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:34
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.minimal"
-msgstr "最小模式"
+msgstr "精簡模式"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:126
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.minimal.description"
-msgstr "將喺全屏聊天打開時隱藏聊天標題同輸入撳掣。"
+msgstr "開啟全螢幕聊天室時，隱藏聊天室標題同輸入區按鈕。"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:34
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.no-input"
-msgstr "唔顯示聊天輸入。"
+msgstr "唔顯示聊天室輸入框。"
 
 #: /src/modules/main_menu/components/setting-check-box.vue:34
 #, icu-message-format
@@ -163,7 +163,7 @@ msgstr "快捷鍵"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.shortcut.description"
-msgstr "呢個鍵序列可用于喺全屏時切換全屏聊天。"
+msgstr "可以喺全螢幕時用呢組按鍵切換全螢幕聊天室。"
 
 #: /src/modules/main_menu/components/setting-text-box.vue:19
 #, icu-message-format
@@ -175,4 +175,11 @@ msgstr "寬度"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.addon.fs-chat.width.description"
-msgstr "全屏聊天嘅寬度應係幾多，以像素為單位。 預設為正常聊天寬度。 如果你熟悉CSS，亦可以輸入其他單位。"
+msgstr ""
+"設定全螢幕聊天室嘅寬度（以像素為單位），預設為正常聊天室寬度。如果你熟悉 CSS"
+"，亦可以輸入其他單位。"
+
+#: /src/fs-chat/index.jsx:88
+#, icu-message-format
+msgid "setting.entry.addon.fs-chat.hide-scroll"
+msgstr "隱藏聊天室捲軸"
