@@ -1,46 +1,46 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-12-15 20:32+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue <https://weblate.frankerfacez.com/projects/frankerfacez/"
-"addon-ffzap-core/yue/>\n"
+"PO-Revision-Date: 2026-12-14 14:11+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonffzap-core/yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/ffzap-core/components/highlight-sound.vue:73
 #, icu-message-format
 msgid "addon.ffzap-core.highlight-sound.custom-file"
-msgstr "自定義 (文件)"
+msgstr "自訂（檔案）"
 
 #: /src/ffzap-core/components/highlight-sound.vue:60
 #, icu-message-format
 msgid "addon.ffzap-core.highlight-sound.custom-url"
-msgstr "自定義 (網址)"
+msgstr "自訂（網址）"
 
 #: /src/ffzap-core/components/highlight-sound.vue:47
 #, icu-message-format
 msgid "addon.ffzap-core.highlight-sound.preset-sound"
-msgstr "預設聲音"
+msgstr "預設音效"
 
 #: /src/ffzap-core/components/highlight-sound.vue:139
 #, icu-message-format
 msgid "addon.ffzap-core.no-file-support"
 msgstr ""
-"當前存儲提供程序唔支援自定義文件。\n"
-"請喺數據管理 > 存儲 >> 提供者中更改你嘅存儲提供者。"
+"目前嘅儲存空間提供者唔支援自訂檔案。\n"
+"請去「資料管理 > 儲存空間 >> 提供者」更改你嘅儲存空間提供者。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.ffz_ap_core"
-msgstr "FFZ:附加組件-核心包"
+msgstr "FFZ:AP 核心"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.ffz_ap_core.chat"
-msgstr "聊天"
+msgstr "聊天室"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
@@ -50,109 +50,109 @@ msgstr "表情符號"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.ffz_ap_core.highlight_sounds"
-msgstr "亮點提示音"
+msgstr "醒目提示音效"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.ffz_ap_core.highlight_sounds.sound_trigger_settings"
-msgstr "提示音觸發設定"
+msgstr "音效觸發設定"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.enable_highlight_sound"
-msgstr "啟用亮點提示音"
+msgstr "啟用醒目提示音效"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.enable_highlight_sound.description"
-msgstr "每次高亮訊息時都會聽到提示音。"
+msgstr "每次有訊息被醒目提示時都會聽到音效。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound"
-msgstr "聲音"
+msgstr "音效"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_prevent_own_channel"
-msgstr "忽略自己嘅頻道"
+msgstr "防止喺自己頻道播放"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_prevent_own_channel.description"
-msgstr "避免提示音喺你自己嘅頻道中播放。"
+msgstr "防止音效喺你自己嘅頻道播放。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_badge"
-msgstr "高亮徽章時播放"
+msgstr "徽章被醒目提示時播放"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_badge.description"
-msgstr "當高亮來自 “亮點徽章” 列表中嘅徽章時播放亮點提示音。"
+msgstr "當「醒目提示徽章」清單入面嘅徽章被醒目提示時，播放醒目提示音效。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_mention"
-msgstr "提及 時播放"
+msgstr "被提及時播放"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_mention.description"
-msgstr "當你嘅用戶名喺聊天中被提及時，播放亮點提示音。"
+msgstr "當你嘅用戶名稱喺聊天室被提及時，播放醒目提示音效。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_term"
-msgstr "高亮字詞時播放"
+msgstr "字詞被醒目提示時播放"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_term.description"
-msgstr "當高亮 “亮點字詞” 列表中嘅字詞時播放亮點提示音。"
+msgstr "當「醒目提示字詞」清單入面嘅字詞被醒目提示時，播放醒目提示音效。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_user"
-msgstr "當用戶高亮時播放"
+msgstr "用戶被醒目提示時播放"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_user_age"
-msgstr "高亮新帳戶時播放"
+msgstr "新帳戶被醒目提示時播放"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_user_age.description"
-msgstr "當高亮 “亮點新帳戶” 列表中嘅新帳戶時播放亮點提示音。(需要“新帳戶高亮器”附加組件)"
+msgstr "當有新帳戶被醒目提示時，播放醒目提示音效。（需要「新帳戶醒目提示」附加元件）"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_type_user.description"
-msgstr "當高亮 “亮點用戶” 列表中嘅用戶時播放亮點提示音。"
+msgstr "當「醒目提示用戶」清單入面嘅用戶被醒目提示時，播放醒目提示音效。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:22
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_types"
-msgstr "當……時播放"
+msgstr "喺以下情況播放"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:194
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_types.description"
-msgstr "當聊天訊息因選定原因之一高亮時播放亮點提示音。"
+msgstr "當聊天室訊息因為已揀選嘅原因而被醒目提示時，播放醒目提示音效。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_volume"
-msgstr "音量"
+msgstr "醒目提示音效音量"
 
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound_volume.description"
-msgstr "當你更改「音量」時，將播放聲音。"
+msgstr "調校醒目提示音效嘅播放音量。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:35
 #, icu-message-format
@@ -212,7 +212,7 @@ msgstr "90%"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.highlight_sound.description"
-msgstr "更改激活「聲音觸發器」時將播放聲音。"
+msgstr "更改觸發音效時所播放嘅音效。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
@@ -222,7 +222,7 @@ msgstr "按用戶等級篩選訊息"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.message_deletion.description"
-msgstr "如果訊息唔係由呢個級別或更高級別嘅用戶發送嘅，則訊息將從聊天中完全移除。"
+msgstr "如果訊息唔係由呢個等級或以上嘅用戶傳送，就會從聊天室完全移除。"
 
 #, icu-message-format
 msgid "setting.entry.ffzap.core.message_deletion.values.0"
@@ -231,7 +231,7 @@ msgstr "顯示所有訊息"
 #: /src/modules/main_menu/components/setting-select-box.vue:35
 #, icu-message-format
 msgid "setting.entry.ffzap.core.message_deletion.values.1"
-msgstr "顯示訂閱用戶訊息"
+msgstr "顯示訂閱者訊息"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:35
 #, icu-message-format
@@ -246,4 +246,19 @@ msgstr "移除表情符號之間嘅空格"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.ffzap.core.remove_spaces.description"
-msgstr "移除連續嘅表情符號之間嘅空格。(例如組合表情符號)"
+msgstr "移除相連表情符號之間嘅空格。（例如組合表情符號）"
+
+#: /src/ffzap-core/components/highlight-sound.vue:205
+#, icu-message-format
+msgid "addon.ffzap-core.highlight-sound.cant-play"
+msgstr "無法播放音訊檔案！"
+
+#: /src/ffzap-core/components/highlight-sound.vue:199
+#, icu-message-format
+msgid "addon.ffzap-core.highlight-sound.file-too-big"
+msgstr "音訊檔案太大！（上限 2MB）"
+
+#: /src/ffzap-core/components/highlight-sound.vue:210
+#, icu-message-format
+msgid "addon.ffzap-core.highlight-sound.file-too-long"
+msgstr "音訊檔案太長！（上限 10 秒）"
