@@ -1,26 +1,26 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-03-13 19:32+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue <https://weblate.frankerfacez.com/projects/frankerfacez/"
-"addon-pronouns/yue/>\n"
+"PO-Revision-Date: 2026-12-14 13:33+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonpronouns/yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/addons.js:261
 #: /src/pronouns/index.jsx:161
 #, icu-message-format, lp-defaults:"{\"value\":\"Zie/Hir\"}"
 msgid "addon.pronouns.title"
-msgstr "代詞: {value}"
+msgstr "代名詞：{value}"
 
 #: /src/modules/main_menu/index.js:583
 #: /src/modules/main_menu/components/menu-tree.vue:1
 #, icu-message-format
 msgid "setting.add_ons.pronouns"
-msgstr "代詞"
+msgstr "代名詞"
 
 #: /src/modules/main_menu/index.js:583
 #, icu-message-format
@@ -30,7 +30,7 @@ msgstr "外觀"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.pronouns.per_badge_colors"
-msgstr "每個徽章嘅色水"
+msgstr "個別徽章顏色"
 
 #: /src/modules/main_menu/index.js:545
 #, icu-message-format
@@ -41,3 +41,8 @@ msgstr "喺徽章周圍顯示邊框。"
 #, icu-message-format
 msgid "setting.entry.addon.pronouns.color"
 msgstr "徽章顏色"
+
+#: /src/pronouns/index.jsx:28
+#, icu-message-format
+msgid "setting.entry.addon.pronouns.streamer"
+msgstr "如果實況主設定咗代名詞，就為佢顯示代名詞徽章。"
