@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-14 12:04+0000\n"
+"PO-Revision-Date: 2026-12-14 15:01+0000\n"
 "Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
 "Language-Team: Cantonese (Traditional Han script) <https://"
 "weblate.frankerfacez.com/projects/frankerfacez/settings/yue_Hant/>\n"
@@ -761,7 +761,7 @@ msgstr "頂部導航欄"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.appearance.localization"
-msgstr "在地化"
+msgstr "本地化"
 
 #, icu-message-format
 msgid "setting.appearance.localization.formatting"
@@ -1659,7 +1659,7 @@ msgstr "規則"
 msgid "setting.data_management.profiles.edit.rules.description"
 msgstr ""
 "規則可以讓你定義呢個設定檔啟用嘅一系列條件。當有多條規則嗰陣，必須全部符合先"
-"會啟用設定檔。如果想只要符合多條規則之一就啟用，請使用 `Or`（或者）規則。"
+"會啟用設定檔。如果想只要符合多條規則之一就啟用，請使用 `或 (Or)` 規則。"
 
 #: /src/modules/main_menu/components/profile-editor.vue:390
 #, icu-message-format
@@ -1750,7 +1750,7 @@ msgstr "實驗功能"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.debugging.localization"
-msgstr "在地化"
+msgstr "本地化"
 
 #: /src/modules/main_menu/components/menu-container.vue:14
 #, icu-message-format
@@ -2385,7 +2385,7 @@ msgstr "較長（防劇透 / 慢手 Mod；5 秒）"
 #: /src/modules/main_menu/components/setting-select-box.vue:35
 #, icu-message-format
 msgid "setting.entry.chat.delay.values.60000"
-msgstr "做乜嘢？？？ （1 分鐘）"
+msgstr "做乜嘢？？？（1 分鐘）"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:35
 #, icu-message-format
@@ -2617,7 +2617,7 @@ msgstr "放大表情符號（2 倍大）"
 msgid "setting.entry.chat.emotes.2x.description"
 msgstr ""
 "此設定會令表情符號喺聊天室入面顯示為兩倍大，好適合配搭較大字體使用，或者純粹"
-"因為你非常鐘意表情符號。"
+"因為你非常鍾意表情符號。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:19
 #, icu-message-format
@@ -3124,7 +3124,7 @@ msgstr "對聊天室入面嘅忠誠點數獎勵訊息使用自訂渲染。"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.points.custom-rendering.description"
-msgstr "自訂渲染會為高亮訊息加上背景色，某啲用戶未必鐘意。"
+msgstr "自訂渲染會為高亮訊息加上背景色，某啲用戶未必鍾意。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
@@ -3527,7 +3527,7 @@ msgctxt "FFZ Control Center"
 msgid "setting.entry.chat.timestamp-format.description"
 msgstr ""
 "時間戳記使用 [Day.js](https://github.com/iamkun/dayjs#readme) 程式庫進行格式"
-"化。有關格式字串嘅更多詳情[可以喺呢度揾到](https://github.com/iamkun/dayjs/"
+"化。有關格式字串嘅更多詳情[可以喺呢度搵到](https://github.com/iamkun/dayjs/"
 "blob/HEAD/docs/en/API-reference.md#list-of-all-available-formats)。"
 
 #: /src/modules/main_menu/components/setting-combo-box.vue:41
@@ -3829,7 +3829,7 @@ msgstr "啟用字串擷取。"
 msgctxt "FFZ Control Center"
 msgid "setting.entry.i18n.debug.capture.description"
 msgstr ""
-"擷取所有在地化字串（包括變數同呼叫位置），以便回報畀後端用嚟為翻譯專案新增字"
+"擷取所有本地化字串（包括變數同呼叫位置），以便回報畀後端用嚟為翻譯專案新增字"
 "串。預設情況下，喺開發模式下運行時會啟用字串擷取。"
 
 #, icu-message-format
@@ -3840,7 +3840,7 @@ msgstr "字串轉換"
 #, icu-message-format, md-text
 msgctxt "FFZ Control Center"
 msgid "setting.entry.i18n.debug.transform.description"
-msgstr "轉換所有在地化字串，以測試翻譯覆蓋率同字串長度。"
+msgstr "轉換所有本地化字串，以測試翻譯覆蓋率同字串長度。"
 
 #: /src/modules/main_menu/components/setting-select-box.vue:35
 #, icu-message-format
@@ -3922,7 +3922,7 @@ msgctxt "FFZ Control Center"
 msgid "setting.entry.i18n.locale.description"
 msgstr ""
 "FrankerFaceZ 係由我哋社群嘅義工用心翻譯嘅，多謝大家！如果你有興趣幫手翻譯 "
-"FrankerFaceZ，歡迎 [加入我哋嘅 Discord](https://discord.gg/UrAkGhT) 查詢在地"
+"FrankerFaceZ，歡迎 [加入我哋嘅 Discord](https://discord.gg/UrAkGhT) 查詢本地"
 "化事宜。"
 
 #, icu-message-format
@@ -5588,8 +5588,8 @@ msgstr "**注意：** 除非你知道自己做緊乜，否則建議保持啟用�
 #, icu-message-format
 msgid "setting.provider.warn.desc"
 msgstr ""
-"使用此工具之前，請先關閉所有其他 Twitch 分頁。強烈建議喺更改提供者之前先**[建"
-"立備份](~data_management.backup_and_restore)**，以防發生任何意外。"
+"使用此工具之前，請先關閉所有其他 Twitch 分頁。強烈建議喺更改提供者之前先 "
+"**[建立備份](~data_management.backup_and_restore)**，以防發生任何意外。"
 
 #: /src/modules/main_menu/components/provider.vue:16
 #, icu-message-format
@@ -6223,7 +6223,7 @@ msgstr ""
 #: /src/modules/chat/actions/components/edit-chat.vue:65
 #, icu-message-format
 msgid "setting.actions.formats"
-msgstr "可用格式程式：{fmts}"
+msgstr "可用格式器：{fmts}"
 
 #: /src/modules/main_menu/components/menu-container.vue:14
 #, icu-message-format
@@ -6721,7 +6721,7 @@ msgstr "無法將設定數據匯出為 JSON。"
 #: /src/modules/main_menu/components/backup-restore.vue:260
 #, icu-message-format
 msgid "setting.backup-restore.invalid-blob"
-msgstr "此檔案包含無效類型嘅二進位資料（Blob）：{type}"
+msgstr "此檔案包含無效類型嘅二進位數據（Blob）：{type}"
 
 #: /src/modules/main_menu/components/backup-restore.vue:147
 #: /src/modules/main_menu/components/backup-restore.vue:210
@@ -6758,7 +6758,7 @@ msgstr "無法解析 ZIP 壓縮檔。"
 #, icu-message-format
 msgid "setting.backup-restore.zip-restored"
 msgstr ""
-"已還原 {count,number} 個項目同 {blobs,number} 個二進位資料（Blob）。請重新整"
+"已還原 {count,number} 個項目同 {blobs,number} 個二進位數據（Blob）。請重新整"
 "理此頁面。"
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:472
@@ -6775,7 +6775,7 @@ msgstr "你唔會自動加入前往此處列出頻道嘅揪團。"
 #: /src/modules/chat/actions/actions.jsx:88
 #, icu-message-format
 msgid "setting.chat.actions.message_hover"
-msgstr "滑鼠懸停訊息"
+msgstr "訊息懸停"
 
 #: /src/modules/chat/actions/actions.jsx:47
 #, icu-message-format
@@ -6940,7 +6940,7 @@ msgstr "一般"
 #: /src/sites/twitch-twilight/modules/chat/index.js:746
 #, icu-message-format
 msgid "setting.chat.shared_chat"
-msgstr "Shared Chat"
+msgstr "共享聊天室"
 
 #: /src/sites/twitch-twilight/modules/chat/index.js:730
 #: /src/sites/twitch-twilight/modules/chat/index.js:746
@@ -7056,7 +7056,7 @@ msgstr "一般"
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:420
 #, icu-message-format
 msgid "setting.directory.channels.block_by_flag"
-msgstr "按內容標籤封鎖"
+msgstr "按內容分級標記封鎖"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:334
 #, icu-message-format
@@ -7076,7 +7076,7 @@ msgstr "按用戶名封鎖"
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:448
 #, icu-message-format
 msgid "setting.directory.channels.hide_thumbnails_by_flag"
-msgstr "按內容標籤隱藏縮圖"
+msgstr "按內容分級標記隱藏縮圖"
 
 #: /src/sites/twitch-twilight/modules/directory/index.jsx:398
 #, icu-message-format
