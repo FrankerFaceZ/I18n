@@ -1,19 +1,19 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2023-03-10 11:33+0000\n"
-"Last-Translator: 老立 <lather0519@hotmail.com>\n"
-"Language-Team: Yue <https://weblate.frankerfacez.com/projects/frankerfacez/"
-"addon-deck/yue/>\n"
+"PO-Revision-Date: 2026-12-14 15:01+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addondeck/yue_Hant/>\n"
 "Language: yue\n"
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2026.9\n"
 
 #: /src/deck/components/bd-column.vue:290
 #, icu-message-format, lp-defaults:"{\"delay\":\"1:27\"}"
 msgid "addon.deck.auto-refresh"
-msgstr "自動刷新於{delay}"
+msgstr "{delay} 後自動重新整理"
 
 #: /src/deck/components/bd-column-editor.vue:89
 #, icu-message-format
@@ -23,7 +23,7 @@ msgstr "取消"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.category"
-msgstr "類別"
+msgstr "分類"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
@@ -33,7 +33,7 @@ msgstr "剪輯"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.category.clip-tip"
-msgstr "呢一列顯示來自特定類別嘅剪輯。"
+msgstr "呢一欄會顯示特定分類嘅剪輯。"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
@@ -43,7 +43,9 @@ msgstr "直播"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.category.live-tip"
-msgstr "呢一列顯示直播特定類別嘅實況頻道。例如，你可以創建一個示例，顯示所有喺喥遊玩超級马里奥 64 嘅頻道。"
+msgstr ""
+"呢一欄會顯示直播特定分類嘅實況頻道。例如，你可以建立一個範例，顯示所有喺度玩"
+"緊《超級瑪利歐 64》嘅頻道。"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
@@ -53,7 +55,7 @@ msgstr "影片"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.category.video-tip"
-msgstr "呢一列顯示特定類別中嘅影片。"
+msgstr "呢一欄會顯示特定分類入面嘅影片。"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
@@ -63,12 +65,12 @@ msgstr "頻道"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.channel.clip-tip"
-msgstr "呢一列顯示來自特定頻道嘅剪輯。"
+msgstr "呢一欄會顯示特定頻道嘅剪輯。"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.channel.video-tip"
-msgstr "呢一列顯示來自特定頻道嘅影片。"
+msgstr "呢一欄會顯示特定頻道嘅影片。"
 
 #: /src/deck/components/bd-column.vue:384
 #, icu-message-format, lp-defaults:"{\"name\":\"Final Fantasy XIV Online\"}"
@@ -108,7 +110,7 @@ msgstr "由 {user} 剪輯"
 #: /src/deck/components/bd-tab-editor.vue:33
 #, icu-message-format, lp-defaults:"{\"count\":4}"
 msgid "addon.deck.column-count"
-msgstr "{count, plural, one {# 列} other {# 列} }"
+msgstr "{count, plural, one {# 欄} other {# 欄}}"
 
 #: /src/deck/components/bd-column-editor.vue:133
 #, icu-message-format
@@ -119,7 +121,7 @@ msgstr "複製"
 #: /src/deck/components/bd-tab-editor.vue:199
 #, icu-message-format
 msgid "addon.deck.default-tab"
-msgstr "預設標籤"
+msgstr "預設分頁"
 
 #: /src/deck/components/bd-column-editor.vue:159
 #: /src/deck/components/bd-column-editor.vue:110
@@ -145,109 +147,109 @@ msgstr "行為"
 #: /src/deck/components/bd-column-editor.vue:402
 #, icu-message-format
 msgid "addon.deck.edit.card-width"
-msgstr "卡片尺寸:"
+msgstr "卡片尺寸："
 
 #: /src/deck/components/bd-edit-channel.vue:18
 #, icu-message-format
 msgid "addon.deck.edit.channel"
-msgstr "頻道:"
+msgstr "頻道："
 
 #: /src/deck/components/bd-edit-channels.vue:18
 #, icu-message-format
 msgid "addon.deck.edit.channels"
-msgstr "頻道:"
+msgstr "頻道："
 
 #: /src/deck/components/bd-column-editor.vue:313
 #, icu-message-format
 msgid "addon.deck.edit.color"
-msgstr "顏色:"
+msgstr "顏色："
 
 #: /src/deck/components/bd-column-editor.vue:359
 #, icu-message-format
 msgid "addon.deck.edit.column"
-msgstr "編輯列"
+msgstr "編輯欄位"
 
 #: /src/deck/components/bd-column-editor.vue:345
 #, icu-message-format
 msgid "addon.deck.edit.columns"
-msgstr "列:"
+msgstr "欄數："
 
 #: /src/deck/components/bd-edit-count.vue:11
 #, icu-message-format
 msgid "addon.deck.edit.count"
-msgstr "計數:"
+msgstr "數量："
 
 #: /src/deck/components/bd-column-editor.vue:350
 #, icu-message-format
 msgid "addon.deck.edit.default_count"
-msgstr "預設尺寸:"
+msgstr "預設尺寸："
 
 #: /src/deck/components/bd-edit-category.vue:18
 #, icu-message-format
 msgid "addon.deck.edit.game"
-msgstr "類別:"
+msgstr "分類："
 
 #: /src/deck/components/bd-tab-editor.vue:129
 #: /src/deck/components/bd-column-editor.vue:285
 #, icu-message-format
 msgid "addon.deck.edit.icon"
-msgstr "圖標:"
+msgstr "圖示："
 
 #: /src/deck/components/bd-column-editor.vue:483
 #, icu-message-format
 msgid "addon.deck.edit.max-tags"
-msgstr "顯示標籤:"
+msgstr "顯示標籤："
 
 #: /src/deck/components/bd-edit-clip.vue:10
 #, icu-message-format
 msgid "addon.deck.edit.period"
-msgstr "時期:"
+msgstr "時間範圍："
 
 #: /src/deck/components/bd-column-editor.vue:719
 #, icu-message-format
 msgid "addon.deck.edit.refresh"
-msgstr "自動刷新:"
+msgstr "自動重新整理："
 
 #: /src/deck/components/bd-column-editor.vue:826
 #, icu-message-format
 msgid "addon.deck.edit.required-tags"
-msgstr "必需標籤:"
+msgstr "必要標籤："
 
 #: /src/deck/components/bd-edit-search.vue:14
 #, icu-message-format
 msgid "addon.deck.edit.search"
-msgstr "搜索:"
+msgstr "搜尋："
 
 #: /src/deck/components/bd-tab-editor.vue:192
 #, icu-message-format
 msgid "addon.deck.edit.sidebar"
-msgstr "使用標籤作為側邊欄"
+msgstr "將分頁用作側邊欄"
 
 #: /src/deck/components/bd-column-editor.vue:789
 #, icu-message-format
 msgid "addon.deck.edit.sort"
-msgstr "排序方式:"
+msgstr "排序方式："
 
 #: /src/deck/components/bd-tab-editor.vue:163
 #, icu-message-format
 msgid "addon.deck.edit.tags"
-msgstr "標籤:"
+msgstr "標籤："
 
 #: /src/deck/components/bd-edit-team.vue:14
 #, icu-message-format
 msgid "addon.deck.edit.team"
-msgstr "團隊:"
+msgstr "團隊："
 
 #: /src/deck/components/bd-tab-editor.vue:86
 #: /src/deck/components/bd-column-editor.vue:240
 #, icu-message-format
 msgid "addon.deck.edit.title"
-msgstr "標題:"
+msgstr "標題："
 
 #: /src/deck/components/bd-column-editor.vue:678
 #, icu-message-format
 msgid "addon.deck.edit.viewers"
-msgstr "唔顯示觀看次數/觀眾數。"
+msgstr "唔顯示觀看次數 / 觀眾人數。"
 
 #: /src/deck/components/bd-column.vue:491
 #, icu-message-format
@@ -257,25 +259,27 @@ msgstr "你已經睇晒所有嘢。"
 #: /src/deck/components/bd-column.vue:504
 #, icu-message-format, lp-defaults:"{\"removed\":1,\"total\":11}"
 msgid "addon.deck.end-filtered"
-msgstr "{total, plural, one {# 列} other {# 列} } 中嘅 {removed,number} 已被客戶端篩選隱藏。)"
+msgstr ""
+"（共 {total, plural, one {# 項} other {# 項}}，其中 {removed,number} 項已被用"
+"戶端篩選隱藏。）"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.featured"
-msgstr "專屬推薦"
+msgstr "精選"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.featured.live-tip"
 msgstr ""
-"呢一列顯示專屬推薦嘅實況頻道。\n"
+"呢一欄會顯示精選嘅實況頻道。\n"
 "\n"
-"專屬推薦嘅頻道通常顯示喺輪播中 Twitch 主頁嘅頂部。"
+"精選頻道通常會顯示喺 Twitch 主頁頂部嘅輪播入面。"
 
 #: /src/deck/components/browse-deck.vue:446
 #, icu-message-format
 msgid "addon.deck.filtered"
-msgstr "篩選經由"
+msgstr "篩選條件："
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
@@ -285,12 +289,12 @@ msgstr "已追隨"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.followed.live-tip"
-msgstr "呢一列顯示你正在關注嘅實況頻道。"
+msgstr "呢一欄會顯示你追隨緊嘅實況頻道。"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.followed.video-tip"
-msgstr "呢一列顯示來自你已關注嘅頻道嘅影片。"
+msgstr "呢一欄會顯示你已追隨頻道嘅影片。"
 
 #: /src/deck/components/bd-column.vue:352
 #, icu-message-format
@@ -305,15 +309,15 @@ msgstr "已轉播"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.hosted.live-tip"
-msgstr "呢一列顯示由你關注嘅已轉播嘅實況頻道。"
+msgstr "呢一欄會顯示由你已追隨頻道轉播緊嘅實況頻道。"
 
 #: /src/deck/components/browse-deck.vue:550
 #, icu-message-format
 msgid "addon.deck.intro"
 msgstr ""
-"歡迎來到甲板，係喺 Twitch 上發現內容嘅最佳方式。\n"
+"歡迎嚟到 Deck，呢度係喺 Twitch 發掘內容嘅最佳方式。\n"
 "\n"
-"你需要首先使用“新建”按鈕添加一列。"
+"你需要先用「新增...」按鈕加入一欄。"
 
 #: /src/deck/components/bd-shelf.vue:169
 #: /src/deck/components/bd-column.vue:384
@@ -332,13 +336,13 @@ msgstr "實況頻道"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.live-channels.tip"
-msgstr "呢一列顯示 Twitch 上嘅所有實況頻道。佢對於按某些標籤來進行篩選很有用。"
+msgstr "呢一欄會顯示 Twitch 上面所有實況頻道，用嚟按特定標籤篩選非常方便。"
 
 #: /src/deck/components/bd-column.vue:384
 #: /src/deck/components/bd-column-editor.vue:325
 #, icu-message-format
 msgid "addon.deck.live-featured"
-msgstr "專屬推薦嘅直播"
+msgstr "精選直播"
 
 #: /src/deck/components/bd-shelf.vue:169
 #: /src/deck/components/bd-column.vue:384
@@ -359,12 +363,12 @@ msgstr "已轉播嘅直播"
 #: /src/deck/components/bd-column-editor.vue:325
 #, icu-message-format
 msgid "addon.deck.live-recommended"
-msgstr "推薦嘅直播"
+msgstr "推薦直播"
 
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.live.recent"
-msgstr "最新開播"
+msgstr "最近開播"
 
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
@@ -376,42 +380,42 @@ msgstr "為你推薦"
 #: /src/deck/index.jsx:335
 #, icu-message-format
 msgid "addon.deck.loading"
-msgstr "加載中..."
+msgstr "載入中..."
 
 #: /src/deck/components/bd-column.vue:433
 #, icu-message-format
 msgid "addon.deck.need-config"
-msgstr "你需要完成呢一列嘅配置。"
+msgstr "你需要完成呢一欄嘅設定。"
 
 #: /src/deck/components/browse-deck.vue:54
 #, icu-message-format
 msgid "addon.deck.new"
-msgstr "新建..."
+msgstr "新增..."
 
 #: /src/deck/components/bd-tab-settings.vue:51
 #, icu-message-format
 msgid "addon.deck.new-sidebar"
-msgstr "新嘅側邊欄標籤"
+msgstr "新側邊欄分頁"
 
 #: /src/deck/components/bd-tab-settings.vue:49
 #, icu-message-format
 msgid "addon.deck.new-tab"
-msgstr "新標籤"
+msgstr "新分頁"
 
 #: /src/deck/components/bd-edit-video-channel.vue:65
 #, icu-message-format
 msgid "addon.deck.no-live"
-msgstr "喺佢哋直播時唔好顯示頻道嘅實況播送。"
+msgstr "頻道直播緊嘅時候唔顯示佢哋嘅實況直播。"
 
 #: /src/deck/components/bd-edit-video.vue:69
 #, icu-message-format
 msgid "addon.deck.no-recordings"
-msgstr "唔好顯示來自正在進行播送嘅影片。"
+msgstr "唔顯示進行中直播嘅影片。"
 
 #: /src/deck/components/bd-column.vue:699
 #, icu-message-format
 msgid "addon.deck.no-state"
-msgstr "(我喺喥做緊乜)"
+msgstr "(我喺度做緊乜)"
 
 #: /src/deck/components/bd-tag-selector.vue:36
 #, icu-message-format
@@ -427,7 +431,7 @@ msgstr "冇用戶"
 #: /src/deck/components/bd-column.vue:459
 #, icu-message-format
 msgid "addon.deck.open-settings"
-msgstr "打開設定"
+msgstr "開啟設定"
 
 #: /src/deck/components/bd-video-card.vue:77
 #, icu-message-format, lp-defaults:"{}"
@@ -442,52 +446,52 @@ msgstr "{published,humantime,1}"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.recommended"
-msgstr "受到推崇"
+msgstr "推薦"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.recommended.live-tip"
-msgstr "呢一欄顯示 Twitch 根據你嘅觀睇歷史為你推薦嘅實況頻道。"
+msgstr "呢一欄會顯示 Twitch 根據你嘅觀看紀錄為你推薦嘅實況頻道。"
 
 #: /src/deck/components/bd-column.vue:329
 #, icu-message-format
 msgid "addon.deck.refresh"
-msgstr "刷新"
+msgstr "重新整理"
 
 #: /src/deck/components/browse-deck.vue:346
 #, icu-message-format
 msgid "addon.deck.refresh-all"
-msgstr "全部刷新"
+msgstr "全部重新整理"
 
 #: /src/deck/components/bd-column-editor.vue:335
 #, icu-message-format
 msgid "addon.deck.refresh.disabled"
-msgstr "禁用"
+msgstr "停用"
 
 #: /src/deck/components/bd-column-editor.vue:180
 #, icu-message-format
 msgid "addon.deck.save"
-msgstr "保存"
+msgstr "儲存"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.search"
-msgstr "搜索"
+msgstr "搜尋"
 
 #: /src/deck/components/bd-tag-selector.vue:19
 #, icu-message-format
 msgid "addon.deck.search-tags"
-msgstr "標籤搜索"
+msgstr "搜尋標籤"
 
 #: /src/deck/components/bd-channel-selector.vue:19
 #, icu-message-format
 msgid "addon.deck.search-users"
-msgstr "用戶搜索"
+msgstr "搜尋用戶"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.search.live-tip"
-msgstr "呢一列顯示與搜索查詢匹配嘅實況頻道。"
+msgstr "呢一欄會顯示符合搜尋條件嘅實況頻道。"
 
 #: /src/deck/components/bd-shelf.vue:181
 #, icu-message-format
@@ -502,7 +506,7 @@ msgstr "顯示更多"
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.sort.clip.created-asc"
-msgstr "最近創建"
+msgstr "最近建立"
 
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
@@ -518,23 +522,23 @@ msgstr "觀看次數 (由低到高)"
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.sort.clip.views-desc"
-msgstr "觀看次數(由高到低)"
+msgstr "觀看次數 (由高到低)"
 
 #: /src/deck/components/bd-column.vue:153
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.sort.live.viewers"
-msgstr "觀眾數 (由高到低)"
+msgstr "觀眾人數 (由高到低)"
 
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.sort.live.viewers-asc"
-msgstr "觀眾數 (由低到高)"
+msgstr "觀眾人數 (由低到高)"
 
 #: /src/deck/components/bd-column.vue:121
 #, icu-message-format
 msgid "addon.deck.sort.sub.viewers"
-msgstr "觀眾數"
+msgstr "觀眾人數"
 
 #: /src/deck/components/bd-column.vue:121
 #, icu-message-format
@@ -544,48 +548,48 @@ msgstr "觀看次數"
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.sort.trending"
-msgstr "趨勢"
+msgstr "熱門趨勢"
 
 #: /src/deck/components/bd-column-editor.vue:881
 #: /src/deck/components/bd-column.vue:153
 #, icu-message-format
 msgid "addon.deck.sort.video.recent"
-msgstr "最近發布"
+msgstr "最近發佈"
 
 #: /src/deck/components/bd-column.vue:153
 #: /src/deck/components/bd-column-editor.vue:881
 #, icu-message-format
 msgid "addon.deck.sort.video.views"
-msgstr "觀看次數(由高到低)"
+msgstr "觀看次數 (由高到低)"
 
 #: /src/deck/components/browse-deck.vue:191
 #: /src/deck/components/bd-column.vue:384
 #: /src/deck/components/bd-column-editor.vue:325
 #, icu-message-format
 msgid "addon.deck.specific-users"
-msgstr "特定用戶"
+msgstr "指定用戶"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.specific-users.tip"
-msgstr "呢一列顯示客製化設定列表中嘅所有實況頻道。"
+msgstr "呢一欄會顯示自訂清單入面所有實況頻道。"
 
 #: /src/deck/components/bd-column.vue:121
 #, icu-message-format
 msgid "addon.deck.sub.recent"
-msgstr "最近嘅"
+msgstr "最新"
 
 #: /src/deck/components/bd-column.vue:121
 #: /src/deck/components/bd-column.vue:153
 #, icu-message-format, lp-defaults:"{\"count\":1}"
 msgid "addon.deck.sub.tags"
-msgstr "{count, plural, one {# 條標籤} other {# 條標籤} }"
+msgstr "{count, plural, one {{joined} 標籤} other {{joined} 標籤}}"
 
 #: /src/deck/components/bd-column.vue:122
 #: /src/deck/components/bd-column.vue:154
 #, icu-message-format, lp-defaults:"{\"count\":2}"
 msgid "addon.deck.sub.users"
-msgstr "{count, plural, one {# 個用戶} other {# 個用戶} }"
+msgstr "{count, plural, one {# 個用戶} other {# 個用戶}}"
 
 #: /src/deck/components/bd-column.vue:121
 #, icu-message-format
@@ -595,24 +599,24 @@ msgstr "觀看次數"
 #: /src/deck/components/bd-tab-settings.vue:80
 #, icu-message-format
 msgid "addon.deck.tab-name"
-msgstr "標籤 #{count}"
+msgstr "分頁 #{count}"
 
 #: /src/deck/components/bd-tab-settings.vue:106
 #, icu-message-format
 msgid "addon.deck.tab-name.sidebar"
-msgstr "側邊欄標籤"
+msgstr "側邊欄分頁"
 
 #: /src/deck/components/browse-deck.vue:423
 #: /src/deck/components/bd-tab-settings.vue:17
 #, icu-message-format
 msgid "addon.deck.tab-settings"
-msgstr "標籤設定"
+msgstr "分頁設定"
 
 #: /src/deck/components/browse-deck.vue:361
 #: /src/deck/components/bd-tab-editor.vue:33
 #, icu-message-format
 msgid "addon.deck.tab-sidebar"
-msgstr "呢個標籤被用作你嘅側邊欄。"
+msgstr "呢個分頁正用作你嘅側邊欄。"
 
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
@@ -622,7 +626,7 @@ msgstr "團隊"
 #: /src/deck/components/browse-deck.vue:191
 #, icu-message-format
 msgid "addon.deck.team.live-tip"
-msgstr "呢一列顯示來自特定團隊成員嘅實況頻道。"
+msgstr "呢一欄會顯示特定團隊成員嘅實況頻道。"
 
 #: /src/deck/components/bd-column.vue:689
 #, icu-message-format
@@ -632,12 +636,12 @@ msgstr "稍等..."
 #: /src/deck/index.jsx:227
 #, icu-message-format
 msgid "addon.deck.title"
-msgstr "甲板"
+msgstr "Deck"
 
 #: /src/deck/components/bd-stream-indicator.vue:56
 #, icu-message-format
 msgid "addon.deck.type.ARCHIVE"
-msgstr "過去嘅播送"
+msgstr "過往直播"
 
 #: /src/deck/components/bd-stream-indicator.vue:56
 #, icu-message-format
@@ -658,7 +662,7 @@ msgstr "已追隨嘅影片"
 #: /src/deck/components/bd-edit-video.vue:92
 #, icu-message-format
 msgid "addon.deck.video-type.archive"
-msgstr "過去嘅播送"
+msgstr "過往直播"
 
 #: /src/deck/components/bd-edit-video.vue:92
 #, icu-message-format
@@ -668,29 +672,29 @@ msgstr "精華片段"
 #: /src/deck/components/bd-edit-video.vue:92
 #, icu-message-format
 msgid "addon.deck.video-type.past_premiere"
-msgstr "過去嘅首映"
+msgstr "過往首映"
 
 #: /src/deck/components/bd-edit-video.vue:92
 #, icu-message-format
 msgid "addon.deck.video-type.upload"
-msgstr "上傳"
+msgstr "上傳影片"
 
 #: /src/deck/components/bd-edit-video.vue:85
 #, icu-message-format
 msgid "addon.deck.video-types"
-msgstr "影片類型:"
+msgstr "影片類型："
 
 #: /src/deck/components/bd-live-card.vue:21
 #: /src/deck/components/bd-live-shelf-card.vue:132
 #: /src/deck/components/bd-host-card.vue:17
 #, icu-message-format, lp-defaults:"{\"viewers\":49}"
 msgid "addon.deck.viewers"
-msgstr "{viewers, plural, one {# 個觀眾} other {# 個觀眾}}"
+msgstr "{viewers, plural, one {# 位觀眾} other {# 位觀眾}}"
 
 #: /src/deck/components/bd-video-card.vue:25
 #, icu-message-format, lp-defaults:"{}"
 msgid "addon.deck.views"
-msgstr "{count, plural, one {# 次觀看} other {# 次觀看} }"
+msgstr "{count, plural, one {# 次觀看} other {# 次觀看}}"
 
 #: /src/deck/components/bd-column-editor.vue:447
 #, icu-message-format
@@ -710,13 +714,13 @@ msgstr "大"
 #: /src/deck/index.jsx:227
 #, icu-message-format
 msgid "addons.deck.title"
-msgstr "甲板"
+msgstr "Deck"
 
 #: /src/modules/main_menu/components/menu-tree.vue:82
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.add_ons.deck"
-msgstr "甲板"
+msgstr "Deck"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
@@ -731,14 +735,267 @@ msgstr "行為"
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.deck.auto-settings"
-msgstr "創建新列時自動打開設定。"
+msgstr "建立新欄時自動開啟設定。"
 
 #, icu-message-format
 msgctxt "FFZ Control Center"
 msgid "setting.entry.deck.link"
-msgstr "喺 Twitch 頂部添加一個 甲板 連結。"
+msgstr "喺 Twitch 頂部加入 Deck 連結。"
 
 #: /src/deck/side-components/bd-shelf.vue:112
 #, icu-message-format
 msgid "addon.deck.empty"
 msgstr "冇結果。"
+
+#: /src/deck/components/bd-column-bad.vue:4
+#, icu-message-format
+msgid "addon.deck.bad-column"
+msgstr "無效欄位"
+
+#: /src/deck/components/bd-column-bad.vue:7
+#, icu-message-format
+msgid "addon.deck.bad-column.explain"
+msgstr "系統已經唔再支援呢種欄位類型（「{type}」），所以無法顯示呢一欄。請將佢移除。"
+
+#: /src/deck/columns/clip/channel.js:120
+#, icu-message-format
+msgid "addon.deck.card.clip"
+msgstr "剪輯"
+
+#: /src/deck/columns/clip/channel.js:112
+#: /src/deck/columns/video/channel.js:126
+#, icu-message-format
+msgid "addon.deck.card.stream"
+msgstr "實況直播"
+
+#: /src/deck/columns/video/channel.js:134
+#, icu-message-format
+msgid "addon.deck.card.video"
+msgstr "影片"
+
+#: /src/deck/column-base.jsx:763
+#, icu-message-format
+msgid "addon.deck.clip-period.24h"
+msgstr "24 粒鐘"
+
+#: /src/deck/column-base.jsx:773
+#, icu-message-format
+msgid "addon.deck.clip-period.30d"
+msgstr "30 日"
+
+#: /src/deck/column-base.jsx:778
+#, icu-message-format
+msgid "addon.deck.clip-period.all"
+msgstr "全部"
+
+#: /src/deck/columns/live/collection.js:106
+#, icu-message-format
+msgid "addon.deck.collection"
+msgstr "精選集"
+
+#: /src/deck/components/bd-edit-collection.vue:14
+#, icu-message-format
+msgid "addon.deck.collection.find-slugs"
+msgstr ""
+"想搵有效嘅代稱 (Slug)，可以去 Twitch 嘅{homelink}，搵一啲網址入面包含 "
+"{collection} 嘅頁面連結區塊。例如，包含所有進行緊發燒列車嘅直播頻道精選集，佢"
+"嘅代稱係：{hype-train}"
+
+#: /src/deck/columns/live/collection.js:106
+#, icu-message-format
+msgid "addon.deck.collection.live-tip"
+msgstr ""
+"呢一欄會顯示某個精選集入面嘅實況頻道。例如，你可以建立一個欄，顯示所有進行緊"
+"發燒列車嘅頻道。"
+
+#: /src/deck/components/bd-edit-collection.vue:22
+#, icu-message-format
+msgid "addon.deck.collection.visit-home"
+msgstr "主頁"
+
+#: /src/deck/components/bd-live-card.vue:75
+#, icu-message-format
+msgid "addon.deck.content-flags"
+msgstr "適合特定觀眾群。內容可能包含："
+
+#: /src/deck/components/bd-column-editor.vue:356
+#, icu-message-format
+msgid "addon.deck.edit.blocked-categories"
+msgstr "已封鎖分類："
+
+#: /src/deck/components/bd-column-editor.vue:334
+#, icu-message-format
+msgid "addon.deck.edit.blocked-tags"
+msgstr "已封鎖標籤："
+
+#: /src/deck/components/bd-column-editor.vue:300
+#, icu-message-format
+msgid "addon.deck.edit.filtering"
+msgstr "篩選"
+
+#: /src/deck/components/bd-column-editor.vue:142
+#, icu-message-format
+msgid "addon.deck.edit.height"
+msgstr "高度："
+
+#: /src/deck/components/bd-column-editor.vue:314
+#, icu-message-format
+msgid "addon.deck.edit.hide_unlisted"
+msgstr "唔顯示未設定分類嘅項目。"
+
+#: /src/deck/components/bd-column-editor.vue:212
+#, icu-message-format
+msgid "addon.deck.edit.hype-trains"
+msgstr "顯示進行緊嘅發燒列車。"
+
+#: /src/deck/components/bd-edit-languages.vue:3
+#, icu-message-format
+msgid "addon.deck.edit.lang"
+msgstr "語言："
+
+#: /src/deck/components/bd-column-editor.vue:345
+#, icu-message-format
+msgid "addon.deck.edit.required-categories"
+msgstr "必要分類："
+
+#: /src/deck/components/bd-edit-collection.vue:4
+#, icu-message-format
+msgid "addon.deck.edit.slug"
+msgstr "代稱 (Slug)："
+
+#: /src/deck/components/bd-tab-editor.vue:67
+#, icu-message-format
+msgid "addon.deck.edit.vertical"
+msgstr "為分頁使用垂直版面"
+
+#: /src/deck/components/bd-column.vue:213
+#: /src/deck/side-components/bd-shelf.vue:53
+#, icu-message-format
+msgid "addon.deck.error"
+msgstr "載入更多資料時發生錯誤。"
+
+#: /src/deck/components/bd-live-card.vue:91
+#: /src/deck/side-components/bd-live-shelf-card.vue:18
+#, icu-message-format
+msgid "addon.deck.has-hype-train"
+msgstr "發燒列車"
+
+#: /src/deck/components/bd-column.vue:207
+#, icu-message-format
+msgid "addon.deck.hide-filtered"
+msgstr "隱藏已篩選嘅項目"
+
+#: /src/deck/columns/live/channels.js:23
+#, icu-message-format
+msgid "addon.deck.live-tag"
+msgstr "{name} 直播"
+
+#: /src/deck/components/bd-column.vue:249
+#: /src/deck/side-components/bd-shelf.vue:63
+#, icu-message-format
+msgid "addon.deck.load-more"
+msgstr "載入更多"
+
+#: /src/deck/components/bd-category-selector.vue:21
+#, icu-message-format
+msgid "addon.deck.no-categories"
+msgstr "冇分類"
+
+#: /src/deck/components/bd-edit-languages.vue:27
+#, icu-message-format
+msgid "addon.deck.reset"
+msgstr "重設"
+
+#: /src/deck/components/bd-category-selector.vue:9
+#, icu-message-format
+msgid "addon.deck.search-categories"
+msgstr "搜尋分類"
+
+#: /src/deck/columns/other/shelves.js:27
+#, icu-message-format
+msgid "addon.deck.shelves"
+msgstr "探索 (首頁)"
+
+#: /src/deck/components/bd-column.vue:231
+#, icu-message-format
+msgid "addon.deck.show-error"
+msgstr "顯示詳情"
+
+#: /src/deck/components/bd-column.vue:198
+#, icu-message-format
+msgid "addon.deck.show-filtered"
+msgstr "顯示已篩選嘅項目"
+
+#: /src/deck/components/bd-edit-show-offline.vue:10
+#, icu-message-format
+msgid "addon.deck.show-offline"
+msgstr "喺呢一欄顯示離線頻道。"
+
+#: /src/deck/column-base.jsx:278
+#, icu-message-format
+msgid "addon.deck.sub.categories"
+msgstr "{count, plural, one {{joined} 分類} other {{joined} 分類}}"
+
+#: /src/deck/column-base.jsx:307
+#, icu-message-format
+msgid "addon.deck.sub.lang"
+msgstr "{count, plural, one {{count} 種語言} other {{count} 種語言}}"
+
+#: /src/deck/column-base.jsx:735
+#, icu-message-format
+msgid "addon.deck.sub.oldest"
+msgstr "最舊"
+
+#: /src/deck/column-base.jsx:595
+#, icu-message-format
+msgid "addon.deck.sub.recommended"
+msgstr "推薦"
+
+#: /src/deck/components/bd-column.vue:241
+#, icu-message-format
+msgid "addon.deck.too-much-loading"
+msgstr "呢一欄因為載入次數太頻繁而停止載入，我哋想確保冇出到咩問題。"
+
+#: /src/deck/columns/clip/channel.js:45
+#, icu-message-format
+msgid "addon.deck.user-clips"
+msgstr "{user} 嘅剪輯"
+
+#: /src/deck/columns/video/channel.js:50
+#, icu-message-format
+msgid "addon.deck.user-videos"
+msgstr "{user} 嘅影片"
+
+#: /src/deck/columns/video/category.js:39
+#, icu-message-format
+msgid "addon.deck.video-category"
+msgstr "{name} 影片"
+
+#: /src/deck/columns/video/featured.js:16
+#, icu-message-format
+msgid "addon.deck.video-featured"
+msgstr "精選影片"
+
+#: /src/deck/components/bd-offline-card.vue:13
+#: /src/deck/side-components/bd-offline-shelf-card.vue:10
+#: /src/deck/side-components/bd-offline-shelf-card.vue:33
+#, icu-message-format
+msgid "deck.offline"
+msgstr "離線"
+
+#: /src/deck/index.jsx:42
+#, icu-message-format
+msgid "setting.entry.deck.video-preview"
+msgstr "顯示直播內容嘅影片預覽。"
+
+#: /src/deck/index.jsx:42
+#, icu-message-format, md-text
+msgid "setting.entry.deck.video-preview.description"
+msgstr ""
+"啟用之後，部分情況下會用內嵌播放器嚟顯示實況頻道嘅預覽。呢個功能主要用喺自訂"
+"側邊欄嘅工具提示，不過當滑鼠移到直播縮圖上面嗰陣一樣有效。"
+
+#: /src/deck/components/browse-deck.vue:147
+#, icu-message-format
+msgid "addon.deck.filter-more"
+msgstr " 同另外 {count, plural, one {# 項} other {# 項}}"
