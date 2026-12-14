@@ -1,2 +1,42 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-14 19:32+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addoneloward/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/eloward/index.js:34
+#: /src/eloward/index.js:45
+#, icu-message-format
+msgid "setting.add_ons.elo_ward_rank_badges"
+msgstr "EloWard 牌位徽章"
+
+#: /src/eloward/index.js:34
+#, icu-message-format
+msgid "setting.entry.eloward.enabled"
+msgstr "啟用牌位徽章"
+
+#: /src/eloward/index.js:34
+#, icu-message-format, md-text
+msgid "setting.entry.eloward.enabled.description"
+msgstr ""
+"直播《英雄聯盟》時，喺聊天室顯示《英雄聯盟》牌位徽章。\n"
+"\n"
+"（每個徽章嘅可見性可以喺[聊天 >> 徽章 > 可見性 > 附加組件]"
+"(~chat.badges.tabs.visibility) 入面設定）"
+
+#: /src/eloward/index.js:45
+#, icu-message-format
+msgid "setting.entry.eloward.manual_override"
+msgstr "手動覆蓋"
+
+#: /src/eloward/index.js:45
+#, icu-message-format, md-text
+msgid "setting.entry.eloward.manual_override.description"
+msgstr "強制為所有頻道啟用牌位徽章（適用於 OBS 或自動偵測失敗嘅情況）"
