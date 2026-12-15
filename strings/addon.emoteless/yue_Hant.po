@@ -1,2 +1,115 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-15 13:16+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonemoteless/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/emoteless/index.js:11
+#: /src/emoteless/index.js:22
+#: /src/emoteless/index.js:37
+#: /src/emoteless/index.js:48
+#: /src/emoteless/index.js:58
+#: /src/emoteless/index.js:69
+#: /src/emoteless/index.js:82
+#, icu-message-format
+msgid "setting.add_ons.emote_spam_filter"
+msgstr "表情符號洗版過濾器"
+
+#: /src/emoteless/index.js:11
+#: /src/emoteless/index.js:22
+#: /src/emoteless/index.js:37
+#: /src/emoteless/index.js:48
+#, icu-message-format
+msgid "setting.add_ons.emote_spam_filter.settings"
+msgstr "設定"
+
+#: /src/emoteless/index.js:58
+#: /src/emoteless/index.js:69
+#: /src/emoteless/index.js:82
+#, icu-message-format
+msgid "setting.add_ons.emote_spam_filter.spam_threshold"
+msgstr "洗版門檻"
+
+#: /src/emoteless/index.js:22
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.channel_mode"
+msgstr "模式"
+
+#: /src/emoteless/index.js:30
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.channel_mode.values.0"
+msgstr "所有頻道"
+
+#: /src/emoteless/index.js:31
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.channel_mode.values.1"
+msgstr "只限已列出嘅頻道"
+
+#: /src/emoteless/index.js:32
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.channel_mode.values.2"
+msgstr "除咗已列出嘅頻道外所有頻道"
+
+#: /src/emoteless/index.js:37
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.channels"
+msgstr "頻道清單"
+
+#: /src/emoteless/index.js:37
+#, icu-message-format, md-text
+msgid "setting.entry.emote_less_chat.channels.description"
+msgstr "用逗號分隔嘅頻道名稱 (例如 channel1, channel2)"
+
+#: /src/emoteless/index.js:11
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.enabled"
+msgstr "啟用過濾器"
+
+#: /src/emoteless/index.js:11
+#, icu-message-format, md-text
+msgid "setting.entry.emote_less_chat.enabled.description"
+msgstr "隱藏完全由表情符號組成嘅聊天室訊息"
+
+#: /src/emoteless/index.js:48
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.skip_emote_only_mode"
+msgstr "喺純表情符號模式下停用過濾器"
+
+#: /src/emoteless/index.js:69
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.threshold_count"
+msgstr "訊息數量"
+
+#: /src/emoteless/index.js:69
+#, icu-message-format, md-text
+msgid "setting.entry.emote_less_chat.threshold_count.description"
+msgstr "觸發過濾所需嘅純表情符號訊息數量"
+
+#: /src/emoteless/index.js:82
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.threshold_window"
+msgstr "時間視窗 (秒)"
+
+#: /src/emoteless/index.js:82
+#, icu-message-format, md-text
+msgid "setting.entry.emote_less_chat.threshold_window.description"
+msgstr "計算訊息數量嘅滑動時間視窗"
+
+#: /src/emoteless/index.js:58
+#, icu-message-format
+msgid "setting.entry.emote_less_chat.use_threshold"
+msgstr "啟用門檻式過濾器"
+
+#: /src/emoteless/index.js:58
+#, icu-message-format, md-text
+msgid "setting.entry.emote_less_chat.use_threshold.description"
+msgstr ""
+"只會喺純表情符號訊息超過頻率上限時先隱藏。容許間中出現嘅表情符號反應如常顯示"
+"。會覆蓋「喺純表情符號模式下停用過濾器」。"
