@@ -1,2 +1,56 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-15 13:16+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonexample/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/example/index.js:157
+#, icu-message-format
+msgid "addon.example.action"
+msgstr ""
+"喂，你啱啱撳咗 {user.login}#{user.id}！\n"
+"\n"
+"訊息 ID：{message.id}\n"
+"文字：{message.text}"
+
+#: /src/example/views/edit-action.vue:4
+#, icu-message-format
+msgid "addon.example.action.thingy"
+msgstr "小玩意"
+
+#: /src/example/index.js:147
+#, icu-message-format
+msgid "addon.example.action.tooltip"
+msgstr "呢位用戶係 {user.login}，佢話：{message.text}"
+
+#: /src/example/index.js:84
+#, icu-message-format
+msgid "addon.example.example"
+msgstr "範例"
+
+#: /src/example/views/example.vue:8
+#, icu-message-format
+msgid "addon.example.greeting"
+msgstr "嚟自德國嘅問候"
+
+#: /src/example/index.js:93
+#, icu-message-format
+msgid "addon.example.rainbow"
+msgstr "彩虹"
+
+#: /src/example/views/example.vue:4
+#, icu-message-format
+msgid "addon.example.vue"
+msgstr "Vue 組件範例"
+
+#: /src/example/index.js:80
+#, icu-message-format
+msgid "addon.example.watching"
+msgstr "你而家睇緊：{displayName} ({login})"
