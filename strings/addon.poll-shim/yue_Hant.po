@@ -1,2 +1,154 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-15 13:55+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonpoll-shim/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/poll-shim/components/info.vue:11
+#, icu-message-format
+msgid "addon.poll-shim.active"
+msgstr "運作中"
+
+#: /src/poll-shim/components/info.vue:32
+#, icu-message-format
+msgid "addon.poll-shim.authed"
+msgstr "已授權"
+
+#: /src/poll-shim/components/info.vue:51
+#, icu-message-format
+msgid "addon.poll-shim.cannot-poll"
+msgstr "你唔係呢個頻道嘅版主，唔可以發起投票。"
+
+#: /src/poll-shim/components/info.vue:19
+#, icu-message-format
+msgid "addon.poll-shim.channel"
+msgstr "頻道"
+
+#: /src/poll-shim/components/info.vue:24
+#: /src/poll-shim/components/info.vue:32
+#, icu-message-format
+msgid "addon.poll-shim.connected"
+msgstr "已連線"
+
+#: /src/poll-shim/components/info.vue:24
+#: /src/poll-shim/components/info.vue:32
+#, icu-message-format
+msgid "addon.poll-shim.disconnected"
+msgstr "已斷線"
+
+#: /src/poll-shim/components/info.vue:3
+#, icu-message-format
+msgid "addon.poll-shim.inactive"
+msgstr ""
+"Poll-Shim 目前未運作。Poll-Shim 只會喺儀表板或者你自己嘅彈出式聊天室運作。另"
+"外，如果你設定咗頻道覆蓋，Poll-Shim 就只會喺嗰個頻道嘅儀表板或者彈出式聊天室"
+"運作。"
+
+#: /src/poll-shim/components/info.vue:48
+#, icu-message-format
+msgid "addon.poll-shim.no-poll"
+msgstr "呢個頻道唔係實況盟友或者合作夥伴，唔可以進行投票。"
+
+#: /src/poll-shim/components/info.vue:43
+#, icu-message-format
+msgid "addon.poll-shim.polls"
+msgstr "進行中嘅投票"
+
+#: /src/poll-shim/components/info.vue:27
+#, icu-message-format
+msgid "addon.poll-shim.pubsub"
+msgstr "PubSub"
+
+#: /src/poll-shim/components/info.vue:35
+#, icu-message-format
+msgid "addon.poll-shim.ws"
+msgstr "WebSocket"
+
+#: /src/poll-shim/index.js:108
+#: /src/poll-shim/index.js:18
+#: /src/poll-shim/index.js:40
+#: /src/poll-shim/index.js:50
+#: /src/poll-shim/index.js:80
+#: /src/poll-shim/index.js:94
+#, icu-message-format
+msgid "setting.add_ons.poll_shim"
+msgstr "Poll-Shim"
+
+#: /src/poll-shim/index.js:108
+#: /src/poll-shim/index.js:94
+#, icu-message-format
+msgid "setting.add_ons.poll_shim.authentication"
+msgstr "身份驗證"
+
+#: /src/poll-shim/index.js:80
+#, icu-message-format
+msgid "setting.add_ons.poll_shim.connectivity"
+msgstr "連線"
+
+#: /src/poll-shim/index.js:40
+#: /src/poll-shim/index.js:50
+#, icu-message-format
+msgid "setting.add_ons.poll_shim.general"
+msgstr "一般"
+
+#: /src/poll-shim/index.js:18
+#, icu-message-format
+msgid "setting.add_ons.poll_shim.info"
+msgstr "資訊"
+
+#: /src/poll-shim/index.js:80
+#, icu-message-format
+msgid "setting.entry.addon.poll-shim.address"
+msgstr "位址"
+
+#: /src/poll-shim/index.js:80
+#, icu-message-format, md-text
+msgid "setting.entry.addon.poll-shim.address.description"
+msgstr "連線到呢個位址嚟進行投票。"
+
+#: /src/poll-shim/index.js:108
+#, icu-message-format
+msgid "setting.entry.addon.poll-shim.client-key"
+msgstr "客戶端通行碼"
+
+#: /src/poll-shim/index.js:108
+#, icu-message-format, md-text
+msgid "setting.entry.addon.poll-shim.client-key.description"
+msgstr "如果設定咗呢項，伺服器一連線，客戶端就會傳送呢組通行碼去伺服器進行驗證。"
+
+#: /src/poll-shim/index.js:40
+#, icu-message-format
+msgid "setting.entry.addon.poll-shim.enabled"
+msgstr "啟用 Poll-Shim。"
+
+#: /src/poll-shim/index.js:94
+#, icu-message-format
+msgid "setting.entry.addon.poll-shim.key"
+msgstr "通行碼"
+
+#: /src/poll-shim/index.js:94
+#, icu-message-format, md-text
+msgid "setting.entry.addon.poll-shim.key.description"
+msgstr ""
+"你連線嘅伺服器必須用呢組通行碼通過驗證，先至獲准發起投票。\n"
+"\n"
+"**注意：** 喺你手動設定之前，呢個數值每次載入頁面都會改變。"
+
+#: /src/poll-shim/index.js:50
+#, icu-message-format
+msgid "setting.entry.addon.poll-shim.user"
+msgstr "頻道"
+
+#: /src/poll-shim/index.js:50
+#, icu-message-format, md-text
+msgid "setting.entry.addon.poll-shim.user.description"
+msgstr ""
+"設定呢項嚟覆蓋要進行投票嘅頻道。請注意，你必須係該頻道嘅版主先至可以進行投票"
+"。"
