@@ -1,2 +1,354 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-15 13:55+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonprattlenot/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/declutter/index.jsx:191
+#: /src/prattlenot/index.jsx:403
+#, icu-message-format
+msgid "addon.pn.button.enabled"
+msgstr "雜訊過濾器目前已啟用，點擊即可停用。"
+
+#: /src/declutter/index.jsx:164
+#: /src/prattlenot/index.jsx:385
+#, icu-message-format
+msgid "addon.pn.button.title"
+msgstr "開關雜訊過濾器"
+
+#: /src/prattlenot/logic.jsx:380
+#, icu-message-format
+msgid "addon.pn.cleared"
+msgstr "聊天室已清除"
+
+#: /src/prattlenot/logic.jsx:369
+#, icu-message-format
+msgid "addon.pn.welcome"
+msgstr "歡迎嚟到閒聊天地。"
+
+#: /src/prattlenot/components/cheer.vue:13
+#, icu-message-format
+msgid "addon.prattlenot.bits"
+msgstr "最少小奇點"
+
+#: /src/prattlenot/components/unicode.vue:13
+#, icu-message-format
+msgid "addon.prattlenot.categories"
+msgstr "類別"
+
+#: /src/prattlenot/components/badges.vue:49
+#: /src/prattlenot/components/basic.vue:19
+#: /src/prattlenot/components/cheer.vue:33
+#: /src/prattlenot/components/emote_only.vue:33
+#: /src/prattlenot/components/repeated_message.vue:64
+#: /src/prattlenot/components/splitting.vue:33
+#: /src/prattlenot/components/unicode.vue:90
+#: /src/prattlenot/components/uppercase.vue:36
+#, icu-message-format
+msgid "addon.prattlenot.critical"
+msgstr "關鍵（立即停止）"
+
+#: /src/prattlenot/rules.js:95
+#, icu-message-format
+msgid "addon.prattlenot.filter.badge"
+msgstr "徽章"
+
+#: /src/prattlenot/rules.js:42
+#, icu-message-format
+msgid "addon.prattlenot.filter.cheer"
+msgstr "小奇點歡呼"
+
+#: /src/prattlenot/rules.js:360
+#, icu-message-format
+msgid "addon.prattlenot.filter.emote_only"
+msgstr "純表情符號／過多表情符號"
+
+#: /src/prattlenot/rules.js:144
+#, icu-message-format
+msgid "addon.prattlenot.filter.repeated_message"
+msgstr "重複訊息"
+
+#: /src/prattlenot/rules.js:293
+#, icu-message-format
+msgid "addon.prattlenot.filter.repeated_words"
+msgstr "重複詞語"
+
+#: /src/prattlenot/rules.js:448
+#, icu-message-format
+msgid "addon.prattlenot.filter.spam"
+msgstr "洗版訊息"
+
+#: /src/prattlenot/rules.js:252
+#, icu-message-format
+msgid "addon.prattlenot.filter.splitting"
+msgstr "過多單一字元"
+
+#: /src/prattlenot/rules.js:501
+#, icu-message-format
+msgid "addon.prattlenot.filter.unicode"
+msgstr "過多 Unicode 字元"
+
+#: /src/prattlenot/components/repeated_message.vue:13
+#, icu-message-format
+msgid "addon.prattlenot.hash_count"
+msgstr "雜湊儲存大小"
+
+#: /src/prattlenot/components/repeated_message.vue:27
+#, icu-message-format
+msgid "addon.prattlenot.leven_count"
+msgstr "Levenshtein 儲存大小"
+
+#: /src/prattlenot/components/repeated_message.vue:41
+#, icu-message-format
+msgid "addon.prattlenot.leven_score"
+msgstr "Levenshtein 門檻值"
+
+#: /src/prattlenot/components/splitting.vue:13
+#, icu-message-format
+msgid "addon.prattlenot.limit"
+msgstr "上限"
+
+#: /src/prattlenot/components/emote_only.vue:13
+#, icu-message-format
+msgid "addon.prattlenot.max_emotes"
+msgstr "最多表情符號數量"
+
+#: /src/prattlenot/logic.jsx:159
+#: /src/prattlenot/logic.jsx:170
+#, icu-message-format
+msgid "addon.prattlenot.mouse-pause"
+msgstr "因滑鼠操作暫停更新閒聊區"
+
+#: /src/prattlenot/components/badges.vue:57
+#: /src/prattlenot/components/basic.vue:27
+#: /src/prattlenot/components/cheer.vue:41
+#: /src/prattlenot/components/emote_only.vue:41
+#: /src/prattlenot/components/repeated_message.vue:72
+#: /src/prattlenot/components/splitting.vue:41
+#: /src/prattlenot/components/unicode.vue:98
+#: /src/prattlenot/components/uppercase.vue:44
+#, icu-message-format
+msgid "addon.prattlenot.score"
+msgstr "分數"
+
+#: /src/prattlenot/components/unicode.vue:40
+#, icu-message-format
+msgid "addon.prattlenot.scripts"
+msgstr "書寫系統"
+
+#: /src/prattlenot/components/unicode.vue:67
+#: /src/prattlenot/components/uppercase.vue:13
+#, icu-message-format
+msgid "addon.prattlenot.threshold"
+msgstr "門檻值"
+
+#: /src/prattlenot/rules.js:404
+#, icu-message-format
+msgid "addon.prattlenot.uppercase"
+msgstr "過多大寫字母"
+
+#: /src/prattlenot/index.jsx:51
+#, icu-message-format
+msgid "pn.position.bottom"
+msgstr "底部"
+
+#: /src/prattlenot/index.jsx:52
+#, icu-message-format
+msgid "pn.position.left"
+msgstr "左邊"
+
+#: /src/prattlenot/index.jsx:53
+#, icu-message-format
+msgid "pn.position.right"
+msgstr "右邊"
+
+#: /src/prattlenot/index.jsx:50
+#, icu-message-format
+msgid "pn.position.top"
+msgstr "頂部"
+
+#: /src/prattlenot/index.jsx:58
+#, icu-message-format
+msgid "pn.size.entry"
+msgstr "{value,number}%"
+
+#: /src/prattlenot/index.jsx:105
+#: /src/prattlenot/index.jsx:115
+#: /src/prattlenot/index.jsx:125
+#: /src/prattlenot/index.jsx:135
+#: /src/prattlenot/index.jsx:163
+#: /src/prattlenot/index.jsx:173
+#: /src/prattlenot/index.jsx:183
+#: /src/prattlenot/index.jsx:192
+#: /src/prattlenot/index.jsx:207
+#: /src/prattlenot/index.jsx:218
+#: /src/prattlenot/index.jsx:60
+#: /src/prattlenot/index.jsx:70
+#: /src/prattlenot/index.jsx:93
+#, icu-message-format
+msgid "setting.add_ons.prattle_not"
+msgstr "PrattleNot"
+
+#: /src/prattlenot/index.jsx:163
+#: /src/prattlenot/index.jsx:173
+#: /src/prattlenot/index.jsx:183
+#: /src/prattlenot/index.jsx:192
+#: /src/prattlenot/index.jsx:70
+#, icu-message-format
+msgid "setting.add_ons.prattle_not.appearance"
+msgstr "外觀"
+
+#: /src/prattlenot/index.jsx:207
+#: /src/prattlenot/index.jsx:60
+#: /src/prattlenot/index.jsx:93
+#, icu-message-format
+msgid "setting.add_ons.prattle_not.behavior"
+msgstr "行為"
+
+#: /src/prattlenot/index.jsx:105
+#: /src/prattlenot/index.jsx:115
+#, icu-message-format
+msgid "setting.add_ons.prattle_not.position"
+msgstr "位置"
+
+#: /src/prattlenot/index.jsx:125
+#: /src/prattlenot/index.jsx:135
+#, icu-message-format
+msgid "setting.add_ons.prattle_not.position__portrait_mode"
+msgstr "位置（直向模式）"
+
+#: /src/prattlenot/index.jsx:218
+#, icu-message-format
+msgid "setting.add_ons.prattle_not.rules"
+msgstr "規則"
+
+#: /src/prattlenot/index.jsx:218
+#, icu-message-format, md-text
+msgid "setting.add_ons.prattle_not.rules.description"
+msgstr ""
+"規則可以俾你定義一系列條件，當訊息符合條件嗰陣，PrattleNot 會將佢標記為閒聊或"
+"者垃圾訊息，並同更有價值嘅聊天訊息分開顯示。"
+
+#: /src/prattlenot/index.jsx:163
+#, icu-message-format
+msgid "setting.entry.pn.background"
+msgstr "背景顏色"
+
+#: /src/prattlenot/index.jsx:163
+#, icu-message-format, md-text
+msgid "setting.entry.pn.background.description"
+msgstr "可選嘅簡單背景顏色，用於閒聊區紀錄，方便同一般聊天室區分開嚟。"
+
+#: /src/prattlenot/index.jsx:60
+#, icu-message-format
+msgid "setting.entry.pn.enabled"
+msgstr "預設啟用"
+
+#: /src/prattlenot/index.jsx:60
+#, icu-message-format, md-text
+msgid "setting.entry.pn.enabled.description"
+msgstr "開啟呢個選項後，PrattleNot 會預設啟用；否則你需要按需要手動開啟。"
+
+#: /src/prattlenot/index.jsx:125
+#, icu-message-format
+msgid "setting.entry.pn.portrait-position"
+msgstr "位置"
+
+#: /src/prattlenot/index.jsx:135
+#, icu-message-format
+msgid "setting.entry.pn.portrait-size"
+msgstr "大小"
+
+#: /src/prattlenot/index.jsx:105
+#, icu-message-format
+msgid "setting.entry.pn.position"
+msgstr "位置"
+
+#: /src/prattlenot/index.jsx:93
+#, icu-message-format
+msgid "setting.entry.pn.scrollback"
+msgstr "回溯長度"
+
+#: /src/prattlenot/index.jsx:93
+#, icu-message-format, md-text
+msgid "setting.entry.pn.scrollback.description"
+msgstr "喺閒聊區最多保留呢個數目嘅行數。設定得太高會造成卡頓。"
+
+#: /src/prattlenot/index.jsx:70
+#, icu-message-format
+msgid "setting.entry.pn.shared-chat.style"
+msgstr "共享聊天室：標籤樣式"
+
+#: /src/prattlenot/index.jsx:70
+#, icu-message-format, md-text
+msgid "setting.entry.pn.shared-chat.style.description"
+msgstr ""
+"呢個設定會控制當訊息屬於共享聊天室嗰陣，顯示喺聊天訊息左邊嘅標籤外觀。預設情"
+"況下，管理員同實況主會顯示頭像，其他人就會隱藏。"
+
+#: /src/prattlenot/index.jsx:84
+#, icu-message-format
+msgid "setting.entry.pn.shared-chat.style.values.-1"
+msgstr "同一般聊天室一樣"
+
+#: /src/prattlenot/index.jsx:86
+#, icu-message-format
+msgid "setting.entry.pn.shared-chat.style.values.0"
+msgstr "隱藏"
+
+#: /src/prattlenot/index.jsx:87
+#, icu-message-format
+msgid "setting.entry.pn.shared-chat.style.values.1"
+msgstr "頻道名稱"
+
+#: /src/prattlenot/index.jsx:88
+#, icu-message-format
+msgid "setting.entry.pn.shared-chat.style.values.2"
+msgstr "頭像"
+
+#: /src/prattlenot/index.jsx:85
+#, icu-message-format
+msgid "setting.entry.pn.shared-chat.style.values.null"
+msgstr "自動"
+
+#: /src/prattlenot/index.jsx:183
+#, icu-message-format
+msgid "setting.entry.pn.show-badges"
+msgstr "顯示徽章"
+
+#: /src/prattlenot/index.jsx:173
+#, icu-message-format
+msgid "setting.entry.pn.show-reason"
+msgstr "顯示符合嘅過濾器"
+
+#: /src/prattlenot/index.jsx:173
+#, icu-message-format, md-text
+msgid "setting.entry.pn.show-reason.description"
+msgstr "啟用之後，系統會記錄並顯示符合聊天訊息嘅規則，幫你微調你嘅規則設定。"
+
+#: /src/prattlenot/index.jsx:115
+#, icu-message-format
+msgid "setting.entry.pn.size"
+msgstr "大小"
+
+#: /src/prattlenot/index.jsx:207
+#, icu-message-format
+msgid "setting.entry.pn.threshold"
+msgstr "門檻值"
+
+#: /src/prattlenot/index.jsx:207
+#, icu-message-format, md-text
+msgid "setting.entry.pn.threshold.description"
+msgstr "當分數高過呢個數值嗰陣，訊息就會被標記。"
+
+#: /src/prattlenot/index.jsx:192
+#, icu-message-format
+msgid "setting.entry.pn.timestamps"
+msgstr "顯示時間戳記"
