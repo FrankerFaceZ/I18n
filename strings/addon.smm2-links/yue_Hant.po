@@ -1,2 +1,73 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.9\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-15 06:50+0000\n"
+"Last-Translator: \"Steve J. Lofuuzi\" <lofuuzi@outlook.com>\n"
+"Language-Team: Cantonese (Traditional Han script) <https://"
+"weblate.frankerfacez.com/projects/frankerfacez/addonsmm2-links/yue_Hant/>\n"
+"Language: yue_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /src/smm2-links/index.jsx:16
+#: /src/smm2-links/index.jsx:35
+#: /src/smm2-links/index.jsx:50
+#, icu-message-format
+msgid "setting.add_ons.smm2_links"
+msgstr "SMM2 連結"
+
+#: /src/smm2-links/index.jsx:16
+#: /src/smm2-links/index.jsx:35
+#: /src/smm2-links/index.jsx:50
+#, icu-message-format
+msgid "setting.add_ons.smm2_links.general"
+msgstr "一般"
+
+#: /src/smm2-links/index.jsx:35
+#, icu-message-format
+msgid "setting.entry.addon.smm2-links.allow-embed"
+msgstr "允許為 Mario Maker 2 ID 顯示豐富內嵌內容。"
+
+#: /src/smm2-links/index.jsx:35
+#, icu-message-format, md-text
+msgid "setting.entry.addon.smm2-links.allow-embed.description"
+msgstr ""
+"**注意：**呢個功能只會喺 ID 可以點擊嗰陣先會運作。請確保你已經喺 [聊天室 >> "
+"外觀 > 豐富內容](~chat.appearance.rich_content) 啟用豐富內嵌內容。"
+
+#: /src/smm2-links/index.jsx:16
+#, icu-message-format
+msgid "setting.entry.addon.smm2-links.enabled"
+msgstr "啟用可點擊嘅 Mario Maker 2 ID。"
+
+#: /src/smm2-links/index.jsx:16
+#, icu-message-format, md-text
+msgid "setting.entry.addon.smm2-links.enabled.description"
+msgstr "預設情況下，只有目前分類係 Super Mario Maker 2 嗰陣先會啟用。"
+
+#: /src/smm2-links/index.jsx:50
+#, icu-message-format
+msgid "setting.entry.addon.smm2-links.viewer_link"
+msgstr "Wizulus 嘅 Viewer 連結"
+
+#: /src/smm2-links/index.jsx:50
+#, icu-message-format, md-text
+msgid "setting.entry.addon.smm2-links.viewer_link.description"
+msgstr "你可以選擇加入連結，用 Wizulus 嘅 SMM2 Viewer 嚟檢視創作者同關卡。"
+
+#: /src/smm2-links/index.jsx:59
+#, icu-message-format
+msgid "setting.entry.addon.smm2-links.viewer_link.values.0"
+msgstr "已停用"
+
+#: /src/smm2-links/index.jsx:60
+#, icu-message-format
+msgid "setting.entry.addon.smm2-links.viewer_link.values.1"
+msgstr "取代 ID 連結"
+
+#: /src/smm2-links/index.jsx:61
+#, icu-message-format
+msgid "setting.entry.addon.smm2-links.viewer_link.values.2"
+msgstr "喺 ID 連結旁邊加上 [Viewer]"
