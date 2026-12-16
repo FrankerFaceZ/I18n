@@ -14051,7 +14051,7 @@
 			"id": "emote-card.bits",
 			"doc": "client",
 			"default": "{amount,number} Bits Reward ({source})",
-			"source": "/src/modules/emote_card/index.jsx:235",
+			"source": "/src/modules/emote_card/index.jsx:236",
 			"context": null,
 			"placeholders": [
 				"amount",
@@ -14185,7 +14185,7 @@
 			"id": "emote-card.report",
 			"doc": "client",
 			"default": "Report Emote",
-			"source": "/src/modules/emote_card/components/report-form.vue:71\n/src/modules/emote_card/index.jsx:290\n/src/modules/emote_card/index.jsx:443",
+			"source": "/src/modules/emote_card/components/report-form.vue:71\n/src/modules/emote_card/index.jsx:291\n/src/modules/emote_card/index.jsx:444",
 			"context": null
 		},
 		"emote-card.report-details": {
@@ -14272,7 +14272,7 @@
 			"id": "emote-card.sub",
 			"doc": "client",
 			"default": "Tier {tier} Sub Emote ({source})",
-			"source": "/src/modules/emote_card/index.jsx:215",
+			"source": "/src/modules/emote_card/index.jsx:216",
 			"context": null,
 			"placeholders": [
 				"source",
@@ -14326,7 +14326,7 @@
 			"id": "emote-card.view-external",
 			"doc": "client",
 			"default": "View on {source}",
-			"source": "/src/modules/emote_card/index.jsx:451",
+			"source": "/src/modules/emote_card/index.jsx:452",
 			"context": null,
 			"placeholders": [
 				"source"
@@ -14336,7 +14336,7 @@
 			"id": "emote-card.view-on-ffz",
 			"doc": "client",
 			"default": "View on FrankerFaceZ",
-			"source": "/src/modules/emote_card/index.jsx:436",
+			"source": "/src/modules/emote_card/index.jsx:437",
 			"context": null
 		},
 		"emote-menu.channel": {
@@ -14876,7 +14876,7 @@
 			"id": "emote.2fa",
 			"doc": "client",
 			"default": "Twitch 2FA Emote",
-			"source": "/src/modules/chat/tokenizers.jsx:1556\n/src/modules/emote_card/index.jsx:242",
+			"source": "/src/modules/chat/tokenizers.jsx:1556\n/src/modules/emote_card/index.jsx:243",
 			"context": null,
 			"revision": 1
 		},
@@ -14921,7 +14921,7 @@
 			"id": "emote.follower",
 			"doc": "client",
 			"default": "Follower Emote ({source})",
-			"source": "/src/modules/chat/tokenizers.jsx:1565\n/src/modules/emote_card/index.jsx:223",
+			"source": "/src/modules/chat/tokenizers.jsx:1565\n/src/modules/emote_card/index.jsx:224",
 			"context": "{\"source\":\"itmeJP\"}",
 			"revision": 1,
 			"placeholders": [
@@ -14932,7 +14932,7 @@
 			"id": "emote.global",
 			"doc": "client",
 			"default": "Twitch Global",
-			"source": "/src/modules/chat/tokenizers.jsx:1542\n/src/modules/emote_card/index.jsx:229",
+			"source": "/src/modules/chat/tokenizers.jsx:1542\n/src/modules/emote_card/index.jsx:230",
 			"context": null,
 			"revision": 2
 		},
@@ -14940,7 +14940,7 @@
 			"id": "emote.limited",
 			"doc": "client",
 			"default": "Limited-Time Only Emote",
-			"source": "/src/modules/chat/tokenizers.jsx:1559\n/src/modules/emote_card/index.jsx:232",
+			"source": "/src/modules/chat/tokenizers.jsx:1559\n/src/modules/emote_card/index.jsx:233",
 			"context": null,
 			"revision": 1
 		},
@@ -14969,14 +14969,14 @@
 			"id": "emote.points",
 			"doc": "client",
 			"default": "Channel Points Emote",
-			"source": "/src/modules/chat/tokenizers.jsx:1562\n/src/modules/emote_card/index.jsx:245",
+			"source": "/src/modules/chat/tokenizers.jsx:1562\n/src/modules/emote_card/index.jsx:246",
 			"context": null
 		},
 		"emote.prime": {
 			"id": "emote.prime",
 			"doc": "client",
 			"default": "Prime",
-			"source": "/src/modules/chat/tokenizers.jsx:1553\n/src/modules/emote_card/index.jsx:249",
+			"source": "/src/modules/chat/tokenizers.jsx:1553\n/src/modules/emote_card/index.jsx:250",
 			"context": null,
 			"revision": 2
 		},
@@ -16236,7 +16236,7 @@
 			"id": "tooltip.emoji",
 			"doc": "client",
 			"default": "Emoji - {category}",
-			"source": "/src/modules/chat/tokenizers.jsx:1761\n/src/modules/emote_card/index.jsx:390",
+			"source": "/src/modules/chat/tokenizers.jsx:1761\n/src/modules/emote_card/index.jsx:391",
 			"context": "{\"category\": \"Smileys & People\"}",
 			"revision": 2,
 			"placeholders": [
@@ -19885,7 +19885,7 @@
 			"id": "setting.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
+			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -20558,7 +20558,7 @@
 			"id": "setting.chat.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
+			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},

@@ -1136,7 +1136,7 @@ msgstr "Aliases: {aliases}"
 msgid "emote-card.artist"
 msgstr "Artist: {artist}"
 
-#: /src/modules/emote_card/index.jsx:235
+#: /src/modules/emote_card/index.jsx:236
 #, icu-message-format
 msgid "emote-card.bits"
 msgstr "{amount,number} Bits Reward ({source})"
@@ -1231,8 +1231,8 @@ msgid "emote-card.owner"
 msgstr "Owner: {owner}"
 
 #: /src/modules/emote_card/components/report-form.vue:71
-#: /src/modules/emote_card/index.jsx:290
-#: /src/modules/emote_card/index.jsx:443
+#: /src/modules/emote_card/index.jsx:291
+#: /src/modules/emote_card/index.jsx:444
 #, icu-message-format
 msgid "emote-card.report"
 msgstr "Report Emote"
@@ -1296,7 +1296,7 @@ msgstr "Enter a report message here."
 msgid "emote-card.report.success"
 msgstr "Your report was submitted successfully."
 
-#: /src/modules/emote_card/index.jsx:215
+#: /src/modules/emote_card/index.jsx:216
 #, icu-message-format
 msgid "emote-card.sub"
 msgstr "Tier {tier} Sub Emote ({source})"
@@ -1328,12 +1328,12 @@ msgstr ""
 "{emotes, plural, one {# more emote} other {# more of their emotes} }, "
 "including:"
 
-#: /src/modules/emote_card/index.jsx:451
+#: /src/modules/emote_card/index.jsx:452
 #, icu-message-format
 msgid "emote-card.view-external"
 msgstr "View on {source}"
 
-#: /src/modules/emote_card/index.jsx:436
+#: /src/modules/emote_card/index.jsx:437
 #, icu-message-format
 msgid "emote-card.view-on-ffz"
 msgstr "View on FrankerFaceZ"
@@ -1679,7 +1679,7 @@ msgstr ""
 "been removed from {set}."
 
 #: /src/modules/chat/tokenizers.jsx:1556
-#: /src/modules/emote_card/index.jsx:242
+#: /src/modules/emote_card/index.jsx:243
 #, icu-message-format
 msgid "emote.2fa"
 msgstr "Twitch 2FA Emote"
@@ -1707,19 +1707,19 @@ msgid "emote.ffz.status.1"
 msgstr "Approved"
 
 #: /src/modules/chat/tokenizers.jsx:1565
-#: /src/modules/emote_card/index.jsx:223
+#: /src/modules/emote_card/index.jsx:224
 #, icu-message-format, lp-defaults:"{\"source\":\"itmeJP\"}"
 msgid "emote.follower"
 msgstr "Follower Emote ({source})"
 
 #: /src/modules/chat/tokenizers.jsx:1542
-#: /src/modules/emote_card/index.jsx:229
+#: /src/modules/emote_card/index.jsx:230
 #, icu-message-format
 msgid "emote.global"
 msgstr "Twitch Global"
 
 #: /src/modules/chat/tokenizers.jsx:1559
-#: /src/modules/emote_card/index.jsx:232
+#: /src/modules/emote_card/index.jsx:233
 #, icu-message-format
 msgid "emote.limited"
 msgstr "Limited-Time Only Emote"
@@ -1737,13 +1737,13 @@ msgid "emote.owner"
 msgstr "By: {owner}"
 
 #: /src/modules/chat/tokenizers.jsx:1562
-#: /src/modules/emote_card/index.jsx:245
+#: /src/modules/emote_card/index.jsx:246
 #, icu-message-format
 msgid "emote.points"
 msgstr "Channel Points Emote"
 
 #: /src/modules/chat/tokenizers.jsx:1553
-#: /src/modules/emote_card/index.jsx:249
+#: /src/modules/emote_card/index.jsx:250
 #, icu-message-format
 msgid "emote.prime"
 msgstr "Prime"
@@ -2571,7 +2571,7 @@ msgid "tooltip.email-link"
 msgstr "E-Mail {address}"
 
 #: /src/modules/chat/tokenizers.jsx:1761
-#: /src/modules/emote_card/index.jsx:390
+#: /src/modules/emote_card/index.jsx:391
 #, icu-message-format, lp-defaults:"{\"category\":\"Smileys & People\"}"
 msgid "tooltip.emoji"
 msgstr "Emoji - {category}"
