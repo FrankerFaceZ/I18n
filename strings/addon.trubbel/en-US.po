@@ -6,6 +6,21 @@ msgstr "Content-Type: text/plain\n"
 msgid "addon.trubbel.chat.input.latency"
 msgstr "Latency: {latency}s"
 
+#: /src/trubbel/modules/directory/thumbnails/classic-clips.js:217
+#, icu-message-format
+msgid "addon.trubbel.directory.clips.auto-clipped-by"
+msgstr "Auto Clip by {name}"
+
+#: /src/trubbel/modules/directory/thumbnails/classic-clips.js:218
+#, icu-message-format
+msgid "addon.trubbel.directory.clips.clipped-by"
+msgstr "Clipped by {name}"
+
+#: /src/trubbel/modules/directory/thumbnails/classic-clips.js:342
+#, icu-message-format
+msgid "addon.trubbel.directory.clips.views"
+msgstr "{views} {count,plural,one {view} other {views}}"
+
 #: /src/trubbel/components/main_menu/preview-notification.vue:11
 #, icu-message-format
 msgid "addon.trubbel.preview_notification"
@@ -1003,9 +1018,10 @@ msgstr "Deletion"
 #: /src/trubbel/settings/directory/following.js:19
 #: /src/trubbel/settings/directory/following.js:37
 #: /src/trubbel/settings/directory/following.js:53
-#: /src/trubbel/settings/directory/thumbnails.js:13
-#: /src/trubbel/settings/directory/thumbnails.js:30
-#: /src/trubbel/settings/directory/thumbnails.js:58
+#: /src/trubbel/settings/directory/thumbnails.js:19
+#: /src/trubbel/settings/directory/thumbnails.js:38
+#: /src/trubbel/settings/directory/thumbnails.js:55
+#: /src/trubbel/settings/directory/thumbnails.js:83
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.directory"
 msgstr "Directory"
@@ -1028,16 +1044,22 @@ msgstr "Followed Channels"
 msgid "setting.add_ons.trubbel_s_utilities.directory.following.tabs"
 msgstr "Tabs"
 
-#: /src/trubbel/settings/directory/thumbnails.js:13
-#: /src/trubbel/settings/directory/thumbnails.js:30
-#: /src/trubbel/settings/directory/thumbnails.js:58
+#: /src/trubbel/settings/directory/thumbnails.js:19
+#: /src/trubbel/settings/directory/thumbnails.js:38
+#: /src/trubbel/settings/directory/thumbnails.js:55
+#: /src/trubbel/settings/directory/thumbnails.js:83
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.directory.thumbnails"
 msgstr "Thumbnails"
 
-#: /src/trubbel/settings/directory/thumbnails.js:13
-#: /src/trubbel/settings/directory/thumbnails.js:30
-#: /src/trubbel/settings/directory/thumbnails.js:58
+#: /src/trubbel/settings/directory/thumbnails.js:19
+#, icu-message-format
+msgid "setting.add_ons.trubbel_s_utilities.directory.thumbnails.clips"
+msgstr "Clips"
+
+#: /src/trubbel/settings/directory/thumbnails.js:38
+#: /src/trubbel/settings/directory/thumbnails.js:55
+#: /src/trubbel/settings/directory/thumbnails.js:83
 #, icu-message-format
 msgid "setting.add_ons.trubbel_s_utilities.directory.thumbnails.preview"
 msgstr "Preview"
@@ -3508,24 +3530,36 @@ msgstr "Show total followed channels"
 msgid "setting.entry.addon.trubbel.directory.following.tabs.channels.description"
 msgstr "Display the total number of channels you're following in the `Channels`-tab."
 
-#: /src/trubbel/settings/directory/thumbnails.js:13
+#: /src/trubbel/settings/directory/thumbnails.js:19
+#, icu-message-format
+msgid "setting.entry.addon.trubbel.directory.thumbnails.classic-clips"
+msgstr "Use classic landscape clip cards"
+
+#: /src/trubbel/settings/directory/thumbnails.js:19
+#, icu-message-format, md-text
+msgid "setting.entry.addon.trubbel.directory.thumbnails.classic-clips.description"
+msgstr ""
+"Replaces Twitch's new portrait clip grid with the old landscape clip cards, "
+"showing duration, views, age and who clipped it."
+
+#: /src/trubbel/settings/directory/thumbnails.js:38
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.directory.thumbnails.preview"
 msgstr "Enable Thumbnail Previews"
 
-#: /src/trubbel/settings/directory/thumbnails.js:58
+#: /src/trubbel/settings/directory/thumbnails.js:83
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.audio"
 msgstr "Enable Audio for Previews"
 
-#: /src/trubbel/settings/directory/thumbnails.js:58
+#: /src/trubbel/settings/directory/thumbnails.js:83
 #, icu-message-format, md-text
 msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.audio.description"
 msgstr ""
 "Please keep in mind that this is using your default volume for streams. "
 "Some streams may be loud."
 
-#: /src/trubbel/settings/directory/thumbnails.js:13
+#: /src/trubbel/settings/directory/thumbnails.js:38
 #, icu-message-format, md-text
 msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.description"
 msgstr ""
@@ -3534,59 +3568,59 @@ msgstr ""
 "**Note:** For this to work properly, make sure your browser has granted "
 "**Autoplay** and **Sound** permissions for `player.twitch.tv`."
 
-#: /src/trubbel/settings/directory/thumbnails.js:30
+#: /src/trubbel/settings/directory/thumbnails.js:55
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.quality"
 msgstr "Preview Quality"
 
-#: /src/trubbel/settings/directory/thumbnails.js:46
+#: /src/trubbel/settings/directory/thumbnails.js:71
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.1080"
 "p60"
 msgstr "1080p60"
 
-#: /src/trubbel/settings/directory/thumbnails.js:51
+#: /src/trubbel/settings/directory/thumbnails.js:76
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.160"
 "p30"
 msgstr "160p"
 
-#: /src/trubbel/settings/directory/thumbnails.js:50
+#: /src/trubbel/settings/directory/thumbnails.js:75
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.360"
 "p30"
 msgstr "360p"
 
-#: /src/trubbel/settings/directory/thumbnails.js:49
+#: /src/trubbel/settings/directory/thumbnails.js:74
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.480"
 "p30"
 msgstr "480p"
 
-#: /src/trubbel/settings/directory/thumbnails.js:48
+#: /src/trubbel/settings/directory/thumbnails.js:73
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720"
 "p30"
 msgstr "720p"
 
-#: /src/trubbel/settings/directory/thumbnails.js:47
+#: /src/trubbel/settings/directory/thumbnails.js:72
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720"
 "p60"
 msgstr "720p60"
 
-#: /src/trubbel/settings/directory/thumbnails.js:44
+#: /src/trubbel/settings/directory/thumbnails.js:69
 #, icu-message-format
 msgid "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.auto"
 msgstr "Auto"
 
-#: /src/trubbel/settings/directory/thumbnails.js:45
+#: /src/trubbel/settings/directory/thumbnails.js:70
 #, icu-message-format
 msgid ""
 "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values."

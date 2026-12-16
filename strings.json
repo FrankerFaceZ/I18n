@@ -6149,6 +6149,37 @@
 				"latency"
 			]
 		},
+		"addon.trubbel.directory.clips.auto-clipped-by": {
+			"id": "addon.trubbel.directory.clips.auto-clipped-by",
+			"doc": "addon.trubbel",
+			"default": "Auto Clip by {name}",
+			"source": "/src/trubbel/modules/directory/thumbnails/classic-clips.js:217",
+			"context": null,
+			"placeholders": [
+				"name"
+			]
+		},
+		"addon.trubbel.directory.clips.clipped-by": {
+			"id": "addon.trubbel.directory.clips.clipped-by",
+			"doc": "addon.trubbel",
+			"default": "Clipped by {name}",
+			"source": "/src/trubbel/modules/directory/thumbnails/classic-clips.js:218",
+			"context": null,
+			"placeholders": [
+				"name"
+			]
+		},
+		"addon.trubbel.directory.clips.views": {
+			"id": "addon.trubbel.directory.clips.views",
+			"doc": "addon.trubbel",
+			"default": "{views} {count,plural,one {view} other {views}}",
+			"source": "/src/trubbel/modules/directory/thumbnails/classic-clips.js:342",
+			"context": null,
+			"placeholders": [
+				"count",
+				"views"
+			]
+		},
 		"addon.trubbel.preview_notification": {
 			"id": "addon.trubbel.preview_notification",
 			"doc": "addon.trubbel",
@@ -7237,7 +7268,7 @@
 			"id": "setting.add_ons.trubbel_s_utilities.directory",
 			"doc": "addon.trubbel",
 			"default": "Directory",
-			"source": "/src/trubbel/settings/directory/following.js:19\n/src/trubbel/settings/directory/following.js:37\n/src/trubbel/settings/directory/following.js:53\n/src/trubbel/settings/directory/thumbnails.js:13\n/src/trubbel/settings/directory/thumbnails.js:30\n/src/trubbel/settings/directory/thumbnails.js:58",
+			"source": "/src/trubbel/settings/directory/following.js:19\n/src/trubbel/settings/directory/following.js:37\n/src/trubbel/settings/directory/following.js:53\n/src/trubbel/settings/directory/thumbnails.js:19\n/src/trubbel/settings/directory/thumbnails.js:38\n/src/trubbel/settings/directory/thumbnails.js:55\n/src/trubbel/settings/directory/thumbnails.js:83",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.directory.following": {
@@ -7265,14 +7296,21 @@
 			"id": "setting.add_ons.trubbel_s_utilities.directory.thumbnails",
 			"doc": "addon.trubbel",
 			"default": "Thumbnails",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:13\n/src/trubbel/settings/directory/thumbnails.js:30\n/src/trubbel/settings/directory/thumbnails.js:58",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:19\n/src/trubbel/settings/directory/thumbnails.js:38\n/src/trubbel/settings/directory/thumbnails.js:55\n/src/trubbel/settings/directory/thumbnails.js:83",
+			"context": null
+		},
+		"setting.add_ons.trubbel_s_utilities.directory.thumbnails.clips": {
+			"id": "setting.add_ons.trubbel_s_utilities.directory.thumbnails.clips",
+			"doc": "addon.trubbel",
+			"default": "Clips",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:19",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.directory.thumbnails.preview": {
 			"id": "setting.add_ons.trubbel_s_utilities.directory.thumbnails.preview",
 			"doc": "addon.trubbel",
 			"default": "Preview",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:13\n/src/trubbel/settings/directory/thumbnails.js:30\n/src/trubbel/settings/directory/thumbnails.js:58",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:38\n/src/trubbel/settings/directory/thumbnails.js:55\n/src/trubbel/settings/directory/thumbnails.js:83",
 			"context": null
 		},
 		"setting.add_ons.trubbel_s_utilities.inventory": {
@@ -10148,25 +10186,40 @@
 			"context": null,
 			"markdown": true
 		},
+		"setting.entry.addon.trubbel.directory.thumbnails.classic-clips": {
+			"id": "setting.entry.addon.trubbel.directory.thumbnails.classic-clips",
+			"doc": "addon.trubbel",
+			"default": "Use classic landscape clip cards",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:19",
+			"context": null
+		},
+		"setting.entry.addon.trubbel.directory.thumbnails.classic-clips.description": {
+			"id": "setting.entry.addon.trubbel.directory.thumbnails.classic-clips.description",
+			"doc": "addon.trubbel",
+			"default": "Replaces Twitch's new portrait clip grid with the old landscape clip cards, showing duration, views, age and who clipped it.",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:19",
+			"context": null,
+			"markdown": true
+		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview",
 			"doc": "addon.trubbel",
 			"default": "Enable Thumbnail Previews",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:13",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:38",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.audio": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.audio",
 			"doc": "addon.trubbel",
 			"default": "Enable Audio for Previews",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:58",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:83",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.audio.description": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.audio.description",
 			"doc": "addon.trubbel",
 			"default": "Please keep in mind that this is using your default volume for streams. Some streams may be loud.",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:58",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:83",
 			"context": null,
 			"markdown": true
 		},
@@ -10174,7 +10227,7 @@
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.description",
 			"doc": "addon.trubbel",
 			"default": "Show previews when hovering over thumbnails in the directory.\n\n**Note:** For this to work properly, make sure your browser has granted **Autoplay** and **Sound** permissions for `player.twitch.tv`.",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:13",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:38",
 			"context": null,
 			"markdown": true
 		},
@@ -10182,63 +10235,63 @@
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality",
 			"doc": "addon.trubbel",
 			"default": "Preview Quality",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:30",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:55",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.1080p60": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.1080p60",
 			"doc": "addon.trubbel",
 			"default": "1080p60",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:46",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:71",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.160p30": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.160p30",
 			"doc": "addon.trubbel",
 			"default": "160p",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:51",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:76",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.360p30": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.360p30",
 			"doc": "addon.trubbel",
 			"default": "360p",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:50",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:75",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.480p30": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.480p30",
 			"doc": "addon.trubbel",
 			"default": "480p",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:49",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:74",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720p30": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720p30",
 			"doc": "addon.trubbel",
 			"default": "720p",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:48",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:73",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720p60": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.720p60",
 			"doc": "addon.trubbel",
 			"default": "720p60",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:47",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:72",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.auto": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.auto",
 			"doc": "addon.trubbel",
 			"default": "Auto",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:44",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:69",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.chunked": {
 			"id": "setting.entry.addon.trubbel.directory.thumbnails.preview.quality.values.chunked",
 			"doc": "addon.trubbel",
 			"default": "Source",
-			"source": "/src/trubbel/settings/directory/thumbnails.js:45",
+			"source": "/src/trubbel/settings/directory/thumbnails.js:70",
 			"context": null
 		},
 		"setting.entry.addon.trubbel.inventory.drops.channel": {
