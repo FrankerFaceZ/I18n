@@ -15469,7 +15469,7 @@
 			"id": "metadata.flags.tooltip",
 			"doc": "client",
 			"default": "Intended for certain audiences. May contain:",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:883",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:889",
 			"context": null
 		},
 		"metadata.host-button.host": {
@@ -15729,7 +15729,7 @@
 			"id": "metadata.uptime.since",
 			"doc": "client",
 			"default": "(since {since,datetime})",
-			"source": "/src/modules/metadata.tsx:391\n/src/sites/player/metadata.jsx:85\n/src/sites/twitch-twilight/modules/directory/index.jsx:994",
+			"source": "/src/modules/metadata.tsx:391\n/src/sites/player/metadata.jsx:85\n/src/sites/twitch-twilight/modules/directory/index.jsx:1006",
 			"context": "{\n    \"since\": {}\n}",
 			"revision": 2,
 			"placeholders": [
@@ -15748,7 +15748,7 @@
 			"id": "metadata.uptime.tooltip",
 			"doc": "client",
 			"default": "Stream Uptime",
-			"source": "/src/modules/metadata.tsx:386\n/src/sites/player/metadata.jsx:80\n/src/sites/twitch-twilight/modules/directory/index.jsx:969",
+			"source": "/src/modules/metadata.tsx:386\n/src/sites/player/metadata.jsx:80\n/src/sites/twitch-twilight/modules/directory/index.jsx:981",
 			"context": null,
 			"revision": 2
 		},
@@ -19885,7 +19885,7 @@
 			"id": "setting.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
+			"source": "/src/i18n.js:143\n/src/i18n.js:176\n/src/i18n.js:206\n/src/i18n.js:236\n/src/modules/main_menu/index.js:218\n/src/sites/twitch-twilight/modules/bits_button.js:19\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:146\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:155\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:184\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:194\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:204\n/src/sites/twitch-twilight/modules/css_tweaks/index.js:222\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\n/\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -20558,7 +20558,7 @@
 			"id": "setting.chat.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
+			"source": "/src/modules/chat/emoji.js:123\n/src/modules/chat/emotes.js:494\n/src/modules/chat/emotes.js:511\n/src/modules/chat/emotes.js:531\n/src/modules/chat/emotes.js:541\n/src/modules/chat/emotes.js:551\n/src/modules/chat/index.js:1100\n/src/modules/chat/index.js:1131\n/src/modules/chat/index.js:1143\n/src/modules/chat/index.js:1176\n/src/modules/chat/index.js:1231\n/src/modules/chat/index.js:1253\n/src/modules/chat/index.js:1282\n/src/modules/chat/index.js:1298\n/src/modules/chat/index.js:167\n/src/modules/chat/index.js:179\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/sr\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\n/src\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -21975,7 +21975,7 @@
 			"id": "setting.directory",
 			"doc": "settings",
 			"default": "Directory",
-			"source": "/src/sites/twitch-twilight/modules/directory/game.jsx:29\n/src/sites/twitch-twilight/modules/directory/game.jsx:36\n/src/sites/twitch-twilight/modules/directory/index.jsx:115\n/src/sites/twitch-twilight/modules/directory/index.jsx:126\n/src/sites/twitch-twilight/modules/directory/index.jsx:140\n/src/sites/twitch-twilight/modules/directory/index.jsx:159\n/src/sites/twitch-twilight/modules/directory/index.jsx:184\n/src/sites/twitch-twilight/modules/directory/index.jsx:195\n/src/sites/twitch-twilight/modules/directory\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/game.jsx:29\n/src/sites/twitch-twilight/modules/directory/game.jsx:36\n/src/sites/twitch-twilight/modules/directory/index.jsx:117\n/src/sites/twitch-twilight/modules/directory/index.jsx:128\n/src/sites/twitch-twilight/modules/directory/index.jsx:142\n/src/sites/twitch-twilight/modules/directory/index.jsx:161\n/src/sites/twitch-twilight/modules/directory/index.jsx:186\n/src/sites/twitch-twilight/modules/directory/index.jsx:197\n/src/sites/twitch-twilight/modules/directory\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -21983,7 +21983,7 @@
 			"id": "setting.directory.categories",
 			"doc": "settings",
 			"default": "Categories",
-			"source": "/src/sites/twitch-twilight/modules/directory/game.jsx:29\n/src/sites/twitch-twilight/modules/directory/game.jsx:36\n/src/sites/twitch-twilight/modules/directory/index.jsx:126\n/src/sites/twitch-twilight/modules/directory/index.jsx:92\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/game.jsx:29\n/src/sites/twitch-twilight/modules/directory/game.jsx:36\n/src/sites/twitch-twilight/modules/directory/index.jsx:128\n/src/sites/twitch-twilight/modules/directory/index.jsx:94\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -22008,7 +22008,7 @@
 			"id": "setting.directory.categories.hidden_thumbnail_style",
 			"doc": "settings",
 			"default": "Hidden Thumbnail Style",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:126\n/src/sites/twitch-twilight/modules/directory/index.jsx:92\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:128\n/src/sites/twitch-twilight/modules/directory/index.jsx:94\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -22024,7 +22024,7 @@
 			"id": "setting.directory.channels",
 			"doc": "settings",
 			"default": "Channels",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:115\n/src/sites/twitch-twilight/modules/directory/index.jsx:140\n/src/sites/twitch-twilight/modules/directory/index.jsx:159\n/src/sites/twitch-twilight/modules/directory/index.jsx:184\n/src/sites/twitch-twilight/modules/directory/index.jsx:195\n/src/sites/twitch-twilight/modules/directory/index.jsx:208\n/src/sites/twitch-twilight/modules/directory/index.jsx:232\n/src/sites/twitch-twilight/modules/directory/index.jsx:282\n/src/sites/twitch-twilight/modules/direc\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:117\n/src/sites/twitch-twilight/modules/directory/index.jsx:142\n/src/sites/twitch-twilight/modules/directory/index.jsx:161\n/src/sites/twitch-twilight/modules/directory/index.jsx:186\n/src/sites/twitch-twilight/modules/directory/index.jsx:197\n/src/sites/twitch-twilight/modules/directory/index.jsx:210\n/src/sites/twitch-twilight/modules/directory/index.jsx:234\n/src/sites/twitch-twilight/modules/directory/index.jsx:284\n/src/sites/twitch-twilight/modules/direc\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -22032,7 +22032,7 @@
 			"id": "setting.directory.channels.appearance",
 			"doc": "settings",
 			"default": "Appearance",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:115\n/src/sites/twitch-twilight/modules/directory/index.jsx:140\n/src/sites/twitch-twilight/modules/directory/index.jsx:159\n/src/sites/twitch-twilight/modules/directory/index.jsx:184\n/src/sites/twitch-twilight/modules/directory/index.jsx:195\n/src/sites/twitch-twilight/modules/directory/index.jsx:208\n/src/sites/twitch-twilight/modules/directory/index.jsx:409\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:117\n/src/sites/twitch-twilight/modules/directory/index.jsx:142\n/src/sites/twitch-twilight/modules/directory/index.jsx:161\n/src/sites/twitch-twilight/modules/directory/index.jsx:186\n/src/sites/twitch-twilight/modules/directory/index.jsx:197\n/src/sites/twitch-twilight/modules/directory/index.jsx:210\n/src/sites/twitch-twilight/modules/directory/index.jsx:411\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -22040,28 +22040,28 @@
 			"id": "setting.directory.channels.block_by_flag",
 			"doc": "settings",
 			"default": "Block by Flag",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:420",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:422",
 			"context": null
 		},
 		"setting.directory.channels.block_by_tag": {
 			"id": "setting.directory.channels.block_by_tag",
 			"doc": "settings",
 			"default": "Block by Tag",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:334",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:336",
 			"context": null
 		},
 		"setting.directory.channels.block_by_title": {
 			"id": "setting.directory.channels.block_by_title",
 			"doc": "settings",
 			"default": "Block by Title",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:282",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:284",
 			"context": null
 		},
 		"setting.directory.channels.block_by_username": {
 			"id": "setting.directory.channels.block_by_username",
 			"doc": "settings",
 			"default": "Block by Username",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:232",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:234",
 			"context": null
 		},
 		"setting.directory.channels.blocked_and_hidden_categories": {
@@ -22084,28 +22084,28 @@
 			"id": "setting.directory.channels.hide_thumbnails_by_flag",
 			"doc": "settings",
 			"default": "Hide Thumbnails by Flag",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:448",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:450",
 			"context": null
 		},
 		"setting.directory.channels.hide_thumbnails_by_tag": {
 			"id": "setting.directory.channels.hide_thumbnails_by_tag",
 			"doc": "settings",
 			"default": "Hide Thumbnails by Tag",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:398",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:400",
 			"context": null
 		},
 		"setting.directory.channels.hide_thumbnails_by_title": {
 			"id": "setting.directory.channels.hide_thumbnails_by_title",
 			"doc": "settings",
 			"default": "Hide Thumbnails by Title",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:346",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:348",
 			"context": null
 		},
 		"setting.directory.following": {
 			"id": "setting.directory.following",
 			"doc": "settings",
 			"default": "Following",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:220\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:222\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -22113,7 +22113,7 @@
 			"id": "setting.directory.following.categories",
 			"doc": "settings",
 			"default": "Categories",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:220\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:222\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -22137,14 +22137,14 @@
 			"id": "setting.directory.general",
 			"doc": "settings",
 			"default": "General",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:493",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:495",
 			"context": null
 		},
 		"setting.directory.general.general": {
 			"id": "setting.directory.general.general",
 			"doc": "settings",
 			"default": "General",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:493",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:495",
 			"context": null
 		},
 		"setting.edit": {
@@ -25739,42 +25739,42 @@
 			"id": "setting.entry.directory.default-sort",
 			"doc": "settings",
 			"default": "Force Default Sorting",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:493",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:495",
 			"context": null
 		},
 		"setting.entry.directory.default-sort.values.false": {
 			"id": "setting.entry.directory.default-sort.values.false",
 			"doc": "settings",
 			"default": "Disabled",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:500",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:502",
 			"context": null
 		},
 		"setting.entry.directory.default-sort.values.RECENT": {
 			"id": "setting.entry.directory.default-sort.values.RECENT",
 			"doc": "settings",
 			"default": "Recently Started",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:516",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:518",
 			"context": null
 		},
 		"setting.entry.directory.default-sort.values.RELEVANCE": {
 			"id": "setting.entry.directory.default-sort.values.RELEVANCE",
 			"doc": "settings",
 			"default": "Recommended For You",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:504",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:506",
 			"context": null
 		},
 		"setting.entry.directory.default-sort.values.VIEWER_COUNT": {
 			"id": "setting.entry.directory.default-sort.values.VIEWER_COUNT",
 			"doc": "settings",
 			"default": "Viewers (High to Low)",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:508",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:510",
 			"context": null
 		},
 		"setting.entry.directory.default-sort.values.VIEWER_COUNT_ASC": {
 			"id": "setting.entry.directory.default-sort.values.VIEWER_COUNT_ASC",
 			"doc": "settings",
 			"default": "Viewers (Low to High)",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:512",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:514",
 			"context": null
 		},
 		"setting.entry.directory.following.group-hosts": {
@@ -25837,7 +25837,7 @@
 			"id": "setting.entry.directory.hidden.reveal",
 			"doc": "settings",
 			"default": "Reveal hidden entries on mouse hover.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:126\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:128\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25845,7 +25845,7 @@
 			"id": "setting.entry.directory.hidden.style",
 			"doc": "settings",
 			"default": "Hidden Style",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:92\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:94\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25853,7 +25853,7 @@
 			"id": "setting.entry.directory.hidden.style.values.0",
 			"doc": "settings",
 			"default": "Replace Image",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:102",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:104",
 			"context": null,
 			"revision": 1
 		},
@@ -25861,7 +25861,7 @@
 			"id": "setting.entry.directory.hidden.style.values.1",
 			"doc": "settings",
 			"default": "Replace Image and Blur Title",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:103",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:105",
 			"context": null,
 			"revision": 1
 		},
@@ -25869,7 +25869,7 @@
 			"id": "setting.entry.directory.hidden.style.values.2",
 			"doc": "settings",
 			"default": "Blur Image",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:104",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:106",
 			"context": null,
 			"revision": 1
 		},
@@ -25877,7 +25877,7 @@
 			"id": "setting.entry.directory.hidden.style.values.3",
 			"doc": "settings",
 			"default": "Blur Image and Title",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:105",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:107",
 			"context": null,
 			"revision": 1
 		},
@@ -25885,7 +25885,7 @@
 			"id": "setting.entry.directory.hide-costream-border",
 			"doc": "settings",
 			"default": "Hide border on streams with guest stars.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:115",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:117",
 			"context": null
 		},
 		"setting.entry.directory.hide-latest-videos": {
@@ -25900,7 +25900,7 @@
 			"id": "setting.entry.directory.hide-live",
 			"doc": "settings",
 			"default": "Do not show the Live indicator on channels that are live.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:184\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:186\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25908,7 +25908,7 @@
 			"id": "setting.entry.directory.hide-promoted",
 			"doc": "settings",
 			"default": "Do not show Promoted streams in the directory.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:195\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:197\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25916,7 +25916,7 @@
 			"id": "setting.entry.directory.hide-recommended",
 			"doc": "settings",
 			"default": "Do not show `Recommended Live Channels` in the Following Directory.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:220\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:222\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25932,7 +25932,7 @@
 			"id": "setting.entry.directory.hide-vodcasts",
 			"doc": "settings",
 			"default": "Do not show reruns in the directory.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:208\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:210\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25948,14 +25948,14 @@
 			"id": "setting.entry.directory.show-flags",
 			"doc": "settings",
 			"default": "Display Content Flags on channel cards.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:159",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:161",
 			"context": null
 		},
 		"setting.entry.directory.uptime": {
 			"id": "setting.entry.directory.uptime",
 			"doc": "settings",
 			"default": "Stream Uptime",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:140\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:142\nFFZ Control Center",
 			"context": null,
 			"revision": 1
 		},
@@ -25963,7 +25963,7 @@
 			"id": "setting.entry.directory.uptime.description",
 			"doc": "settings",
 			"default": "Display the stream uptime on the channel cards.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:140\nFFZ Control Center",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:142\nFFZ Control Center",
 			"context": null,
 			"revision": 1,
 			"markdown": true
@@ -25972,7 +25972,7 @@
 			"id": "setting.entry.directory.uptime.values.0",
 			"doc": "settings",
 			"default": "Disabled",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:150",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:152",
 			"context": null,
 			"revision": 1
 		},
@@ -25980,7 +25980,7 @@
 			"id": "setting.entry.directory.uptime.values.1",
 			"doc": "settings",
 			"default": "Enabled",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:151",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:153",
 			"context": null,
 			"revision": 1
 		},
@@ -25988,7 +25988,7 @@
 			"id": "setting.entry.directory.uptime.values.2",
 			"doc": "settings",
 			"default": "Enabled (with Seconds)",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:152",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:154",
 			"context": null,
 			"revision": 1
 		},
@@ -25996,14 +25996,14 @@
 			"id": "setting.entry.directory.wait-flags",
 			"doc": "settings",
 			"default": "Hide Thumbnails for all channels until Content Flags have been loaded.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:409",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:411",
 			"context": null
 		},
 		"setting.entry.directory.wait-flags.description": {
 			"id": "setting.entry.directory.wait-flags.description",
 			"doc": "settings",
 			"default": "We need to load content flags with a separate query, so they aren't immediately available to determine if a given stream should be hidden, or have its thumbnail blurred. This setting will blur ALL thumbnails until after we've finished loading the necessary content flag information, ensuring you don't see a flash of anything you would rather not.",
-			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:409",
+			"source": "/src/sites/twitch-twilight/modules/directory/index.jsx:411",
 			"context": null,
 			"markdown": true
 		},
